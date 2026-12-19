@@ -23,9 +23,9 @@ const categoryUrl = `${siteUrl}/source/${product.categoryFullSlug}/`;
 // Build-optimised hero image when a copy exists under src/assets/images;
 // otherwise the raw /public <img> is used (graceful, per-image migration).
 const heroImg = resolveImage(product.image);
-// Short product name for the closing CTA: the H1 up to its first comma, with the
-// first letter lowered unless it starts an acronym (PIR, LED, CCTV...).
-const firstPart = product.h1.split(',')[0];
+// Short product name for the breadcrumb and closing CTA (the H1 is a sales headline).
+// First letter lowered unless it starts an acronym (PIR, LED, CCTV...).
+const firstPart = product.shortName ?? product.h1.split(',')[0];
 const ctaName = /^[A-Z][a-z]/.test(firstPart) ? firstPart[0].toLowerCase() + firstPart.slice(1) : firstPart;
 const heroWidths = heroImg ? responsiveWidths(heroImg, [400,600,900, 1200]) : [];
 
@@ -42,7 +42,7 @@ for (let k = 1; k <= 8 && k < categoryProducts.length; k++) {
   if (p.slug === product.slug) continue;
   siblings.push({
     href: `/source/${p.categorySlug}/${p.slug}/`,
-    label: (p.h1.split(',')[0] || p.h1).trim(),
+    label: p.shortName ?? (p.h1.split(',')[0] || p.h1).trim(),
   });
 }
 
@@ -61,7 +61,7 @@ const marketLinks = product.marketLinks ?? defaultMarketLinks;
 const pageSchemas = [
   {
     "@type": "Service",
-    "name": isGlobalProduct ? `${product.h1}, China direct sourcing` : `${product.h1}, China Direct Sourcing for Ireland`,
+    "name": isGlobalProduct ? `${product.shortName ?? product.h1}, China direct sourcing` : `${product.shortName ?? product.h1}, China Direct Sourcing for Ireland`,
     "description": product.description,
     "provider": { "@type": "ProfessionalService", "@id": `${siteUrl}/#organization` },
     "areaServed": isGlobalProduct
@@ -111,7 +111,7 @@ while (!product.regionShort && regionFigure.length > 24 && regionFigure.includes
     breadcrumbs={[
       { label: 'What We Source', href: '/source/' },
       { label: product.categoryLabel, href: `/source/${product.categoryFullSlug}/` },
-      { label: product.h1 }
+      { label: product.shortName ?? product.h1 }
     ]}
     eyebrow={product.categoryLabel}
     h1={product.h1}
@@ -158,14 +158,15 @@ while (!product.regionShort && regionFigure.length > 24 && regionFigure.includes
     <div class="container">
       <div class="pd-duo">
         <div class="pd-card fade-up">
-          <span class="section-eyebrow">Where this is made in China</span>
-          <h2>{product.region}</h2>
+          <span class="section-eyebrow">Where it's made</span>
+          <h2>Bought where it's made, not where it's resold</h2>
+          <p class="hub-location">{product.region}</p>
           <p>{product.regionContext}</p>
           <a href="/china-network/" class="inline-link">See our full China network →</a>
         </div>
         <div class="pd-card pd-card--plain fade-up">
           <span class="section-eyebrow">{isGlobalProduct ? 'Who buys this' : 'Who buys this in Ireland'}</span>
-          <h2>{isGlobalProduct ? 'Built for trade buyers, not consumers' : 'Built for Irish trade buyers, not consumers'}</h2>
+          <h2>{isGlobalProduct ? 'For trade buyers who resell, install or reorder' : 'For Irish trade buyers who resell, install or reorder'}</h2>
           <ul class="pd-checks">
             {product.keyBuyers.map(buyer => <li>{buyer}</li>)}
           </ul>
@@ -179,7 +180,7 @@ while (!product.regionShort && regionFigure.length > 24 && regionFigure.includes
     <div class="container split-section">
       <div class="split-head">
         <span class="section-eyebrow">Specifications</span>
-        <h2>Technical specification</h2>
+        <h2>Your spec, confirmed on a sample before you order</h2>
         <p>The typical range we source. Send your own spec and we match factories to it, then confirm every figure on the sample before you order.</p>
       </div>
       <table class="spec-table">
@@ -200,8 +201,8 @@ while (!product.regionShort && regionFigure.length > 24 && regionFigure.includes
     <div class="container split-section">
       <div class="split-head">
         <span class="section-eyebrow section-eyebrow--light">{isGlobalProduct ? 'Compliance for your market' : 'EU & Irish Compliance'}</span>
-        <h2>What we verify at the factory, before the container is sealed</h2>
-        <p>Goods that fail compliance or pre-shipment QC stay in China at the factory's cost, you do not pay freight on non-compliant product.</p>
+        <h2>If it fails our checks, it stays in China. You never pay to ship it.</h2>
+        <p>Here is what we check at the factory before the container is sealed. Goods that fail compliance or pre-shipment QC stay in China at the factory's cost.</p>
         <a href="/contact/" class="btn btn--white-outline">Ask about compliance documentation →</a>
       </div>
       <ul class="compliance-list">
@@ -217,7 +218,7 @@ while (!product.regionShort && regionFigure.length > 24 && regionFigure.includes
     <div class="container split-section">
       <div class="split-head">
         <span class="section-eyebrow">Landed-cost context</span>
-        <h2>{isGlobalProduct ? 'What this lands at, delivered to you' : 'What this lands at in Ireland'}</h2>
+        <h2>{isGlobalProduct ? 'What it really costs, landed at your door' : 'What it really costs, landed in Ireland'}</h2>
         <p>{product.pricingContext}</p>
       </div>
       <div class="pd-card pd-card--plain">
@@ -233,7 +234,7 @@ while (!product.regionShort && regionFigure.length > 24 && regionFigure.includes
       <div class="container split-section">
         <div class="split-head">
           <span class="section-eyebrow">Your market</span>
-          <h2>Import rules for where you sell</h2>
+          <h2>Duty, tax and certification where you sell, checked before you pay</h2>
           <p>Tax, duty and certification differ by country. Each market page sets out what applies, with sources, and how we check it before you pay.</p>
         </div>
         <ul class="sibling-links">
@@ -248,7 +249,7 @@ while (!product.regionShort && regionFigure.length > 24 && regionFigure.includes
     <section class="section section--alt">
       <div class="container--narrow editorial-body">
         <span class="section-eyebrow">In depth</span>
-        <h2>{isGlobalProduct ? 'What importers need to know' : 'What Irish buyers need to know'}</h2>
+        <h2>{isGlobalProduct ? 'What to check before your first order' : 'What Irish buyers check before their first order'}</h2>
         <div class="editorial-prose" set:html={product.contentBody} />
       </div>
     </section>
@@ -259,7 +260,7 @@ while (!product.regionShort && regionFigure.length > 24 && regionFigure.includes
     <div class="container split-section">
       <div class="split-head">
         <span class="section-eyebrow">Common questions</span>
-        <h2>{product.categoryLabel}, sourcing questions answered</h2>
+        <h2>Questions buyers ask before they order</h2>
         <p>Something not covered here? <a href={`/contact/?product=${encodeURIComponent(product.slug)}`} class="inline-link">Ask the team →</a></p>
       </div>
       <FAQAccordion items={product.faq} />
@@ -289,7 +290,7 @@ while (!product.regionShort && regionFigure.length > 24 && regionFigure.includes
   <CtaSection
     eyebrow="Ready to start?"
     h2={`Get factory-direct pricing on ${ctaName}`}
-    body="Send a brief, specification, quantity, timeline. We come back with factory-level pricing, a supplier shortlist, and a clear plan. No obligation."
+    body="Tell us the spec, the quantity and when you need it. You get the factory price, a shortlist of checked suppliers and the cost landed at your door. A quote commits you to nothing."
     ctas={[
       { href: `/contact/?product=${encodeURIComponent(product.slug)}`, label: 'Get a quote →', variant: 'white-outline' }
     ]}
@@ -298,6 +299,14 @@ while (!product.regionShort && regionFigure.length > 24 && regionFigure.includes
 </BaseLayout>
 
 <style>
+  .hub-location {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-teal);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 1rem;
+  }
   /* Page-local styles, hero/stats/FAQ/CTA moved into shared components.
      The remaining styles here own the spec table and compliance list,
      which haven't been extracted yet (product-page-specific patterns). */
