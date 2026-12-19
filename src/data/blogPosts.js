@@ -4069,7 +4069,7 @@ export const blogPosts = [
   <li>Inspect before shipment: check fitment against a sample part, dimensions, markings and packaging.</li>
 </ol>
 
-<p>Ériu Sourcing works from Zhengzhou, home to one of BYD's largest car plants, and from Shenzhen. We source aftermarket parts and accessories for Chinese-brand cars for trade buyers in Ireland, the UK and Australia. See <a href="/source/parts-for-chinese-cars-wholesale/">parts for Chinese cars, wholesale</a>, or <a href="/contact/?product=parts-for-chinese-cars">send us your parts list</a> for factory options and a landed-cost quote.</p>`,
+<p>Ériu Sourcing works from Zhengzhou, home to one of BYD's largest car plants, and from Shenzhen. We source aftermarket parts and accessories for Chinese-brand cars for trade buyers in Ireland, the UK and Australia. See <a href="/source/parts-for-chinese-cars-wholesale/">parts for Chinese cars, wholesale</a>, or <a href="/contact/?product=parts-for-chinese-cars">send us your parts list</a> for factory options and a landed-cost or FOB China quote.</p>`,
     excerpt: 'Duty on car parts from China into Ireland, the UK and Australia, the anti-dumping duty on Chinese tyres and wheels, R90 brake pad approval, asbestos checks for Australia, and where the parts gap is for BYD, MG, Omoda and other Chinese-brand cars.',
     image: '/images/chinese-electric-suv-wet-test-track.webp',
     imageAlt: 'A Chinese-built electric SUV driving through water jets on a wet test track',
