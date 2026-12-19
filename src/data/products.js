@@ -3460,6 +3460,14 @@ export const products = [
       <h2>Why the factory price beats the trader's price</h2>
       <p>China supplied 80% of the UK's imported makeup brushes in 2025 (USD 44.6 million), 87% of Australia's and 72% of Ireland's, where imports from China have grown 41% since 2022 (<a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=372,826,36&partnerCode=156,0&period=2025&cmdCode=960330&flowCode=M" rel="noopener" target="_blank">UN Comtrade</a>). Much of it is made in Luyi, which <a href="https://www.news.cn/photo/20250620/10aed377c70c4f5387167011b92de21e/c.html" rel="noopener" target="_blank">Xinhua</a> credits with more than 300 brush makers and 150 million sets a year, and which <a href="https://paper.people.com.cn/rmrb/html/2024-04/14/nw.D110000renmrb_20240414_2-02.htm" rel="noopener" target="_blank">People's Daily</a> puts at about half of China's output.</p>
       <p>Few Luyi factories market themselves in English. The brush suppliers you find first on the big B2B platforms are mostly based in other provinces, and many are traders rather than makers. Buying through one costs you twice: you pay their margin, and when a reorder comes back with a different shade of handle or a softer fibre, you have no one at the factory to hold to the spec. We deal with the maker directly, and the factory works from a written specification you approved.</p>
+      <h2>How your brushes are made and checked</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem;margin:1.5rem 0">
+        <figure style="margin:0"><img src="/images/makeup-brush-hand-tying-bristles-factory.webp" alt="Brush maker shaping a bundle of natural bristles in a cup by hand at a makeup brush factory" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Heads are shaped and tied by hand</figcaption></figure>
+        <figure style="margin:0"><img src="/images/makeup-brush-head-shapes-fibre-options-factory.webp" alt="Makeup brush heads in different shapes and fibres, from flat-top kabuki to angled and retractable brushes" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Head shapes and fibres to choose from</figcaption></figure>
+        <figure style="margin:0"><img src="/images/makeup-brush-head-measured-with-calipers-qc.webp" alt="Powder brush head measured with steel calipers against the approved size during a quality check" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Head size measured against the sample</figcaption></figure>
+        <figure style="margin:0"><img src="/images/makeup-brush-quality-check-before-packing-factory.webp" alt="Worker checking a white-handled powder brush for shedding and shape before it is packed" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Checked by hand before packing</figcaption></figure>
+      </div>
+      <p>Photos are of production at makeup brush factories in our network, used with their permission.</p>
       <h2>Your brush, built to your spec</h2>
       <ul style="margin:0 0 1.25rem">
         <li><strong>Fibre:</strong> synthetic in any density and cut, or natural goat hair for powder brushes.</li>
@@ -3471,7 +3479,7 @@ export const products = [
       <h2>Duty, safety and the vegan question</h2>
       <p>Duty is 3.7% into the EU and Ireland, 2% into the UK and 5% into Australia, or nothing with a ChAFTA certificate of origin. No CE mark applies to makeup brushes, but general product safety law does, and in the EU your name and contact details must appear on the product or its packaging. Synthetic fibre lets you sell the line as vegan and avoids animal-product import checks. If you want natural hair, we check the rules for your market first.</p>
     `,
-    image: '/images/private-label-makeup-brushes-illustration.webp',
-    imageAlt: 'Illustration of a fan of private-label makeup brushes with wooden and acrylic handles and metal ferrules, in Ériu brand colours',
+    image: '/images/private-label-makeup-brushes-walnut-handles-factory.webp',
+    imageAlt: 'Eleven makeup brushes with walnut handles and synthetic fibre heads, powder, blush and contour shapes, made at a brush factory in China for private-label brands',
   },
 ];
