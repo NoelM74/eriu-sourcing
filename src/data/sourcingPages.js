@@ -987,8 +987,8 @@ export const sourcingPages = [
       { figure: '€3k–€10k', label: 'Typical trial order' },
     ],
     ceNote: 'Human hair extensions carry no CE marking. They fall under general product safety law: the EU General Product Safety Regulation, the UK\'s product safety rules and the Australian Consumer Law. Before shipment we check that the hair is what the label says it is, request the factory\'s documents for the dyes, tape adhesives and keratin bonds used, and ask for records of where the raw hair came from.',
-    image: '/images/human-hair-extensions-wholesale-wefts-illustration.webp',
-    imageAlt: 'Illustration of human hair extension wefts, factory-direct hair extensions from Xuchang for salons in Ireland, the UK and Australia',
+    image: '/images/keratin-tip-hair-extensions-colour-range-factory.webp',
+    imageAlt: 'Keratin I-tip human hair extensions in a range of shades at a Chinese hair factory, factory-direct for salons in Ireland, the UK and Australia',
     contentBody: `
       <p>China already supplies most of the human hair extensions sold in our three markets. In 2025 the UK imported USD 74.0 million of human-hair wigs and extensions from China, 92% of its total. Australia imported USD 14.6 million (80%) and Ireland USD 7.39 million (72%), with Ireland's imports from China up 43% on 2022 (<a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=372,826,36&partnerCode=156,0&period=2025&cmdCode=670420&flowCode=M" rel="noopener">UN Comtrade, HS 6704 20</a>).</p>
       <p>Most of that hair passes through Xuchang. The city's wig and hair-product trade reached RMB 11.56 billion in the first half of 2026, up 10.8% on a year earlier and 79.8% of the city's foreign trade (<a href="https://m.thepaper.cn/newsDetail_forward_33770782" rel="noopener">The Paper, September 2026</a>).</p>

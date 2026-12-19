@@ -3325,7 +3325,17 @@ export const products = [
         a: 'Yes, on request, but we label them clearly as synthetic. Our checks exist to stop synthetic or blended fibre being sold as human hair.',
       },
     ],
-    image: '/images/human-hair-extensions-wholesale-wefts-illustration.webp',
-    imageAlt: 'Illustration of human hair extension wefts, wholesale human hair extensions from Xuchang for salons in Ireland, the UK and Australia',
+    contentBody: `
+      <h2>What we source, by attachment type</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem;margin:1.5rem 0">
+        <figure style="margin:0"><img src="/images/flat-tip-keratin-hair-extensions-factory-close-up.webp" alt="Flat-tip keratin pre-bonded human hair extensions, close-up at the factory" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Flat-tip keratin bonds</figcaption></figure>
+        <figure style="margin:0"><img src="/images/i-tip-keratin-hair-extensions-in-hand-factory-qc.webp" alt="I-tip keratin human hair extensions in several shades held in a hand during a factory check" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>I-tips for micro-ring fitting</figcaption></figure>
+        <figure style="margin:0"><img src="/images/clip-in-human-hair-extensions-set-factory.webp" alt="Set of clip-in human hair extensions held in two hands at the factory" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Clip-in sets</figcaption></figure>
+        <figure style="margin:0"><img src="/images/human-hair-weft-bundle-close-up-factory.webp" alt="Close-up of a machine-weft human hair bundle tied for shipping" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Machine and hand-tied wefts</figcaption></figure>
+      </div>
+      <p>Photos are of production from hair factories in our network, used with their permission. Every order is sampled and checked against your specification before it ships.</p>
+    `,
+    image: '/images/human-hair-weft-extensions-colour-range-factory.webp',
+    imageAlt: 'Human hair weft extensions in black, brown, ash and platinum shades at a Chinese hair factory, wholesale for salons in Ireland, the UK and Australia',
   },
 ];
