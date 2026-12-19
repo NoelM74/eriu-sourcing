@@ -1,0 +1,225 @@
+---
+// Ériu Modular catalogue request. Light gate: a short form posts to the same
+// Formspree form as /contact/ (tagged section=modular-catalogue), and the
+// download link appears the moment the request is accepted. No email service.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "Modular Homes Catalogue 2027, Free PDF | Ériu Modular";
+const description = "Free 68-page Ériu Modular catalogue for Ireland and Australia: expandable homes, a steel villa, container units, light steel frame, cabins and capsules, with floor plans.";
+const canonical = "/modular-homes/catalogue/";
+const siteUrl = "https://eriusourcing.com";
+const PDF = "/downloads/Eriu-Modular-Catalogue-2027.pdf";
+
+const pageSchemas = [
+  {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": siteUrl },
+      { "@type": "ListItem", "position": 2, "name": "Modular Homes", "item": `${siteUrl}/modular-homes/` },
+      { "@type": "ListItem", "position": 3, "name": "Catalogue", "item": `${siteUrl}${canonical}` }
+    ]
+  }
+];
+
+const inside = [
+  ["01", "Expandable homes", "20, 30 and 40 ft units that ship folded and open out on site. Seven reference builds, doors, windows, cladding, kitchens, bathrooms, flooring and floor plans."],
+  ["02", "MIC steel villa", "A two-storey courtyard home built as steel modules in the factory, then lifted onto your foundation and bolted together."],
+  ["03", "Container and flat-pack units", "Site offices, staff accommodation, shops, clinics and storage."],
+  ["04", "Light steel frame", "A-frames and family homes framed in light-gauge galvanised steel."],
+  ["05", "Apple Cabins", "Eight curved aluminium-shell cabins from 5.6 m² to 55 m², with a full spec sheet."],
+  ["06", "Space Capsules", "Nine capsule homes with panoramic glazing for glamping sites and holiday parks."],
+];
+---
+
+<BaseLayout title={title} description={description} canonical={canonical} jsonLd={pageSchemas} ogImage="/images/eriu-modular-catalogue-cover.webp" ogImageAlt="Cover of the Ériu Modular 2027 catalogue">
+
+  <section class="cat-hero">
+    <div class="container cat-hero-grid">
+      <div>
+        <span class="section-eyebrow">Free catalogue · 2027</span>
+        <h1>Every Ériu Modular home and building, in one 68-page PDF.</h1>
+        <p class="cat-lead">Expandable homes, a steel villa, container units, light steel frame, cabins and capsules. Specifications, finishes and floor plans for buyers in Ireland and Australia. Fill in four fields and the download opens straight away.</p>
+        <ul class="cat-points">
+          <li>Six product families, with reference builds and photos of real units</li>
+          <li>Floor plans with dimensions for the 20, 30 and 40 ft expandable homes</li>
+          <li>Options for doors, windows, cladding, kitchens, bathrooms and flooring</li>
+          <li>Sockets and fittings for Ireland and Australia</li>
+        </ul>
+      </div>
+      <figure class="cat-cover">
+        <img src="/images/eriu-modular-catalogue-cover.webp" width="800" height="1133" alt="Cover of the Ériu Modular 2027 catalogue: a stacked container home above the title Modular homes and buildings" fetchpriority="high" />
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="get-catalogue">
+    <div class="container--narrow">
+      <div class="cat-card">
+        <div data-cat-done class="cat-done" hidden tabindex="-1">
+          <span class="section-eyebrow">Ready</span>
+          <h2>Your catalogue is ready to download.</h2>
+          <p>It's a 68-page A4 PDF (about 11 MB). When you've found a model you like, send us the page number and we'll come back with FOB pricing and a production timeline.</p>
+          <div class="cat-done-actions">
+            <a data-cat-link href="#get-catalogue" class="btn btn--primary" download>Download the catalogue (PDF)</a>
+            <a href="/contact/?interest=modular-quote" class="btn btn--secondary">Request a quote</a>
+          </div>
+          <p class="form-note">The link didn't start? <a data-cat-link href="#get-catalogue" target="_blank" rel="noopener">Open the PDF in a new tab</a>.</p>
+        </div>
+
+        <div data-cat-form>
+          <h2 class="form-heading">Get the catalogue</h2>
+          <div data-fs-error class="form-msg form-msg--error" role="alert"><strong>Something went wrong.</strong> Please try again, or email <a href="mailto:hello@eriusourcing.com">hello@eriusourcing.com</a> and we'll send it.</div>
+          <form id="catalogue-form">
+            <div class="form-grid">
+              <div class="field"><label for="name">Your name <span class="req">*</span></label><input type="text" id="name" name="name" autocomplete="name" required minlength="2" data-fs-field /><span class="field-error" data-fs-error="name"></span></div>
+              <div class="field"><label for="email">Email <span class="req">*</span></label><input type="email" id="email" name="email" autocomplete="email" required data-fs-field /><span class="field-error" data-fs-error="email"></span></div>
+              <div class="field"><label for="country">Where's the site? <span class="req">*</span></label>
+                <select id="country" name="country" required data-fs-field>
+                  <option value="" selected disabled>Choose one</option>
+                  <option value="ireland">Ireland</option>
+                  <option value="northern-ireland-uk">Northern Ireland or UK</option>
+                  <option value="australia">Australia</option>
+                  <option value="other">Somewhere else</option>
+                </select><span class="field-error" data-fs-error="country"></span>
+              </div>
+              <div class="field"><label for="project">What's it for? <span class="req">*</span></label>
+                <select id="project" name="project_type" required data-fs-field>
+                  <option value="" selected disabled>Choose one</option>
+                  <option value="garden-home">Back-garden home or granny flat</option>
+                  <option value="main-home">Main home</option>
+                  <option value="holiday-let">Holiday let, glamping or hospitality</option>
+                  <option value="office-storage">Office, storage or site unit</option>
+                  <option value="trade">Reselling or a development project</option>
+                  <option value="browsing">Just looking for now</option>
+                </select><span class="field-error" data-fs-error="project_type"></span>
+              </div>
+              <div class="field field--full"><label for="phone">WhatsApp number <span class="opt">(optional)</span></label><input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+353 87 123 4567" data-fs-field /></div>
+              <div class="field field--full cat-consent"><label><input type="checkbox" name="consent" value="yes" required data-fs-field /> You can contact me about my enquiry. I can ask you to stop at any time.</label><span class="field-error" data-fs-error="consent"></span></div>
+            </div>
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+            <input type="hidden" name="section" value="modular-catalogue" />
+            <input type="hidden" name="_subject" value="Modular catalogue request" />
+            <div class="form-footer">
+              <button type="submit" class="btn btn--primary" data-fs-submit-btn>Get the catalogue</button>
+              <p class="form-note">No mailing list. Noel or the team may follow up once about your project. See our <a href="/privacy/">privacy policy</a>.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <span class="section-eyebrow">Inside</span>
+      <h2>What's in the catalogue</h2>
+      <div class="cat-inside">
+        {inside.map(([num, name, text]) => (
+          <div class="cat-item">
+            <span class="cat-num">{num}</span>
+            <h3>{name}</h3>
+            <p>{text}</p>
+          </div>
+        ))}
+      </div>
+      <p class="cat-footnote">Units are built to order in China and inspected before they're sealed and loaded. We quote FOB China and supply and ship only: your own forwarder or customs broker handles freight, and your contractor handles foundations and installation.</p>
+    </div>
+  </section>
+
+  <section class="section section--emerald">
+    <div class="container--narrow" style="text-align: center">
+      <span class="section-eyebrow section-eyebrow--light">Already know what you want?</span>
+      <h2>Skip the catalogue and ask for a price.</h2>
+      <p>Tell us the model, your site and your timeline. We'll come back with FOB pricing and a production timeline.</p>
+      <div class="cta-actions">
+        <a href="/contact/?interest=modular-quote" class="btn btn--white">Request a quote →</a>
+        <a href="https://wa.me/353871187806" class="btn btn--white-outline" target="_blank" rel="noopener noreferrer">WhatsApp Noel</a>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<script define:vars={{ PDF }}>
+  window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+  formspree('initForm', {
+    formElement: '#catalogue-form',
+    formId: 'xzdkoabw',
+    onSuccess: function () {
+      document.querySelectorAll('[data-cat-link]').forEach(function (a) { a.setAttribute('href', PDF); });
+      var done = document.querySelector('[data-cat-done]');
+      document.querySelector('[data-cat-form]').hidden = true;
+      done.hidden = false;
+      done.focus();
+      if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { form: 'modular-catalogue' });
+    }
+  });
+</script>
+<script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+
+<style>
+  .cat-hero { padding: clamp(3rem, 7vw, 5.5rem) 0 clamp(2.5rem, 5vw, 4rem); background: var(--color-paper, #F7F6F2); }
+  .cat-hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+  .cat-hero h1 { font-size: clamp(2rem, 4.5vw, 3.25rem); line-height: 1.1; margin: .5rem 0 1rem; color: var(--color-navy); }
+  .cat-lead { font-size: 1.125rem; line-height: 1.7; color: #4a4a4a; max-width: 58ch; margin: 0 0 1.25rem; }
+  .cat-points { list-style: none; padding: 0; margin: 0 0 1.75rem; display: grid; gap: .5rem; }
+  .cat-points li { position: relative; padding-left: 1.75rem; color: var(--color-navy); line-height: 1.5; }
+  .cat-points li::before { content: ""; position: absolute; left: 0; top: .35em; width: 1rem; height: .55rem; border-left: 2.5px solid var(--color-teal); border-bottom: 2.5px solid var(--color-teal); transform: rotate(-45deg); }
+  .cat-cover { margin: 0; }
+  .cat-cover img { width: 100%; height: auto; max-width: 360px; display: block; margin-inline: auto; border-radius: 6px; box-shadow: 0 24px 48px -16px rgba(15, 33, 49, .35), 0 2px 6px rgba(15, 33, 49, .12); transform: rotate(1.5deg); }
+
+  .cat-card { background: #fff; border: 1px solid rgba(15, 33, 49, .08); border-radius: 12px; padding: clamp(1.5rem, 4vw, 2.75rem); box-shadow: 0 8px 24px -12px rgba(15, 33, 49, .18); }
+  .cat-card :global([hidden]) { display: none !important; }
+  .cat-done:focus { outline: none; }
+  .cat-done h2 { margin: .25rem 0 .75rem; color: var(--color-navy); font-size: clamp(1.5rem, 3vw, 2rem); }
+  .cat-done p { color: #4a4a4a; line-height: 1.65; }
+  .cat-done-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.5rem 0 1rem; }
+
+  .form-heading { font-size: clamp(1.5rem, 3vw, 2rem); margin: 0 0 1.5rem; color: var(--color-navy); }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+  .field { display: flex; flex-direction: column; gap: .375rem; }
+  .field--full { grid-column: 1/-1; }
+  label { font-size: .875rem; font-weight: 600; color: var(--color-navy); }
+  .req { color: var(--color-emerald); }
+  .opt { font-weight: 400; color: #5a5a5a; }
+  input:not([type="checkbox"]), select {
+    font-family: var(--font-body); font-size: 1rem; color: var(--color-navy);
+    background: var(--color-white, #fff); border: 1.5px solid #D4D0C8; border-radius: 6px;
+    padding: .75rem 1rem; min-height: 44px; width: 100%; box-sizing: border-box;
+    transition: border-color .15s ease, box-shadow .15s ease; -webkit-appearance: none; appearance: none;
+  }
+  input::placeholder { color: #767676; }
+  input:focus, select:focus { outline: none; border-color: var(--color-teal); box-shadow: 0 0 0 3px rgba(28, 124, 131, .15); }
+  select { background-image: url("data:image/svg+xml, %3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%230F2131' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right .875rem center; padding-right: 2.5rem; cursor: pointer; }
+  .cat-consent label { display: flex; gap: .625rem; align-items: flex-start; font-weight: 500; line-height: 1.5; cursor: pointer; }
+  .cat-consent input { width: 1.125rem; height: 1.125rem; margin-top: .15rem; flex-shrink: 0; accent-color: var(--color-emerald); }
+  .form-footer { margin-top: 1.75rem; display: flex; flex-direction: column; gap: .75rem; align-items: flex-start; }
+  .form-note { font-size: .8125rem; color: #5a5a5a; margin: 0; }
+  .form-note a { color: var(--color-teal); font-weight: 600; }
+  [data-fs-error] { display: none; }
+  .field-error { font-size: .8125rem; color: #991B1B; min-height: 1rem; }
+  input[aria-invalid="true"], select[aria-invalid="true"] { border-color: #DC2626; box-shadow: 0 0 0 2px rgba(220, 38, 38, .12); }
+  button[data-fs-submit-btn]:disabled { opacity: .65; cursor: not-allowed; }
+  .form-msg { margin: 0 0 1.5rem; padding: 1rem 1.25rem; border-radius: 6px; font-size: .9375rem; line-height: 1.55; }
+  .form-msg--error { background: #FEF2F2; border: 1.5px solid #FECACA; color: #991B1B; }
+  .form-msg a { color: inherit; font-weight: 600; }
+
+  .cat-inside { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 2rem; }
+  .cat-item { background: var(--color-paper, #F7F6F2); border-radius: 10px; padding: 1.5rem; border-top: 3px solid var(--color-teal); }
+  .cat-num { font-family: 'Boska', Georgia, serif; font-weight: 700; font-size: 1.5rem; color: var(--color-teal); }
+  .cat-item h3 { margin: .25rem 0 .5rem; font-size: 1.1875rem; color: var(--color-navy); }
+  .cat-item p { margin: 0; color: #4a4a4a; line-height: 1.6; font-size: .9688rem; }
+  .cat-footnote { margin: 2rem 0 0; color: #5a5a5a; font-size: .9375rem; line-height: 1.65; max-width: 75ch; }
+
+  @media (max-width: 900px) {
+    .cat-hero-grid { grid-template-columns: 1fr; }
+    .cat-cover { order: -1; }
+    .cat-cover img { max-width: 220px; }
+    .cat-inside { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 600px) {
+    .form-grid, .cat-inside { grid-template-columns: 1fr; }
+    .field--full { grid-column: 1; }
+    .form-footer .btn, .cat-done-actions .btn { width: 100%; text-align: center; }
+  }
+</style>

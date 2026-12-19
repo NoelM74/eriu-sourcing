@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
+import CatalogueCTA from '../../../components/CatalogueCTA.astro';
 import { Image } from 'astro:assets';
 import { resolveImage, responsiveWidths } from '../../../lib/optimizedImages';
 import PageHero from '../../../components/PageHero.astro';
@@ -192,6 +193,8 @@ const pageSchemas = [
       <FAQAccordion items={model.faq} />
     </div>
   </section>
+
+  <CatalogueCTA alt heading="Finishes, options and floor plans for every model" />
 
   <!-- CROSS-LINK TO OTHER MODELS -->
   <section class="section">

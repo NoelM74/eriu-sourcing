@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import CatalogueCTA from '../../components/CatalogueCTA.astro';
 import { Image } from 'astro:assets';
 import { resolveImage, responsiveWidths } from '../../lib/optimizedImages';
 
@@ -391,6 +392,8 @@ const pageSchemas = [
       </div>
     </div>
   </section>
+
+  <CatalogueCTA />
 
   <!-- FAQ -->
   <section class="section">
