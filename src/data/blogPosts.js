@@ -3774,6 +3774,17 @@ export const blogPosts = [
 
 <p>At 86.5%, the duty can be worth more than the screws. The measure was imposed for five years from February 2022, so it runs to February 2027 unless the Commission opens an expiry review before then, which would keep it in place while the review runs. Check the current position before you price a container of fixings.</p>
 
+<h3>Threaded rod and other screws without heads: 54.7% to 72.3%</h3>
+
+<p>Screws without heads, which includes threaded rod and studs, are not covered by the 2022 measure. They have their own: Implementing Regulation (EU) 2025/2153 puts anti-dumping duty on Chinese steel screws without heads under CN codes 7318 15 42 and 7318 15 48. Stainless steel is again excluded.</p>
+
+<ul>
+  <li><strong>Named exporters:</strong> 54.7% to 59.8%</li>
+  <li><strong>All other companies:</strong> 72.3%</li>
+</ul>
+
+<p>This is a separate measure, so it is not affected by the February 2027 date for the 2022 duties. A mixed container of bolts and threaded rod can carry two different anti-dumping rates, depending on the code and the factory, so check both before you price it. The UK applies no anti-dumping duty to either type of fastener (checked against the EU and UK tariffs on 19 December 2026).</p>
+
 <h2>Hardwood plywood: 43.3% or 86.8%</h2>
 
 <p>The newest measure on this list, Implementing Regulation (EU) 2025/2333, applies from 21 November 2025. It covers plywood made only of wood veneers other than bamboo and okoumé, each ply no more than 6 mm thick, with at least one outer ply of tropical or non-coniferous hardwood such as birch, poplar or eucalyptus.</p>
