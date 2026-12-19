@@ -1,0 +1,6 @@
+# The modular catalogue is given out through the request form on
+# /modular-homes/catalogue/. Keep the PDF itself out of search results so
+# searchers land on the page (and the form), not on the bare file.
+/downloads/Eriu-Modular-Catalogue-2027.pdf
+  X-Robots-Tag: noindex
+  Content-Disposition: inline; filename="Eriu-Modular-Catalogue-2027.pdf"
