@@ -23,9 +23,9 @@ const categoryUrl = `${siteUrl}/source/${product.categoryFullSlug}/`;
 // Build-optimised hero image when a copy exists under src/assets/images;
 // otherwise the raw /public <img> is used (graceful, per-image migration).
 const heroImg = resolveImage(product.image);
-// Short product name for the closing CTA: the H1 up to its first comma, with the
-// first letter lowered unless it starts an acronym (PIR, LED, CCTV...).
-const firstPart = product.h1.split(',')[0];
+// Short product name for the breadcrumb and closing CTA (the H1 is a sales headline).
+// First letter lowered unless it starts an acronym (PIR, LED, CCTV...).
+const firstPart = product.shortName ?? product.h1.split(',')[0];
 const ctaName = /^[A-Z][a-z]/.test(firstPart) ? firstPart[0].toLowerCase() + firstPart.slice(1) : firstPart;
 const heroWidths = heroImg ? responsiveWidths(heroImg, [400,600,900, 1200]) : [];
 
@@ -42,7 +42,7 @@ for (let k = 1; k <= 8 && k < categoryProducts.length; k++) {
   if (p.slug === product.slug) continue;
   siblings.push({
     href: `/source/${p.categorySlug}/${p.slug}/`,
-    label: (p.h1.split(',')[0] || p.h1).trim(),
+    label: p.shortName ?? (p.h1.split(',')[0] || p.h1).trim(),
   });
 }
 
@@ -61,7 +61,7 @@ const marketLinks = product.marketLinks ?? defaultMarketLinks;
 const pageSchemas = [
   {
     "@type": "Service",
-    "name": isGlobalProduct ? `${product.h1}, China direct sourcing` : `${product.h1}, China Direct Sourcing for Ireland`,
+    "name": isGlobalProduct ? `${product.shortName ?? product.h1}, China direct sourcing` : `${product.shortName ?? product.h1}, China Direct Sourcing for Ireland`,
     "description": product.description,
     "provider": { "@type": "ProfessionalService", "@id": `${siteUrl}/#organization` },
     "areaServed": isGlobalProduct
@@ -111,7 +111,7 @@ while (!product.regionShort && regionFigure.length > 24 && regionFigure.includes
     breadcrumbs={[
       { label: 'What We Source', href: '/source/' },
       { label: product.categoryLabel, href: `/source/${product.categoryFullSlug}/` },
-      { label: product.h1 }
+      { label: product.shortName ?? product.h1 }
     ]}
     eyebrow={product.categoryLabel}
     h1={product.h1}

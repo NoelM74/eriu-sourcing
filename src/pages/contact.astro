@@ -18,7 +18,7 @@ const siteUrl = 'https://eriusourcing.com';
 // page CTA (/contact/?product=<slug>) get the form pre-filled and their lead
 // tagged with the product they came from.
 const productLookup = {
-  ...Object.fromEntries(products.map(p => [p.slug, { label: p.h1, category: p.categorySlug }])),
+  ...Object.fromEntries(products.map(p => [p.slug, { label: p.shortName ?? p.h1, category: p.categorySlug }])),
   'parts-for-chinese-cars': {
     label: 'Parts for Chinese-brand cars (trade only)',
     category: 'other',
