@@ -106,7 +106,7 @@ const pageSchemas = [
     <img slot="media" src={page.image} alt={page.imageAlt} width="1400" height="934" loading="eager" fetchpriority="high" decoding="async" />
   </PageHero>
 
-  <StatsRow items={[
+  <StatsRow items={page.stats ?? [
     { figure: page.savings, label: 'Typical saving vs local wholesale' },
     { figure: '18 yrs', label: 'China factory experience' },
     { figure: page.leadTime, label: 'Typical lead time' },
