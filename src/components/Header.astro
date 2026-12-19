@@ -6,12 +6,12 @@
 // /de/ pages get their own German menu, CTA and labels.
 
 import { translations } from '../data/i18n.js';
+import { catalogue } from '../data/catalogue.js';
 
 const sourcingNavLinks = [
   { href: '/how-it-works/', label: 'How It Works' },
-  { href: '/source/',        label: 'What We Source' },
+  { label: 'Products', mega: catalogue, href: '/source/' },
   { href: '/modular-homes/', label: 'Modular Homes' },
-  { href: '/phone-parts/',   label: 'Phones & Parts' },
   {
     label: 'Markets',
     children: [
@@ -165,7 +165,7 @@ const isActive = (href, exact = false) => {
   if (exact) return pathname === base + '/' || pathname === base;
   return pathname === base + '/' || pathname.startsWith(base + '/');
 };
-const isGroupActive = (link) => !!link.children?.some(c => isActive(c.href));
+const isGroupActive = (link) => link.mega ? pathname.startsWith('/source/') : !!link.children?.some(c => isActive(c.href));
 ---
 
 <header class="site-header">
@@ -192,7 +192,36 @@ const isGroupActive = (link) => !!link.children?.some(c => isActive(c.href));
     <nav class="nav-desktop" aria-label={ui.main}>
       <ul role="list">
         {navLinks.map(link => (
-          link.children ? (
+          link.mega ? (
+            <li class="nav-item nav-item--has-dropdown nav-item--mega">
+              <button
+                type="button"
+                class={`nav-dropdown-toggle${isGroupActive(link) ? ' active' : ''}`}
+                aria-expanded="false"
+                aria-haspopup="true"
+              >
+                {link.label}
+                <svg class="nav-chevron" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                  <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div class="nav-dropdown nav-mega">
+                <div class="nav-mega-grid">
+                  {link.mega.map(group => (
+                    <div class="nav-mega-col">
+                      <a href={group.href} class="nav-mega-head">{group.label}</a>
+                      <ul role="list">
+                        {group.sections.map(sec => (
+                          <li><a href={sec.href} class={isActive(sec.href) ? 'active' : ''}>{sec.label}</a></li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+                <a href="/source/#all-products" class="nav-mega-all">See every product we source, in one list <span aria-hidden="true">→</span></a>
+              </div>
+            </li>
+          ) : link.children ? (
             <li class="nav-item nav-item--has-dropdown">
               <button
                 type="button"
@@ -255,7 +284,17 @@ const isGroupActive = (link) => !!link.children?.some(c => isActive(c.href));
   >
     <ul role="list">
       {navLinks.map(link => (
-        link.children ? (
+        link.mega ? (
+          <li class="mobile-group">
+            <span class="mobile-group-label">{link.label}</span>
+            <ul role="list" class="mobile-subnav">
+              {link.mega.map(group => (
+                <li><a href={group.href}>{group.label}</a></li>
+              ))}
+              <li><a href="/source/#all-products">Every product, in one list</a></li>
+            </ul>
+          </li>
+        ) : link.children ? (
           <li class="mobile-group">
             <span class="mobile-group-label">{link.label}</span>
             <ul role="list" class="mobile-subnav">
@@ -421,6 +460,8 @@ const isGroupActive = (link) => !!link.children?.some(c => isActive(c.href));
     min-width: 0;
   }
 
+  .header-inner { position: relative; }
+
   .nav-desktop ul {
     display: flex;
     list-style: none;
@@ -517,6 +558,50 @@ const isGroupActive = (link) => !!link.children?.some(c => isActive(c.href));
     min-height: 0;
     padding: 0.625rem 0.75rem;
     width: 100%;
+  }
+
+  /* Products mega menu: anchored to the header row, not the nav item */
+  .nav-item--mega { position: static; }
+  .nav-mega {
+    left: 0;
+    right: 0;
+    min-width: 0;
+    padding: 1.25rem 1.25rem 0.75rem;
+    gap: 0.75rem;
+  }
+  .nav-mega::before { content: ''; position: absolute; left: 0; right: 0; top: -16px; height: 16px; }
+  .nav-mega-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1rem;
+  }
+  .nav-desktop .nav-mega ul { display: flex; flex-direction: column; gap: 0; }
+  .nav-desktop .nav-mega-head {
+    min-height: 0;
+    padding: 0.25rem 0.5rem 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #1C7C83;
+    white-space: normal;
+  }
+  .nav-desktop .nav-mega ul a {
+    min-height: 0;
+    padding: 0.4rem 0.5rem;
+    white-space: normal;
+    line-height: 1.35;
+  }
+  .nav-desktop .nav-mega-all {
+    min-height: 0;
+    justify-content: center;
+    gap: 0.35rem;
+    margin-top: 0.25rem;
+    padding: 0.75rem;
+    border-top: 1px solid rgba(15, 33, 49, 0.08);
+    border-radius: 0 0 6px 6px;
+    font-weight: 600;
+    color: #1A533E;
   }
 
   /* Header CTA */
