@@ -221,7 +221,16 @@ const pageSchemas = [
   )}
 
   <!-- CTA -->
-  {post.category === 'modular-homes' ? (
+  {post.category === 'modular-homes' && post.market === 'australia' ? (
+    <section class="section section--emerald">
+      <div class="container--narrow" style="text-align:center">
+        <span class="section-eyebrow section-eyebrow--light">No obligation</span>
+        <h2>Get a factory quote for your Australian project.</h2>
+        <p>Tell us your state, the size of home you need and whether it's a main home or a granny flat. We'll come back with suitable models, the Australian-spec options and an FOB China quote.</p>
+        <a href="/contact/?interest=modular-quote" class="btn btn--white-outline" style="margin-top:1rem">Request a modular quote →</a>
+      </div>
+    </section>
+  ) : post.category === 'modular-homes' ? (
     <section class="section section--emerald">
       <div class="container--narrow" style="text-align:center">
         <span class="section-eyebrow section-eyebrow--light">No obligation</span>
@@ -418,6 +427,17 @@ const pageSchemas = [
     padding-top: 1rem;
     margin-top: 2rem;
   }
+
+  .article-content :global(blockquote) {
+    margin: 1.75rem 0 2rem;
+    padding: 1.25rem 1.5rem;
+    background: var(--color-bg-alt, #EFEEE9);
+    border-left: 4px solid var(--color-teal);
+    border-radius: 0 10px 10px 0;
+    color: var(--color-navy);
+  }
+  .article-content :global(blockquote p) { margin: 0 0 0.625rem; font-style: italic; }
+  .article-content :global(blockquote p:last-child) { margin: 0; font-style: normal; font-size: 0.9375rem; font-weight: 500; }
 
   /* Inline article figures, use :global() so styles reach into set:html content */
   .article-content :global(figure),
