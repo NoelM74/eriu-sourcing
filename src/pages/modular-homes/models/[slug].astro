@@ -38,7 +38,14 @@ const pageSchemas = [
     "image": `${siteUrl}${model.image}`,
     "brand": { "@type": "Brand", "name": "Ériu Modular Homes" },
     "category": "Expandable Container Home / Modular Building",
-    "offers": {
+    // Only models with an owner-confirmed FOB price carry a priced Offer.
+    "offers": model.fobFromNum ? {
+      "@type": "Offer",
+      "price": String(model.fobFromNum),
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/InStock",
+      "seller": { "@type": "ProfessionalService", "@id": `${siteUrl}/#organization` }
+    } : {
       "@type": "AggregateOffer",
       "priceCurrency": "EUR",
       "availability": "https://schema.org/InStock",
@@ -121,6 +128,7 @@ const pageSchemas = [
         </div>
           <table class="spec-table">
             <tbody>
+              {model.fobFrom && <tr><th>Price</th><td><strong>From {model.fobFrom} FOB China</strong>, a basic livable unit including simple furniture</td></tr>}
               <tr><th>Expanded (deployed)</th><td>{model.expanded}</td></tr>
               <tr><th>Internal clear dimensions</th><td>{model.internal}</td></tr>
               <tr><th>Folded (shipping)</th><td>{model.folded}</td></tr>

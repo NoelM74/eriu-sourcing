@@ -50,7 +50,7 @@ const pageSchemas = [
       {
         "@type": "Question",
         "name": "What standards does the OPGW-24G652-2S-111 comply with?",
-        "acceptedAnswer": { "@type": "Answer", "text": "The OPGW-24G652-2S-111 is designed and manufactured to IEC 60794-4-10 (aerial optical cables along electrical power lines, family specification for OPGW) and IEEE 1138-2009 (Standard for Testing and Performance of OPGW for Use on Electric Utility Power Lines). The optical fiber component complies with ITU-T G.652 (single-mode fiber characteristics). Wire components comply with IEC 61232 (aluminium-clad steel wire) and IEC 60104 (aluminium-magnesium-silicon alloy wire). Fiber color coding follows EIA/TIA 598 B. Full type test certificates from internationally accredited laboratories are available." }
+        "acceptedAnswer": { "@type": "Answer", "text": "The OPGW-24G652-2S-111 is designed and manufactured to IEC 60794-4-10 (aerial optical cables along electrical power lines, family specification for OPGW) and IEEE 1138-2009 (Standard for Testing and Performance of OPGW for Use on Electric Utility Power Lines). The optical fiber component complies with ITU-T G.652 (single-mode fiber characteristics). Wire components comply with IEC 61232 (aluminium-clad steel wire) and IEC 60104 (aluminium-magnesium-silicon alloy wire). Fiber colour coding follows EIA/TIA 598 B. Full type test certificates from internationally accredited laboratories are available." }
       },
       {
         "@type": "Question",
@@ -186,7 +186,7 @@ const pageSchemas = [
 
       <h3 class="table-heading">Cable structure</h3>
       <p class="table-note">Centre and Layer 1 are greased. Outer layer stranding direction is right-hand (Z-stranding). Designed and manufactured per IEC and IEEE standards.</p>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Cable structure (table, scrolls sideways)">
         <table class="spec-table">
           <thead><tr><th>Layer</th><th>Material</th><th>Qty</th><th>Contents</th><th>Fiber qty</th><th>Diameter</th></tr></thead>
           <tbody>
@@ -199,7 +199,7 @@ const pageSchemas = [
       </div>
 
       <h3 class="table-heading">Mechanical and electrical data</h3>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Mechanical and electrical data (table, scrolls sideways)">
         <table class="spec-table">
           <thead><tr><th>Parameter</th><th>Unit</th><th>Value</th></tr></thead>
           <tbody>
@@ -221,7 +221,7 @@ const pageSchemas = [
       </div>
 
       <h3 class="table-heading">Bending radius and temperature limits</h3>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Bending radius and temperature limits (table, scrolls sideways)">
         <table class="spec-table">
           <thead><tr><th>Parameter</th><th>Condition</th><th>Value</th></tr></thead>
           <tbody>
@@ -235,7 +235,7 @@ const pageSchemas = [
 
       <h3 class="table-heading">G.652 ULL optical fiber, in-cable performance</h3>
       <p class="table-note">Ultra-low-loss G.652 fibers in a stainless-steel hermetic tube. PMD controlled using spun fiber technology during cabling.</p>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="G.652 ULL optical fiber, in-cable performance (table, scrolls sideways)">
         <table class="spec-table">
           <thead><tr><th>Category</th><th>Parameter</th><th>Unit</th><th>Specification</th></tr></thead>
           <tbody>
@@ -258,7 +258,7 @@ const pageSchemas = [
 
       <h3 class="table-heading">Drum specifications</h3>
       <p class="table-note">OPGW shipped on non-returnable wooden drums. Both ends sealed with shrinkable caps. Weatherproof marking per customer requirements.</p>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Drum specifications (table, scrolls sideways)">
         <table class="spec-table">
           <thead><tr><th>Drum length (m)</th><th>Flange Ø D (cm)</th><th>Traverse b (cm)</th><th>Overall B (cm)</th><th>Barrel Ø d (cm)</th><th>Drum weight (kg)</th></tr></thead>
           <tbody>
@@ -418,7 +418,7 @@ const pageSchemas = [
         </details>
         <details class="faq-item">
           <summary>What standards does the OPGW-24G652-2S-111 comply with?</summary>
-          <p>The cable is designed and manufactured to IEC 60794-4-10 (family specification for OPGW on power lines) and IEEE 1138-2009 (testing and performance standard for utility OPGW). The G.652 ULL optical fibers comply with ITU-T G.652. Wire components comply with IEC 61232 (aluminium-clad steel) and IEC 60104 (aluminium-alloy wire). Fiber color coding follows EIA/TIA 598 B. Full type test certificates from independent accredited laboratories are available and can be provided to satisfy tender documentation requirements.</p>
+          <p>The cable is designed and manufactured to IEC 60794-4-10 (family specification for OPGW on power lines) and IEEE 1138-2009 (testing and performance standard for utility OPGW). The G.652 ULL optical fibers comply with ITU-T G.652. Wire components comply with IEC 61232 (aluminium-clad steel) and IEC 60104 (aluminium-alloy wire). Fiber colour coding follows EIA/TIA 598 B. Full type test certificates from independent accredited laboratories are available and can be provided to satisfy tender documentation requirements.</p>
         </details>
         <details class="faq-item">
           <summary>Why is 24 fibers the right count for most utility OPGW projects?</summary>
@@ -463,10 +463,10 @@ const pageSchemas = [
     align-items: center;
     gap: 0.5rem;
     font-size: 0.8125rem;
-    color: #7a7a7a;
+    color: var(--color-text-muted);
     margin-bottom: 1rem;
   }
-  .breadcrumb a { color: #7a7a7a; text-decoration: none; }
+  .breadcrumb a { color: var(--color-text-muted); text-decoration: none; }
   .breadcrumb a:hover { color: var(--color-emerald); }
   .product-hero h1 { margin: 0.5rem 0 1.25rem; }
   .lead {

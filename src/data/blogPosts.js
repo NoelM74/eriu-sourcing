@@ -1192,7 +1192,7 @@ export const blogPosts = [
     slug: 'canton-fair-guide-irish-buyers-2026',
     title: 'Canton Fair Autumn 2026: A Guide for Irish Buyers Attending for the First Time',
     metaTitle: 'Canton Fair Autumn 2026: Guide for Irish Buyers | Ériu',
-    metaDescription: 'Canton Fair autumn 2026 runs 15 October to 4 November in Guangzhou. Phase dates and categories, visa-free entry for Irish buyers, and how to vet the suppliers you meet.',
+    metaDescription: 'Canton Fair autumn 2026 runs 15 October to 4 November in Guangzhou. Phase dates, visa-free entry for Irish buyers, and how to vet the suppliers you meet.',
     h1: 'Canton Fair autumn 2026: a guide for Irish buyers attending for the first time',
     eyebrow: 'Trade Events',
     category: 'trade-intel',
@@ -1594,13 +1594,13 @@ export const blogPosts = [
 
 <p>Import VAT is then applied at the standard Irish rate (currently 23 per cent) across the total "Customs Value", which is the value of the goods, PLUS the shipping cost, PLUS the customs duty.</p>
 
-<p>However, the cash flow burden of paying massive VAT bills at the port has been resolved for VAT-registered Irish businesses. <strong>Postponed VAT Accounting (PVA)</strong> allows you to declare the import VAT on your bi-monthly VAT return rather than paying it physically at the harbor. By simultaneously declaring it as a liability and an input credit on the same return, the cash flow impact is neutralised. Ensure your customs broker knows you want to utilize PVA.</p>
+<p>However, the cash flow burden of paying massive VAT bills at the port has been resolved for VAT-registered Irish businesses. <strong>Postponed VAT Accounting (PVA)</strong> allows you to declare the import VAT on your bi-monthly VAT return rather than paying it physically at the harbor. By simultaneously declaring it as a liability and an input credit on the same return, the cash flow impact is neutralised. Make sure your customs broker knows you want to use PVA.</p>
 
 <h2>Summary</h2>
 
 <p>The 2026 Ireland logistics pipeline from China is highly mature, but strictly unforgiving of amateur mistakes. Use FOB terms to control your costs, partner with an experienced Irish freight forwarder who uses direct European routing, register your EORI number early, and demand precise commercial documents from the factory.</p>
 
-<p>At Ériu Sourcing, we specialize in bridging the gap between the factory floor in China and the warehouse door in Ireland. We coordinate with elite freight forwarders to ensure goods are shipped cost-effectively and clear customs smoothly. If you require an end-to-end sourcing and logistics solution, <a href="/contact/">speak to us today</a>.</p>`,
+<p>At Ériu Sourcing, we specialise in bridging the gap between the factory floor in China and the warehouse door in Ireland. We coordinate with elite freight forwarders to ensure goods are shipped cost-effectively and clear customs smoothly. If you require an end-to-end sourcing and logistics solution, <a href="/contact/">speak to us today</a>.</p>`,
     sections: [
       'Sea Freight: FCL vs LCL and Route Fundamentals',
       'Air Freight and Rail Freight',
@@ -1874,7 +1874,7 @@ export const blogPosts = [
     slug: 'ireland-april-2026-back-garden-home-rules-explained',
     title: "Ireland's Back-Garden Home Exemption (Class 3A), Explained",
     metaTitle: 'Class 3A Back-Garden Exemption Ireland, Explained | Ériu',
-    metaDescription: "Class 3A has been law since 27 July 2026. Every condition for a 32–45 m² garden home without planning permission, the 14-day notice, and what changed from the draft.",
+    metaDescription: "Class 3A has been law since 27 July 2026. Every condition for a 32–45 m² garden home without planning permission, the 14-day notice, and what changed.",
     h1: "Ireland's back-garden home exemption (Class 3A), explained",
     eyebrow: 'Regulations Explained',
     category: 'modular-homes',
@@ -2102,7 +2102,7 @@ export const blogPosts = [
     slug: 'rent-a-room-garden-home-tax-free-income-ireland',
     title: 'Is Rent from a Garden Home Tax-Free in Ireland? What Revenue Actually Says',
     metaTitle: 'Garden Home Rent & Rent-a-Room: What Revenue Says | Ériu',
-    metaDescription: 'Is rent from a back-garden home tax-free under Rent-a-Room? Revenue says a unit not attached to the house cannot qualify. The real after-tax numbers, and the RTB position.',
+    metaDescription: 'Is rent from a back-garden home tax-free under Rent-a-Room? Revenue says a detached unit cannot qualify. The real after-tax numbers and the RTB position.',
     h1: 'Is rent from a garden home tax-free in Ireland? What Revenue actually says',
     eyebrow: 'The Income Angle',
     category: 'modular-homes',
@@ -2998,7 +2998,7 @@ export const blogPosts = [
     slug: 'eu-de-minimis-ends-3-euro-duty-china-parcels-ireland',
     title: "The End of De Minimis: What the EU's €3 Parcel Duty Means for Irish Businesses Buying from China",
     metaTitle: 'EU €3 Parcel Duty & De Minimis: Irish Importer Guide | Ériu',
-    metaDescription: "The EU's €150 duty exemption ended on 1 July 2026. What the €3 duty on low-value parcels means for Irish businesses buying from China, and when bulk importing wins.",
+    metaDescription: "The EU's €150 duty exemption ended on 1 July 2026. What the €3 duty on low-value parcels means for Irish firms buying from China, and when bulk importing wins.",
     h1: "The end of de minimis: what the EU's €3 parcel duty means for Irish businesses buying from China",
     eyebrow: 'Trade Intelligence',
     category: 'trade-intel',
@@ -3097,7 +3097,7 @@ export const blogPosts = [
     slug: 'cbam-irish-importers-chinese-steel-aluminium-2026',
     title: 'CBAM for Irish Importers: What the EU Carbon Border Tax Means for Steel and Aluminium from China',
     metaTitle: 'CBAM for Irish Importers of Chinese Steel (2026) | Ériu',
-    metaDescription: "CBAM's definitive phase began on 1 January 2026. Which Chinese steel and aluminium goods are covered, the 50-tonne exemption, authorised declarant status, and what it costs.",
+    metaDescription: "CBAM's definitive phase began on 1 January 2026. Which Chinese steel and aluminium goods it covers, the 50-tonne exemption, declarant status and the cost.",
     h1: 'CBAM for Irish importers: what the EU carbon border tax means for steel and aluminium from China',
     eyebrow: 'Compliance',
     category: 'compliance',

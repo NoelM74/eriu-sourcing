@@ -16,6 +16,9 @@ export const modularHomeModels = [
     slug: '20ft-expandable',
     id: '20ft',
     name: '20ft Expandable',
+    // Owner, 2026-10-11: €12,995 FOB China, basic livable unit including simple furniture.
+    fobFromNum: 12995,
+    fobFrom: '€12,995',
     h1: '20ft Expandable Container Home, Spec Sheet for Ireland',
     metaTitle: '20ft Expandable Container Home Ireland: Specs & Price | Ériu',
     metaDescription: 'The 20ft expandable container home, folds to 2.2 m, opens to 6.3 m on site for ~34 m². A compact back-garden auxiliary dwelling, compliant with Irish regs.',

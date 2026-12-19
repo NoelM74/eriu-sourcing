@@ -34,10 +34,13 @@ const stats = [
 // Same brand, same category first, then the rest of the brand.
 const more = [...b.models.filter((x) => x.slug !== m.slug && x.category === m.category), ...b.models.filter((x) => x.slug !== m.slug && x.category !== m.category)].slice(0, 4);
 
+// "an adventure motorcycle", "a maxi scooter": category plus the right noun and article.
+const typeNoun = /scooter/i.test(m.category) ? m.category.toLowerCase() : `${m.category.toLowerCase()} motorcycle`;
+const typeLabel = `${/^[aeiou]/i.test(typeNoun) ? 'an' : 'a'} ${typeNoun}`;
 const specLine = [k.engine, k.power, k.torque && `${k.torque} torque`, k.weight, k.seat && `a ${k.seat} seat`].filter(Boolean).join(', ');
 const faqs = [
   { q: `Can I buy the ${name} wholesale?`, a: `Yes. We supply the ${name} to dealers, importers and fleet operators at factory prices, FOB China or delivered to your country, with freight and lead time confirmed in your quote. We sell to the trade only, not single bikes to private riders.` },
-  ...(specLine ? [{ q: `What are the ${name}'s main specifications?`, a: `The ${name} is a ${m.category.toLowerCase()} with ${specLine}. The full specification table on this page lists every figure ${b.name} publishes.` }] : []),
+  ...(specLine ? [{ q: `What are the ${name}'s main specifications?`, a: `The ${name} is ${typeLabel} with ${specLine}. The full specification table on this page lists every figure ${b.name} publishes.` }] : []),
   { q: `Can I mix the ${name} with other models in one order?`, a: `Yes. You can combine the ${m.name} with other ${b.name} models and with Benda, Kove, Cyclone, Kymco and Lifan bikes in the same order.` },
   { q: `Can I see the ${name} before I order?`, a: 'Yes. You can visit and see the bikes in Zhengzhou by appointment, and we arrange the visit. Every order is inspected before it ships.' },
 ];

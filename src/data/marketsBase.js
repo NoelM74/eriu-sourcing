@@ -38,7 +38,7 @@ export const marketsBase = {
   canada: {
     slug: 'canada', short: 'Canada', name: 'Canada', label: 'Canada', demonym: 'Canadian', schemaArea: { "@type": "Country", "name": "Canada" },
     hubTitle: 'China Sourcing Agent for Canadian Importers | Ériu',
-    hubDescription: 'Sourcing team in Shenzhen and Zhengzhou buying factory-direct for Canadian importers, with ISED and electrical certification checked and inspection before shipping.',
+    hubDescription: 'Our Shenzhen and Zhengzhou team buys factory-direct for Canadian importers, with ISED and electrical certification checked and goods inspected first.',
     hubH1: 'Factory-direct from China to Canada, certified for Canadian rules before you pay.',
     hubLead: 'An Irish-run team of 53 on the ground in Shenzhen and Zhengzhou, buying direct for Canadian retailers, repair shops and brands. We check ISED and electrical certification for your products and inspect every order before it ships.',
     shipping: [
@@ -60,7 +60,7 @@ export const marketsBase = {
   uae: {
     slug: 'uae', short: 'UAE', name: 'the UAE', label: 'UAE & Gulf', demonym: 'UAE', schemaArea: [{ "@type": "Country", "name": "United Arab Emirates" }, { "@type": "Place", "name": "Gulf Cooperation Council" }],
     hubTitle: 'China Sourcing Agent for UAE & Gulf Importers | Ériu',
-    hubDescription: 'Sourcing team in Shenzhen and Zhengzhou buying factory-direct for UAE and Gulf importers and re-exporters, with TDRA and conformity rules checked before shipping.',
+    hubDescription: 'Our Shenzhen and Zhengzhou team buys factory-direct for UAE and Gulf importers and re-exporters, with TDRA and conformity rules checked before shipping.',
     hubH1: 'Factory-direct from China to Dubai and the Gulf, with the approvals checked before you pay.',
     hubLead: 'Dubai trades with half the world. We buy direct in Shenzhen for UAE importers, wholesalers and re-exporters, check the approvals your products need, and inspect every order before it ships to Jebel Ali or your door.',
     shipping: [

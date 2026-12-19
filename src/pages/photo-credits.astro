@@ -14,6 +14,7 @@ const credits = Object.values(photoCredits);
     <span class="section-eyebrow">Legal</span>
     <h1>Photo credits</h1>
     <p>Some photographs on this site are openly licensed work by other photographers. We are grateful to them. Each is credited below with its licence. Photos not listed here are our own or created for this site.</p>
+    <h2 class="sr-only">Credits</h2>
     <ul class="credits">
       {credits.map((c) => (
         <li><a href={c.src} rel="noopener nofollow">{c.title}</a> by {c.by}, licensed <a href={c.licenseUrl} rel="noopener nofollow license">{c.license}</a>. Resized and cropped for this site.</li>
@@ -27,5 +28,5 @@ const credits = Object.values(photoCredits);
   h1 { margin: .5rem 0 1rem; }
   .credits { margin: 1.5rem 0 3rem; padding-left: 1.25rem; line-height: 1.7; }
   .credits li { margin-bottom: .5rem; }
-  .credits a { color: var(--color-emerald); }
+  .credits a { color: var(--color-emerald); text-decoration: underline; text-underline-offset: 3px; }
 </style>

@@ -561,7 +561,7 @@ export const partsProducts = [
     group: 'devices',
     nav: 'Mixed Trade Orders',
     title: 'Mixed Wholesale Phone & Parts Orders from Shenzhen | Ériu',
-    description: 'Mix used iPhones, new Android phones, screens, batteries and accessories in one wholesale order. Tested in Shenzhen, shipped worldwide to phone and repair businesses.',
+    description: 'Mix used iPhones, new Android phones, screens, batteries and accessories in one wholesale order. Tested in Shenzhen, shipped worldwide to phone businesses.',
     eyebrow: 'Mixed wholesale orders',
     h1: 'Phones, screens and accessories. One order. One tested shipment.',
     sub: 'Wholesale for phone shops and repair businesses that restock across models. Mix phones, parts and accessories in one tested shipment, sized to what you can actually sell. Not for single phones or screens.',

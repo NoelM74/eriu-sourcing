@@ -250,8 +250,8 @@ const modes = [
   .split-text p { color: var(--color-slate); margin-bottom: 1rem; }
   .split-text strong { color: var(--color-navy); }
   .split-media img { width: 100%; height: auto; border-radius: var(--radius-lg); }
-  .micro-note { font-size: .875rem; color: #6b7280; font-style: italic; }
-  .inline-link { color: var(--color-emerald); font-weight: 600; font-size: .9375rem; text-decoration: none; }
+  .micro-note { font-size: .875rem; color: var(--color-text-muted); font-style: italic; }
+  .inline-link { color: var(--color-emerald); font-weight: 600; font-size: .9375rem; text-decoration: underline; text-underline-offset: 3px; }
   .inline-link:hover { text-decoration: underline; }
 
   /* HUNGARY GATEWAY CALLOUT */
@@ -262,7 +262,7 @@ const modes = [
   @media (max-width: 760px) { .gateway-callout { grid-template-columns: 1fr; } }
 
   /* FAQ */
-  .faq-updated { font-size: .8125rem; color: #888; margin: .25rem 0 1.5rem; }
+  .faq-updated { font-size: .8125rem; color: var(--color-text-muted); margin: .25rem 0 1.5rem; }
   .faq-list { display: flex; flex-direction: column; gap: 0; }
   .faq-item { border-bottom: 1px solid rgba(15, 33, 49, .1); }
   .faq-item summary { font-weight: 600; font-size: 1rem; color: var(--color-navy); cursor: pointer; padding: 1.25rem 0; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
@@ -270,7 +270,7 @@ const modes = [
   .faq-item summary::after { content: '+'; font-size: 1.25rem; font-weight: 300; color: var(--color-emerald); flex-shrink: 0; transition: transform .2s ease; }
   .faq-item[open] summary::after { transform: rotate(45deg); }
   .faq-item p { padding: 0 0 1.25rem; color: #4a4a4a; font-size: .9375rem; margin: 0; line-height: 1.65; max-width: none; }
-  .source-note { font-size: .8125rem; color: #8a8a8a; margin-top: 1.5rem; line-height: 1.6; }
+  .source-note { font-size: .8125rem; color: var(--color-text-muted); margin-top: 1.5rem; line-height: 1.6; }
 
   @media (max-width: 900px) {
     .modes-head { display: none; }

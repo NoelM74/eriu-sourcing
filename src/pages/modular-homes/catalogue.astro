@@ -5,7 +5,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const title = "Modular Homes Catalogue 2027, Free PDF | Ériu Modular";
-const description = "Free 72-page Ériu Modular catalogue for Ireland and Australia: expandable homes, a steel villa, container units, light steel frame, cabins and capsules, with floor plans.";
+const description = "Free 72-page Ériu Modular catalogue for Ireland and Australia: expandable homes, a steel villa, container units, light steel frame, cabins and capsules.";
 const canonical = "/modular-homes/catalogue/";
 const siteUrl = "https://eriusourcing.com";
 const PDF = "/downloads/Eriu-Modular-Catalogue-2027.pdf";
@@ -69,7 +69,7 @@ const inside = [
         <div data-cat-form>
           <h2 class="form-heading">Get the catalogue</h2>
           <div data-fs-error class="form-msg form-msg--error" role="alert"><strong>Something went wrong.</strong> Please try again, or email <a href="mailto:hello@eriusourcing.com">hello@eriusourcing.com</a> and we'll send it.</div>
-          <form id="catalogue-form">
+          <form id="catalogue-form" method="POST" action="https://formspree.io/f/xzdkoabw">
             <div class="form-grid">
               <div class="field"><label for="name">Your name <span class="req">*</span></label><input type="text" id="name" name="name" autocomplete="name" required minlength="2" data-fs-field /><span class="field-error" data-fs-error="name"></span></div>
               <div class="field"><label for="email">Email <span class="req">*</span></label><input type="email" id="email" name="email" autocomplete="email" required data-fs-field /><span class="field-error" data-fs-error="email"></span></div>
