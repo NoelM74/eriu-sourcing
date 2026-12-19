@@ -20,6 +20,7 @@ const message = isPhones && isGerman
   : "Hi Noel, I'm interested in sourcing from China to Ireland.";
 ---
 
+<aside aria-label="WhatsApp chat">
 <a
   href={`https://wa.me/${number}?text=${encodeURIComponent(message)}`}
   class="wa-float"
@@ -32,6 +33,7 @@ const message = isPhones && isGerman
   </svg>
   <span class="wa-float-label">WhatsApp</span>
 </a>
+</aside>
 
 <script>
   // Fade the floating button out while the footer is on screen, so it never
@@ -62,7 +64,8 @@ const message = isPhones && isGerman
     gap: 0.5rem;
     padding: 0.75rem 1.125rem 0.75rem 0.875rem;
     background-color: #25D366;
-    color: #ffffff;
+    /* Navy on WhatsApp green is 8:1; white on this green fails WCAG at 2:1 */
+    color: #0F2131;
     border-radius: 999px;
     text-decoration: none;
     font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;

@@ -3419,6 +3419,549 @@ export const blogPosts = [
       { text: 'Get a quote', href: '/contact/' },
     ],
   },
+  {
+    slug: 'import-prefab-container-home-china-australia-2026',
+    title: 'Importing a Prefab or Expandable Container Home from China to Australia: The 2026 Guide',
+    metaTitle: 'Import a Prefab Home from China to Australia (2026) | Ériu',
+    metaDescription: 'Duty, GST, ChAFTA, the asbestos ban, NCC approval and granny-flat rules: what it takes to import a prefab or expandable container home into Australia.',
+    h1: 'Importing a prefab or expandable container home from China to Australia: the 2026 guide',
+    eyebrow: 'Modular Homes · Australia',
+    category: 'modular-homes',
+    market: 'australia',
+    primaryKeyword: 'import prefab home from China to Australia',
+    secondaryKeywords: ['expandable container home Australia', 'can you import a house from China to Australia', 'container home council approval', 'prefabricated building import duty Australia ChAFTA', 'asbestos imported prefab buildings Australia'],
+    intent: 'informational',
+    targetReader: 'Australian home owners, builders and developers thinking about importing a prefab, modular or expandable container home from a Chinese factory, who want to know the duty, the approvals and the traps before they pay a deposit',
+    estimatedWordCount: 1800,
+    publishDate: '2026-12-19',
+    draft: false,
+    body: `<p class="article-summary"><strong>The short answer:</strong> yes, you can import a prefab or expandable container home from China to Australia, and plenty of people do. Prefabricated buildings carry a 5% general rate of customs duty, but a home that originates in China enters duty-free under the China-Australia Free Trade Agreement (ChAFTA) if it ships with a valid certificate of origin. You then pay 10% GST. The duty is the easy part. What decides whether an import goes well is proving the building contains no asbestos before it leaves China, and confirming it can be approved under the National Construction Code and your state's planning rules before you order.</p>
+
+<h2>What duty and GST will you pay?</h2>
+
+<p>Australia's Customs Tariff puts prefabricated buildings under heading 9406. The tariff's own notes say this includes "modular building units" of steel, normally the size and shape of a shipping container and substantially or completely fitted out inside, which is exactly what an expandable container home is. All three subheadings carry the same general rate:</p>
+
+<ul>
+  <li><strong>9406.10.00</strong> prefabricated buildings of wood: 5%</li>
+  <li><strong>9406.20.00</strong> modular building units of steel: 5%</li>
+  <li><strong>9406.90.00</strong> other prefabricated buildings: 5%</li>
+</ul>
+
+<p>ChAFTA removed Australian tariffs on goods that originate in China, so with the right paperwork that 5% falls to zero. The paperwork is a <strong>ChAFTA certificate of origin</strong>, applied for by the Chinese exporter or factory and issued by an authorised body in China before or at the time of export. It must be in English, signed and stamped, and it stays valid for 12 months from issue. No certificate, no preference: your broker enters the goods at the general rate and you pay the 5%.</p>
+
+<p>GST is 10% of the <strong>value of the taxable importation</strong>. The Australian Border Force calculates that as the customs value of the goods, plus the cost of international transport and insurance to Australia, plus any duty. Registered businesses claim it back through their BAS. Private buyers don't.</p>
+
+<p>An illustration with round numbers: a unit with a customs value of AUD 30,000 and AUD 4,000 of freight and insurance. With a ChAFTA certificate, duty is nil and GST is AUD 3,400. Without one, duty is AUD 1,500 and GST rises to AUD 3,550, so the missing certificate costs you AUD 1,650. Add your customs broker's fee, port and terminal charges, and the ABF's import processing charge on top.</p>
+
+<h2>Asbestos: the rule that sinks shipments</h2>
+
+<p>Australia banned asbestos at the end of 2003, and importing it is prohibited. The border standard is nil. It doesn't matter that the factory's country allows a small lawful percentage, or that a product is labelled "asbestos free". The ABF says plainly that testing done overseas and certified asbestos free will not always meet Australia's requirements.</p>
+
+<p>Prefab buildings from China are a known risk. The ABF's own published detection records include chrysotile asbestos found in cement fibre boards shipped <strong>as part of prefabricated house kits from China</strong>, on several separate occasions, and in the fibre-board outer layers of sandwich panels sold as wall panels. Gaskets made in countries that still use asbestos are flagged as a risk too.</p>
+
+<p>If the ABF suspects asbestos, it detains and examines the goods. The importer pays for sampling by a competent person, testing and storage. Goods that fail are seized, and fines are possible. For a whole house in a container, that can mean months of delay and a bill larger than any saving.</p>
+
+<p>How to protect yourself:</p>
+
+<ul>
+  <li><strong>Put nil asbestos in the contract,</strong> covering every board, panel, gasket, sealant and adhesive in the unit, and the factory's suppliers of them.</li>
+  <li><strong>Test before it ships.</strong> The ABF accepts testing by a laboratory accredited by NATA in Australia, or by an overseas laboratory accredited by a body that has a mutual recognition arrangement with NATA. Check that the laboratory's scope of accreditation covers asbestos testing and is in date.</li>
+  <li><strong>Sample the high-risk materials:</strong> fibre cement and other boards, sandwich-panel facings, floor sheets and gaskets. A report that covers only the steel frame proves very little.</li>
+</ul>
+
+<figure class="article-figure">
+  <img src="/images/modular-homes-factory-zhengzhou-floor.webp" alt="Expandable container home units in production on a Chinese modular factory floor" loading="lazy" width="1280" height="960">
+  <figcaption>The time to sample boards and panels for asbestos testing is on the factory floor, before the unit is closed up and loaded</figcaption>
+</figure>
+
+<h2>Will it pass the National Construction Code?</h2>
+
+<p>A home that people live in is a Class 1a building under the National Construction Code (NCC), and a granny flat is too. The NCC applies whether the house is built on site in Brisbane or in a factory in China. Your council or private certifier will approve the building against the same rules either way, so you need the evidence to show them.</p>
+
+<p>The areas that catch out imported homes:</p>
+
+<ul>
+  <li><strong>Wind.</strong> The frame and fixings must suit your site's wind classification. Housing in cyclonic regions C and D needs a much stronger design than a typical suburban site.</li>
+  <li><strong>Bushfire.</strong> On bushfire-prone land, the site's bushfire attack level (BAL) sets requirements for cladding, glazing, vents and gaps.</li>
+  <li><strong>Energy efficiency.</strong> Most states now apply the NCC 2022 energy standard for new homes, and NSW applies its own BASIX scheme. A thin factory-standard insulation package and single glazing won't get there.</li>
+  <li><strong>Waterproofing, condensation and termite management,</strong> which the certifier will also check.</li>
+</ul>
+
+<p>The practical step is to have a local engineer or certifier review the factory's drawings and specifications <strong>before</strong> you order. Then the factory builds to the upgraded specification, which is far cheaper than retrofitting in Australia. Expandable units have hinged or sliding wings, so ask for structural calculations that cover the unit in its opened position, not just as a closed box.</p>
+
+<h2>Electrical, plumbing and glazing: the parts most often re-done</h2>
+
+<p>These are the components most likely to be ripped out if they're not specified for Australia from day one.</p>
+
+<ul>
+  <li><strong>Electrical.</strong> Wiring must comply with the Australian wiring rules (AS/NZS 3000), and a licensed electrician in your state must connect and certify the installation. Electrical equipment in scope of the Electrical Equipment Safety System (EESS) must be registered by an Australian responsible supplier and carry the RCM mark. Order the unit with Australian sockets, switchgear and cable, and expect your electrician to inspect the factory work before signing it off.</li>
+  <li><strong>Plumbing.</strong> Taps, mixers, valves and pipe must be WaterMark certified to be installed in an Australian plumbing system, and a licensed plumber makes the connections.</li>
+  <li><strong>Glazing.</strong> Safety glass must be marked to AS/NZS 2208 and installed to AS 1288. Windows and doors are rated to AS 2047 for wind and water.</li>
+</ul>
+
+<p>You have two options: order the unit with Australian-certified components fitted at the factory, or order it with those items left out and fit them locally. Either can work. What doesn't work is assuming Chinese or European fittings will pass.</p>
+
+<h2>Planning approval: granny flats, studios and council rules</h2>
+
+<p>Each state runs its own planning system, and councils add their own rules on top.</p>
+
+<p>In <strong>New South Wales</strong>, a secondary dwelling can be approved as complying development, a fast-track route through a council or private certifier, if it meets the conditions in Schedule 1 of the Housing SEPP. One of those conditions is a lot of at least 450 m². The standard definition of a secondary dwelling caps its floor area at 60 m² unless the local plan allows more. Some councils have published guidance saying certain manufactured or relocatable homes don't meet the requirements, so check your council's position early.</p>
+
+<p><strong>Victoria</strong> introduced a pathway for small second dwellings of up to 60 m² that removed the need for a planning permit in many cases, although a building permit is still needed. Queensland, Western Australia, South Australia and Tasmania each have their own rules. Whatever the state, you'll need building approval, and you may need planning approval too.</p>
+
+<p>A non-habitable outbuilding such as a shed or garage is a Class 10a building with lighter requirements, but you can't legally live in it. If people will sleep there, plan for a Class 1a approval from the start.</p>
+
+<h2>Biosecurity and shipping</h2>
+
+<p>Every container is subject to biosecurity control by the Department of Agriculture, Fisheries and Forestry (DAFF). Wood packaging and timber components must be treated and marked to the ISPM 15 standard or otherwise meet DAFF's import conditions, and the container must arrive clean. Between 1 September and 30 April, brown marmorated stink bug seasonal measures apply to certain goods made in or shipped from listed countries. Check DAFF's current country and goods lists with your broker before booking.</p>
+
+<p>Container homes are sold <strong>FOB China</strong>: the price covers the unit loaded at the Chinese port. Your freight forwarder books the sea freight, and your customs broker handles the entry, biosecurity and GST. At the other end you need a crane, site access for a truck, prepared footings, and licensed trades to make the connections.</p>
+
+<h2>What does it cost, and where are the real savings?</h2>
+
+<p>Ériu Modular's 20 ft expandable unit starts at <strong>€12,995 FOB China</strong>, a basic livable unit including simple furniture. Sea freight, Australian duty and GST, certification and approvals, footings, crane hire, connections and installation are all on top, and you arrange them locally. We supply the unit and ship it. We don't install it.</p>
+
+<p>The saving is real on the building itself. It shrinks if the unit needs reworking after it lands. So spend on the certifier's review and on Australian-specified components up front, and compare a full landed and installed budget with a local quote, not the factory price with a local quote.</p>
+
+<h2>A checklist before you pay a deposit</h2>
+
+<ol>
+  <li><strong>Confirm the planning pathway</strong> with your council or a private certifier: complying development, planning permit or full development approval.</li>
+  <li><strong>Have a certifier or engineer review the factory drawings</strong> against the NCC, your wind classification, BAL and the energy rules.</li>
+  <li><strong>Specify Australian components:</strong> RCM-marked electrical equipment, WaterMark plumbing, AS/NZS 2208 safety glass.</li>
+  <li><strong>Write nil asbestos into the contract</strong> and arrange accredited testing of boards, panels and gaskets before shipment.</li>
+  <li><strong>Get the ChAFTA certificate of origin</strong> issued with the shipping documents.</li>
+  <li><strong>Appoint a customs broker and freight forwarder</strong> and check the biosecurity conditions for your shipping dates.</li>
+  <li><strong>Prepare the site:</strong> footings, crane access and licensed trades booked for the connections.</li>
+</ol>
+
+<p>Ériu Modular supplies expandable and container homes to buyers in Ireland and Australia, with Australian sockets and fittings available. Our team in China can arrange inspection and asbestos sampling at the factory before your unit is loaded. <a href="/modular-homes/catalogue/">Download the catalogue</a> to see the range, or <a href="/contact/?interest=modular-quote">send us your project details</a> for a factory quote.</p>
+
+<p class="article-note">This article is general guidance, not legal, tax or building advice. Duty rates, approval pathways and biosecurity conditions change, so confirm the current position with your customs broker, the Australian Border Force, DAFF and your council or certifier before you order.</p>`,
+    excerpt: 'Can you import a house from China to Australia? Yes. The duty under heading 9406, how ChAFTA takes it to zero, GST, the nil-asbestos rule that sinks shipments, NCC and granny-flat approvals, and a checklist before you pay a deposit.',
+    image: '/images/modular-homes-20ft-expandable.webp',
+    imageAlt: '20 ft expandable container home exterior, importing a prefab home from China to Australia',
+    sections: [
+      'What duty and GST will you pay?',
+      'Asbestos: the rule that sinks shipments',
+      'Will it pass the National Construction Code?',
+      'Electrical, plumbing and glazing: the parts most often re-done',
+      'Planning approval: granny flats, studios and council rules',
+      'Biosecurity and shipping',
+      'What does it cost, and where are the real savings?',
+      'A checklist before you pay a deposit',
+    ],
+    faq: [
+      { q: 'Is there import duty on a prefab home from China to Australia?', a: 'Prefabricated buildings, including steel modular units the size of a shipping container, fall under tariff heading 9406 with a 5% general rate of duty. A home that originates in China enters duty-free under ChAFTA if it ships with a valid ChAFTA certificate of origin. GST of 10% applies on the customs value plus freight, insurance and any duty.' },
+      { q: 'Do I need council approval for a container home in Australia?', a: 'Almost always. A home people live in is a Class 1a building under the National Construction Code and needs building approval, and many sites also need planning approval. In NSW a granny flat can go through complying development if it meets the Housing SEPP conditions, including a lot of at least 450 m². Check your council or a private certifier before you order.' },
+      { q: 'What happens if asbestos is found in an imported prefab building?', a: 'The Australian Border Force can detain the goods and require the importer to pay for sampling, testing and storage. Goods containing asbestos are seized and fines are possible. Australia applies a nil standard, so overseas "asbestos free" certificates are not always accepted. Use a laboratory accredited by NATA or by a body with a mutual recognition arrangement with NATA.' },
+      { q: 'Does Ériu deliver and install modular homes in Australia?', a: 'No. Ériu Modular units are sold FOB China, loaded at the Chinese port. Your freight forwarder handles sea freight, your customs broker handles the entry, and a local builder and licensed trades handle the site work and connections. We supply the unit, the documents and pre-shipment checks.' },
+    ],
+    relatedSlugs: ['importing-building-materials-china-australia-guide', 'prefab-container-homes-europe-cost-regulations-glamping-2026', 'pre-shipment-inspection-china-irish-importers-quality-control'],
+    internalLinks: [
+      { text: 'Ériu Modular homes range', href: '/modular-homes/' },
+      { text: 'Download the modular catalogue', href: '/modular-homes/catalogue/' },
+      { text: 'Sourcing from China for Australian businesses', href: '/australia/' },
+      { text: 'Request a modular quote', href: '/contact/?interest=modular-quote' },
+    ],
+  },
+
+  {
+    slug: 'importing-building-materials-china-australia-guide',
+    title: 'Importing Building Materials from China to Australia: Duty, GST, Asbestos and Standards (2026)',
+    metaTitle: 'Importing Building Materials from China to Australia | Ériu',
+    metaDescription: 'Duty and GST on Chinese building materials, ChAFTA certificates, anti-dumping, the nil-asbestos rule, and WaterMark, RCM and glass standards in Australia.',
+    h1: 'Importing building materials from China to Australia: duty, GST, asbestos and standards',
+    eyebrow: 'Compliance · Australia',
+    category: 'compliance',
+    primaryKeyword: 'importing building materials from China to Australia',
+    secondaryKeywords: ['ChAFTA certificate of origin building materials', 'import duty building materials Australia', 'asbestos testing imported building products', 'anti-dumping duty China Australia steel aluminium', 'WaterMark RCM imported products'],
+    intent: 'informational',
+    targetReader: 'Australian builders, developers, merchants and importers buying tiles, stone, aluminium windows, cladding, plumbing fittings, lighting and other building products direct from Chinese factories',
+    estimatedWordCount: 1350,
+    publishDate: '2026-12-19',
+    draft: false,
+    body: `<p class="article-summary"><strong>The short answer:</strong> most building materials carry a 5% general rate of duty in Australia, and goods that originate in China usually enter duty-free under ChAFTA if they ship with a certificate of origin. GST is 10%. Two things the free trade agreement does not touch: <strong>anti-dumping duties</strong>, which apply to some Chinese steel and aluminium products whatever the FTA says, and the <strong>nil-asbestos rule</strong>, which the Australian Border Force enforces at the port. After that, whether a product can actually be installed depends on Australian standards: WaterMark for plumbing, RCM for electrical, AS/NZS 2208 for glass.</p>
+
+<h2>Duty: the 5% that ChAFTA removes</h2>
+
+<p>The Customs Tariff sets a general rate for every product code. For most building products it is 5%. A few examples from the current schedule:</p>
+
+<ul>
+  <li><strong>Aluminium bars, rods and profiles</strong> (7604): 5%</li>
+  <li><strong>Aluminium doors, windows and their frames</strong> (7610.10.00): 5%</li>
+  <li><strong>Ceramic and porcelain floor and wall tiles</strong> (6907): 5% on most lines, with some small-format tiles and mosaics free</li>
+  <li><strong>Worked marble and granite</strong> (6802.91 and 6802.93): 5%</li>
+  <li><strong>Prefabricated structural components</strong> of cement or concrete (6810.91.00): 5%</li>
+  <li><strong>Taps, valves and similar fittings</strong> (8481.80.90): 5%</li>
+</ul>
+
+<p>Under ChAFTA, Australia's tariffs on Chinese-origin goods have been eliminated, so these rates fall to zero for goods that qualify. To claim it you need a <strong>ChAFTA certificate of origin</strong>, issued by an authorised body in China before or at the time of export, in English, signed and stamped, and valid for 12 months. If the total customs value of the originating goods is AUD 1,000 or less, no proof of origin is needed. Above that, a missing certificate means paying the full 5%.</p>
+
+<h2>GST and the landed cost</h2>
+
+<p>GST is 10% of the <strong>value of the taxable importation</strong>: the customs value, plus international transport and insurance to Australia, plus customs duty. The ABF's formula also adds any dumping or countervailing duty, so an anti-dumping duty raises your GST bill as well. Registered businesses can claim the GST back, and some can defer it to their BAS.</p>
+
+<p>Build your landed cost from the factory price, sea freight and insurance, duty (nil with a certificate), any dumping duty, GST, customs broker fees, port and terminal charges, the import processing charge and local delivery. Our guide to <a href="/blog/real-landed-cost-importing-from-china-ireland/">real landed cost</a> is written for Irish buyers, but the method is the same.</p>
+
+<h2>Anti-dumping duties: the FTA doesn't cover them</h2>
+
+<p>Australia's Anti-Dumping Commission investigates products sold into Australia below their normal value, and the government can impose dumping and countervailing duties on them. These sit on top of normal duty, and ChAFTA does not remove them.</p>
+
+<p>Chinese steel and aluminium products are the main targets. Products that have been subject to Australian anti-dumping measures, reviews or investigations include <strong>aluminium extrusions, hollow structural sections, zinc-coated (galvanised) steel and steel reinforcing bar</strong>, with several cases active during 2026. Rates often differ by exporter, so the same profile can carry a different duty depending on which factory made it.</p>
+
+<p>Before you order any steel or aluminium product, check the Anti-Dumping Commission's Dumping Commodity Register for your product and country, and give your customs broker the factory's exact name. Measures are reviewed and changed regularly, so check at the time you order, not the time you last imported.</p>
+
+<h2>Asbestos: nil means nil</h2>
+
+<p>Importing asbestos into Australia is prohibited, and the border standard is nil. Some countries allow goods with asbestos below a threshold to be labelled or certified asbestos free. The ABF warns that those overseas certificates will not always meet Australia's requirements.</p>
+
+<p>The ABF's published detections show where the risk sits for building products from China:</p>
+
+<ul>
+  <li><strong>Cement fibre boards,</strong> including boards shipped with other building goods and as part of prefabricated house kits</li>
+  <li><strong>Sandwich panels</strong> with fibre-board outer layers, sold as wall panels</li>
+  <li><strong>Natural stone:</strong> naturally occurring asbestos has been detected in green marble shipped from China</li>
+  <li><strong>Gaskets</strong> designed to resist heat or moisture, made in countries that still use asbestos</li>
+</ul>
+
+<p>The ABF accepts test results from a laboratory accredited by NATA in Australia, or from an overseas laboratory accredited by a body with a mutual recognition arrangement with NATA, using a recognised microscopy method. Check that the laboratory's scope covers the test and is in date. If the ABF suspects asbestos, it detains the goods and the importer pays for sampling, testing and storage. Goods that fail are seized.</p>
+
+<p>The ABF's advice to importers is to write nil asbestos into supplier contracts, test before shipping, and avoid suppliers who also make asbestos products or can't show where their raw materials come from. Importers with their own supply-chain assurance can also avoid clearance delays.</p>
+
+<h2>Product standards that decide whether it can be installed</h2>
+
+<p>Clearing customs is one test. Being allowed to install the product is another, and it's where cheap imports most often fail.</p>
+
+<ul>
+  <li><strong>Plumbing:</strong> taps, mixers, valves, pipe and fittings must be <strong>WaterMark</strong> certified before a licensed plumber can install them.</li>
+  <li><strong>Electrical:</strong> lighting, switchgear, cable and other electrical equipment must meet Australian safety and EMC requirements and carry the <strong>RCM</strong> mark. Equipment in scope of the Electrical Equipment Safety System (EESS) must be registered by an Australian responsible supplier, which is often the importer.</li>
+  <li><strong>Glass:</strong> safety glass is marked to <strong>AS/NZS 2208</strong> and selected and installed to AS 1288. Windows and external doors are rated to <strong>AS 2047</strong>.</li>
+  <li><strong>Reinforcing steel:</strong> bar and mesh to AS/NZS 4671.</li>
+  <li><strong>Cladding:</strong> external walls of many multi-storey buildings must meet the NCC's combustibility rules, and NSW has banned aluminium composite panels with a core of more than 30% polyethylene on many building types since 2018. Ask for the fire test report and core composition, not a brochure.</li>
+  <li><strong>Timber and plywood:</strong> regulated timber products fall under the Illegal Logging Prohibition Act, which requires importers to carry out due diligence on legal sourcing. Wood packaging must meet ISPM 15 or other DAFF import conditions.</li>
+</ul>
+
+<p>For less conventional products, a CodeMark certificate is one recognised way to show a building product complies with the National Construction Code. It's voluntary, but it makes a certifier's job much easier.</p>
+
+<figure class="article-figure">
+  <img src="/images/sydney-building-materials-project-2.webp" alt="Aluminium-framed glazed doors and window profiles fitted on an Australian building project" loading="lazy" width="1100" height="825">
+  <figcaption>Aluminium-framed glazing on a Sydney project, sourced from China through Ériu for an Australian building materials importer</figcaption>
+</figure>
+
+<h2>How we work with Australian buyers</h2>
+
+<p>Our team works from Shenzhen and Zhengzhou, visiting factories, checking documents and inspecting goods before they ship. One of our Australian clients is a Sydney building materials importer:</p>
+
+<blockquote><p>"We've been working with Ériu and Noel for a number of years now to source building materials for large commercial and residential projects here in Australia. I visit China twice a year to see the factories, and besides that Noel and his team look after everything else all year round. Highly recommended."</p><p>George S., building materials importer, Sydney</p></blockquote>
+
+<p>For each order we check the product against the Australian standard it has to meet, collect the test reports and certificates before shipment, and make sure the ChAFTA certificate of origin travels with the shipping documents.</p>
+
+<h2>A checklist before you order</h2>
+
+<ol>
+  <li><strong>Confirm the tariff code</strong> with your customs broker and check the general rate.</li>
+  <li><strong>Check the Dumping Commodity Register</strong> for any steel or aluminium product, and record the exporter's exact name.</li>
+  <li><strong>Agree the ChAFTA certificate of origin</strong> in the purchase contract.</li>
+  <li><strong>Write nil asbestos into the contract</strong> and arrange accredited testing for boards, panels, stone and gaskets.</li>
+  <li><strong>Collect the Australian certifications:</strong> WaterMark, RCM and EESS registration, AS/NZS 2208, AS 2047 or CodeMark as relevant.</li>
+  <li><strong>Inspect before shipment,</strong> so that problems are fixed in China, not at the port.</li>
+  <li><strong>Build the full landed cost,</strong> including GST on any dumping duty, before you compare against a local supplier.</li>
+</ol>
+
+<p>If you're sourcing building materials from China for an Australian project, <a href="/contact/">send us the product list</a>. We'll come back with factory options, the standards each product has to meet, and a quote.</p>
+
+<p class="article-note">This article is general guidance, not legal or customs advice. Duty rates, anti-dumping measures and product rules change, so confirm the current position with your customs broker, the Australian Border Force and the Anti-Dumping Commission before you order.</p>`,
+    excerpt: 'Most building materials from China enter Australia duty-free under ChAFTA with the right certificate, then pay 10% GST. What the FTA does not cover: anti-dumping duties on steel and aluminium, the nil-asbestos rule, and the standards that decide whether a product can be installed.',
+    image: '/images/sydney-building-materials-project-1.webp',
+    imageAlt: 'Cladding and façade materials on a commercial building in Sydney, importing building materials from China to Australia',
+    sections: [
+      'Duty: the 5% that ChAFTA removes',
+      'GST and the landed cost',
+      "Anti-dumping duties: the FTA doesn't cover them",
+      'Asbestos: nil means nil',
+      'Product standards that decide whether it can be installed',
+      'How we work with Australian buyers',
+      'A checklist before you order',
+    ],
+    faq: [
+      { q: 'What import duty do I pay on building materials from China to Australia?', a: 'Most building materials carry a 5% general rate of duty, and some lines are free. Goods that originate in China usually enter duty-free under ChAFTA if they ship with a ChAFTA certificate of origin. Anti-dumping or countervailing duties can still apply to some steel and aluminium products.' },
+      { q: 'Do I need a certificate of origin to import from China to Australia?', a: 'To claim the ChAFTA zero rate, yes, unless the total customs value of the originating goods is AUD 1,000 or less. The certificate is issued by an authorised body in China before or at export, must be in English, signed and stamped, and is valid for 12 months.' },
+      { q: 'Do imported building materials need asbestos testing?', a: 'Australia applies a nil-asbestos standard. High-risk goods such as fibre cement boards, sandwich panels with fibre-board facings, some natural stone and gaskets should be tested before shipping by a NATA-accredited laboratory or an overseas laboratory accredited by a body with a mutual recognition arrangement with NATA. Overseas "asbestos free" certificates are not always accepted.' },
+      { q: 'Is GST charged on anti-dumping duty in Australia?', a: 'Yes. The value of the taxable importation includes the customs value, international transport and insurance, customs duty and any dumping or countervailing duty, and GST is 10% of that total.' },
+    ],
+    relatedSlugs: ['import-prefab-container-home-china-australia-2026', 'pre-shipment-inspection-china-irish-importers-quality-control', 'how-to-vet-chinese-suppliers-factory-audit-verification-ireland'],
+    internalLinks: [
+      { text: 'Sourcing from China for Australian businesses', href: '/australia/' },
+      { text: 'Construction materials from China', href: '/source/construction-materials-from-china/' },
+      { text: 'Pre-shipment inspection explained', href: '/blog/pre-shipment-inspection-china-irish-importers-quality-control/' },
+      { text: 'Get a sourcing quote', href: '/contact/' },
+    ],
+  },
+
+  {
+    slug: 'eu-anti-dumping-duties-chinese-building-materials-ireland',
+    title: 'EU Anti-Dumping Duties on Chinese Building Materials: What Irish Importers Pay in 2026',
+    metaTitle: 'EU Anti-Dumping Duty on Chinese Building Materials | Ériu',
+    metaDescription: 'EU anti-dumping rates on Chinese tiles, aluminium profiles, steel screws and hardwood plywood, the new 50% steel duty, and how Irish buyers can check them.',
+    h1: 'EU anti-dumping duties on Chinese building materials: what Irish importers pay in 2026',
+    eyebrow: 'Trade Intelligence',
+    category: 'trade-intel',
+    primaryKeyword: 'EU anti-dumping duty China building materials',
+    secondaryKeywords: ['anti-dumping duty ceramic tiles China EU', 'aluminium extrusions anti-dumping duty China', 'steel fasteners anti-dumping duty EU', 'hardwood plywood anti-dumping duty China', 'EU steel 50% out-of-quota duty 2026', 'anti dumping duty Ireland'],
+    intent: 'informational',
+    targetReader: 'Irish builders, merchants, fit-out contractors and importers buying tiles, aluminium profiles, fasteners, plywood or steel from China, who need to know which products carry anti-dumping duty and how much',
+    estimatedWordCount: 1500,
+    publishDate: '2026-12-19',
+    draft: false,
+    body: `<p class="article-summary"><strong>The short answer:</strong> anti-dumping duty is an extra duty the EU charges on specific products from specific countries, on top of normal customs duty. Four building products from China carry heavy rates: <strong>ceramic and porcelain tiles</strong> (13.9% to 69.7%), <strong>aluminium profiles</strong> (21.2% to 32.1%), <strong>carbon-steel screws, bolts and washers</strong> (22.1% to 86.5%) and <strong>hardwood plywood</strong> (43.3% or 86.8%). Since 1 July 2026, many steel products also face a 50% duty once the EU's annual import quota runs out. The rate usually depends on which factory made the goods, so the factory matters as much as the product.</p>
+
+<h2>What anti-dumping duty is, and how it's charged</h2>
+
+<p>The European Commission imposes anti-dumping duty after an investigation finds that a product is being exported to the EU below its normal value and is harming EU producers. Each measure is set out in a Commission implementing regulation that names the product, its customs codes, and a duty rate for each exporter.</p>
+
+<p>Four things Irish importers need to know:</p>
+
+<ul>
+  <li><strong>It's on top of normal duty.</strong> Anti-dumping duty is charged as a percentage of the net, free-at-EU-frontier price before duty, in addition to the conventional customs duty for the product code.</li>
+  <li><strong>VAT is charged on it.</strong> Irish import VAT at 23% is calculated on the customs value plus all duties, so anti-dumping duty also increases your VAT. Registered businesses recover the VAT, but not the duty.</li>
+  <li><strong>The rate depends on the factory.</strong> Each regulation lists named exporters with their own rates, a rate for other cooperating companies listed in an annex, and a much higher rate for "all other companies".</li>
+  <li><strong>You need the right invoice.</strong> To get a named company's lower rate, the commercial invoice must carry a signed declaration, worded as the regulation requires, stating which company made the goods. Without it, customs applies the "all other companies" rate.</li>
+</ul>
+
+<p>Here's what that means in practice. Take €10,000 of porcelain tiles, valued at the EU frontier. Conventional duty is 5%, or €500. If the factory is on the "all other companies" rate of 69.7%, the anti-dumping duty is €6,970 and VAT at 23% comes to €4,018. If it's a factory with the lowest individual rate of 13.9%, the anti-dumping duty is €1,390 and VAT €2,735. Same tiles, same value: €5,580 more in duty from the wrong factory.</p>
+
+<h2>Ceramic and porcelain tiles: 13.9% to 69.7%</h2>
+
+<p>The EU has charged anti-dumping duty on Chinese ceramic tiles since 2011. The current measure, Implementing Regulation (EU) 2024/493, renewed it for five years from February 2024. It covers glazed and unglazed ceramic flags, paving, hearth and wall tiles and mosaic cubes under heading 6907, which includes porcelain floor tiles.</p>
+
+<ul>
+  <li><strong>Named exporters:</strong> 13.9%, 29.3%, 32.0% and 36.5%, depending on the company</li>
+  <li><strong>Other cooperating companies listed in the annex:</strong> 30.6%</li>
+  <li><strong>All other companies:</strong> 69.7%</li>
+</ul>
+
+<p>Conventional duty on porcelain tile is 5% on top. Chinese tile can still compete in Ireland, particularly large-format and specialist ranges, but only if the factory is on the cooperating list and the invoice declaration is right. Ask any tile factory for its TARIC additional code before you ask for a price.</p>
+
+<figure class="article-figure">
+  <img src="/images/foshan-porcelain-tile-kiln-production.webp" alt="Porcelain tile production line with roller kiln in a Foshan factory" loading="lazy" width="1280" height="853">
+  <figcaption>Foshan porcelain tile: the anti-dumping rate depends on whether the factory is a named or cooperating exporter</figcaption>
+</figure>
+
+<h2>Aluminium profiles and extrusions: 21.2% to 32.1%</h2>
+
+<p>Implementing Regulation (EU) 2021/546 covers aluminium bars, profiles (hollow or not) and tubes with an aluminium content of 99.3% or less, including profiles cut to length, drilled, bent or otherwise prepared for use in construction. That catches most window, door, curtain-wall and shopfront profiles bought as lengths for fabrication.</p>
+
+<ul>
+  <li><strong>Named exporters:</strong> 21.2% and 25.0%</li>
+  <li><strong>Other cooperating companies listed in the annex:</strong> 22.1%</li>
+  <li><strong>All other companies:</strong> 32.1%</li>
+</ul>
+
+<p>Conventional duty on aluminium alloy profiles is 7.5% on top. The measure excludes products already joined into sub-assemblies, welded tubes, and complete kits for assembling a finished product, although the Commission monitors those exclusions for circumvention. Complete aluminium windows and doors are classified under a different code that the measure doesn't list.</p>
+
+<p>The duties were due to lapse at the end of March 2026, but the Commission opened an expiry review on 27 March 2026 at the request of European Aluminium. The duties stay in force while the review runs. Aluminium is also covered by CBAM, the EU's carbon border tax, so read our <a href="/blog/cbam-irish-importers-chinese-steel-aluminium-2026/">CBAM guide</a> if you import more than 50 tonnes a year of CBAM goods.</p>
+
+<h2>Steel screws, bolts and washers: 22.1% to 86.5%</h2>
+
+<p>Implementing Regulation (EU) 2022/191 covers certain iron and steel fasteners from China: wood screws (except coach screws), self-tapping screws, other screws and bolts with heads, and washers. Stainless steel fasteners are excluded.</p>
+
+<ul>
+  <li><strong>Named exporters:</strong> 22.1%, 46.1% and 48.8%</li>
+  <li><strong>Other cooperating companies listed in the annex:</strong> 39.6%</li>
+  <li><strong>All other companies:</strong> 86.5%</li>
+</ul>
+
+<p>At 86.5%, the duty can be worth more than the screws. The measure was imposed for five years from February 2022, so it runs to February 2027 unless the Commission opens an expiry review before then, which would keep it in place while the review runs. Check the current position before you price a container of fixings.</p>
+
+<h2>Hardwood plywood: 43.3% or 86.8%</h2>
+
+<p>The newest measure on this list, Implementing Regulation (EU) 2025/2333, applies from 21 November 2025. It covers plywood made only of wood veneers other than bamboo and okoumé, each ply no more than 6 mm thick, with at least one outer ply of tropical or non-coniferous hardwood such as birch, poplar or eucalyptus.</p>
+
+<ul>
+  <li><strong>One named exporter:</strong> 43.3%</li>
+  <li><strong>All other companies:</strong> 86.8%</li>
+</ul>
+
+<p>Plywood with softwood or bamboo outer plies is outside the measure, but the Commission monitors softwood-faced boards with hardwood cores. In July 2026 it opened an investigation into slightly modified hardwood plywood from China suspected of circumventing the duty, and made those imports subject to registration so that duty can be charged backwards if the investigation succeeds.</p>
+
+<h2>Steel products: the new 50% out-of-quota duty</h2>
+
+<p>On 1 July 2026, Regulation (EU) 2026/1384 replaced the EU's steel safeguard with a permanent system. Each steel product category listed in its annex gets an annual tariff quota, shared out quarterly. Imports within the quota pay no extra duty. Once a quota is used up, imports pay a <strong>50% out-of-quota duty</strong>, on top of any anti-dumping duty, and it applies even to countries with EU free trade agreements.</p>
+
+<p>Importers must also show the country where the steel was first melted and poured, with evidence such as a mill certificate. The annex covers steel mill products such as hot-rolled and coated sheet, bars and sections, not most fabricated steel goods. If you buy coated coil, rebar or sections from China, ask your customs broker how much of the quarter's quota is left before your goods arrive, because a quota that runs out while your container is at sea changes your duty bill.</p>
+
+<h2>How to check any product before you order</h2>
+
+<ol>
+  <li><strong>Get the 10-digit TARIC code right.</strong> Anti-dumping measures are tied to specific codes and product descriptions. If the classification is uncertain, a customs broker can confirm it, or Revenue can issue a Binding Tariff Information decision.</li>
+  <li><strong>Look it up in TARIC with China as the origin.</strong> The EU's TARIC database lists "definitive anti-dumping duty" measures, provisional duties and any additional codes for named exporters.</li>
+  <li><strong>Ask the factory for its TARIC additional code,</strong> and check it against the regulation. If the factory isn't listed, price the order at the "all other companies" rate.</li>
+  <li><strong>Agree the invoice declaration</strong> in the purchase contract, worded exactly as the regulation requires.</li>
+  <li><strong>Watch for new cases.</strong> The Commission publishes new investigations, registration notices and reviews in the Official Journal. A product with no duty today can have a provisional duty within months.</li>
+  <li><strong>Be wary of "transhipped" offers.</strong> Goods routed through another country to avoid duty are still Chinese-origin goods, and the EU extends measures to such routes when it finds circumvention. The importer pays the duty, plus penalties.</li>
+</ol>
+
+<h2>What this means for buying building materials from China</h2>
+
+<p>Anti-dumping duty doesn't make China the wrong place to buy building materials. It makes product choice and factory choice matter more. Plenty of what Irish builders buy carries no anti-dumping duty at all. At the time of writing, for example, the EU charges none on Chinese steel-faced sandwich panels, ceramic sanitaryware, vinyl and SPC flooring or wooden kitchen units, which pay only normal customs duty.</p>
+
+<p>Where a measure does apply, buying from a named or cooperating exporter can be the difference between a good deal and a loss. That's a check best done at the factory, before the order is placed, not at Dublin Port.</p>
+
+<p>Ériu Sourcing checks TARIC and any anti-dumping measures for your products before we quote, and confirms the factory's status and invoice wording before you pay a deposit. <a href="/contact/">Send us your product list</a> for a landed-cost quote that includes the duty you'll actually pay.</p>
+
+<p class="article-note">This article is general guidance, not legal or customs advice. Rates are taken from the regulations named above and were checked against the EU tariff in December 2026. Anti-dumping measures are reviewed and amended, so confirm the current rate in TARIC or with your customs broker before you order.</p>`,
+    excerpt: 'Which Chinese building materials carry EU anti-dumping duty, and how much: tiles 13.9% to 69.7%, aluminium profiles 21.2% to 32.1%, steel screws 22.1% to 86.5%, hardwood plywood 43.3% or 86.8%, plus the new 50% out-of-quota steel duty. How to check a product before you order.',
+    image: '/images/henan-aluminium-extrusion-press-line.webp',
+    imageAlt: 'Aluminium extrusion press line in a Chinese factory, EU anti-dumping duties on Chinese building materials for Irish importers',
+    sections: [
+      "What anti-dumping duty is, and how it's charged",
+      'Ceramic and porcelain tiles: 13.9% to 69.7%',
+      'Aluminium profiles and extrusions: 21.2% to 32.1%',
+      'Steel screws, bolts and washers: 22.1% to 86.5%',
+      'Hardwood plywood: 43.3% or 86.8%',
+      'Steel products: the new 50% out-of-quota duty',
+      'How to check any product before you order',
+      'What this means for buying building materials from China',
+    ],
+    faq: [
+      { q: 'What is the EU anti-dumping duty on Chinese ceramic tiles?', a: 'Under Implementing Regulation (EU) 2024/493, Chinese ceramic and porcelain tiles under heading 6907 carry anti-dumping duty of 13.9% to 36.5% for named exporters, 30.6% for other cooperating companies listed in the annex, and 69.7% for all other companies. Conventional customs duty of 5% applies on top.' },
+      { q: 'Is VAT charged on anti-dumping duty in Ireland?', a: 'Yes. Irish import VAT at 23% is calculated on the customs value plus customs duty and any anti-dumping duty. VAT-registered businesses can recover the VAT, but the anti-dumping duty itself is a cost.' },
+      { q: 'How do I get a lower anti-dumping rate for a specific Chinese factory?', a: 'The factory must be named in the regulation or listed as a cooperating company, and the commercial invoice must carry a signed declaration in the exact wording the regulation requires, including the company name and its TARIC additional code. Without that declaration, the rate for all other companies applies.' },
+      { q: 'Are aluminium windows from China subject to EU anti-dumping duty?', a: 'The measure under Regulation (EU) 2021/546 covers aluminium bars, profiles and tubes, including profiles cut and drilled for construction, at 21.2% to 32.1%. Complete windows and doors are classified under a different code that the measure does not list. Classification matters, so confirm the code with a customs broker.' },
+    ],
+    relatedSlugs: ['cbam-irish-importers-chinese-steel-aluminium-2026', 'real-landed-cost-importing-from-china-ireland', 'shipping-china-to-ireland-freight-customs-2026'],
+    internalLinks: [
+      { text: 'Construction materials from China', href: '/source/construction-materials-from-china/' },
+      { text: 'CBAM for Irish importers of steel and aluminium', href: '/blog/cbam-irish-importers-chinese-steel-aluminium-2026/' },
+      { text: 'The real landed cost of importing from China', href: '/blog/real-landed-cost-importing-from-china-ireland/' },
+      { text: 'Get a landed-cost quote', href: '/contact/' },
+    ],
+  },
+
+  {
+    slug: 'ev-charger-hs-code-import-duty-compliance-china-ireland',
+    title: 'Importing EV Chargers from China: HS Codes, EU Duty and the 2026 Compliance Checklist',
+    metaTitle: 'EV Charger HS Code, EU Duty & Compliance (2026) | Ériu',
+    metaDescription: 'EV charger HS codes and EU duty, CE under RED, 2025 cybersecurity rules, AFIR for public chargers and the SEAI register: a checklist for Irish installers.',
+    h1: 'Importing EV chargers from China: HS codes, EU duty and the 2026 compliance checklist',
+    eyebrow: 'Compliance · EV Charging',
+    category: 'compliance',
+    primaryKeyword: 'EV charger HS code',
+    secondaryKeywords: ['EV charger import duty EU', 'import EV chargers from China Ireland', 'EV charger RED cybersecurity EN 18031', 'AFIR payment card reader requirement', 'SEAI smart charger register', 'EV charger parts HS code'],
+    intent: 'informational',
+    targetReader: 'Irish and European EV charger installers, electrical wholesalers and charge-point operators importing AC wallboxes, DC chargers, cables and parts from Chinese factories',
+    estimatedWordCount: 1400,
+    publishDate: '2026-12-19',
+    draft: false,
+    body: `<p class="article-summary"><strong>The short answer:</strong> EV chargers usually enter the EU under heading <strong>8504 40</strong> (static converters, including accumulator chargers) or <strong>8537 10</strong> (control boards and panels), depending on how customs view the unit. At the time of writing the EU charges <strong>0%</strong> customs duty on the 8504 40 charger lines and <strong>2.1%</strong> under 8537 10, and there is no EU anti-dumping duty on chargers from China. Duty is not the problem. Compliance is: CE marking under the Radio Equipment Directive for connected chargers, the cybersecurity requirements in force since 1 August 2025, AFIR for public charge points, and, for grant-funded home installs in Ireland, SEAI's Smart Charger Register.</p>
+
+<h2>Which HS code is an EV charger?</h2>
+
+<p>A <strong>DC charger</strong> converts mains AC into DC for the car's battery. That's a static converter, and it sits in heading 8504 40.</p>
+
+<p>An <strong>AC wallbox</strong> is less clear-cut. The car's on-board charger does the conversion, and the wallbox controls and switches the AC supply. Customs authorities have gone both ways. HMRC has issued an advance tariff ruling putting an AC charger with no rectifier or transformer under 8504 40 60 as an accumulator charger. US Customs has classified an AC charging station under 8537 10, because no power conversion happens inside it. If you import AC chargers in volume, ask Revenue for a Binding Tariff Information decision so the code is settled before customs settles it for you.</p>
+
+<p>EU third-country duty rates at the time of writing:</p>
+
+<ul>
+  <li><strong>DC chargers and accumulator chargers</strong>, 8504 40 60 90: 0%</li>
+  <li><strong>Other static converters</strong> such as rectifiers, 8504 40 83 90 and 8504 40 95 90: 0%</li>
+  <li><strong>AC wallboxes classified as control panels</strong>, 8537 10: 2.1%</li>
+  <li><strong>Charging cables fitted with connectors</strong> (for example Type 2 cables), 8544 42 90 90: 3.3%</li>
+  <li><strong>Plugs, sockets and inlets</strong>, 8536 69 90 99: 2.3%</li>
+</ul>
+
+<p>Spare parts such as power modules, control boards and enclosures each have their own codes, so check them line by line in TARIC. Irish import VAT at 23% is charged on the customs value plus duty. The EU's countervailing duties on Chinese battery electric vehicles apply to cars, not to charging equipment.</p>
+
+<h2>CE marking: RED, or LVD and EMC?</h2>
+
+<p>Most modern chargers have Wi-Fi, 4G, Bluetooth or an RFID card reader. Any of those makes the charger <strong>radio equipment</strong>, which means it falls under the Radio Equipment Directive (2014/53/EU). RED covers the safety and EMC requirements as well as radio performance, so the EU Declaration of Conformity should cite RED. A charger with no radio function falls under the Low Voltage Directive (2014/35/EU) and the EMC Directive (2014/30/EU) instead. Either way, RoHS (2011/65/EU) applies too.</p>
+
+<p>The technical file should show testing to the charging standards: <strong>EN IEC 61851-1</strong> for conductive charging systems, EN IEC 61851-23 for DC chargers, and EN 62196 for plugs, sockets and connectors. AC chargers also need protection against DC fault currents, either a built-in 6 mA residual direct current detecting device to IEC 62955 or a Type B RCD in the installation, so ask which one the design relies on.</p>
+
+<p>A Declaration of Conformity that cites the wrong directive, or a test report from a laboratory nobody can verify, is one of the most common failure points with imported chargers. Read our guide to <a href="/blog/how-to-source-ev-chargers-from-china-europe-2026/">sourcing EV chargers from China safely</a> for factory checks and quality control.</p>
+
+<figure class="article-figure">
+  <img src="/images/ev-charger-ce-iec-compliance-test-report.webp" alt="EV charger CE and IEC test report reviewed before an order ships from China" loading="lazy" width="1280" height="720">
+  <figcaption>Check the test reports, the standards cited and the directive on the Declaration of Conformity before you pay for production</figcaption>
+</figure>
+
+<h2>RED cybersecurity: mandatory since 1 August 2025</h2>
+
+<p>Delegated Regulation (EU) 2022/30 added cybersecurity requirements to the Radio Equipment Directive, and they have applied since 1 August 2025. A charger that can connect to the internet, directly or through an app or a backend, must meet the essential requirements in RED Article 3(3):</p>
+
+<ul>
+  <li><strong>(d)</strong> protecting the network, so the charger can't be used to harm it</li>
+  <li><strong>(e)</strong> protecting personal data and privacy, which matters for chargers that store user, payment or location data</li>
+  <li><strong>(f)</strong> protecting against fraud, where the charger handles payments or transfers money</li>
+</ul>
+
+<p>The harmonised standards are <strong>EN 18031-1, -2 and -3</strong>. They were cited in the Official Journal with restrictions, so some designs, for example where the user can choose not to set a password, can't be self-declared and need a notified body. Ask the factory for its EN 18031 test reports and check that the Declaration of Conformity refers to the delegated regulation.</p>
+
+<p>The next layer is the EU Cyber Resilience Act. Its reporting obligations for actively exploited vulnerabilities apply from 11 September 2026, and its main obligations for products with digital elements apply from 11 December 2027. Connected chargers are in scope, so ask suppliers now how they will handle security updates and vulnerability reports over the life of the product.</p>
+
+<h2>Public chargers: AFIR and metering</h2>
+
+<p>If the chargers will be publicly accessible, the Alternative Fuels Infrastructure Regulation, Regulation (EU) 2023/1804, applies. The points that affect hardware choice:</p>
+
+<ul>
+  <li><strong>Payment.</strong> Public charge points of 50 kW or more installed since 13 April 2024 must accept ad hoc payment with a payment card reader or a contactless device that can read payment cards. Below 50 kW, other secure options such as a QR code are allowed.</li>
+  <li><strong>Retrofit.</strong> From 1 January 2027, existing public charge points of 50 kW or more on the TEN-T road network and at certified safe and secure parking areas must also offer card payment.</li>
+  <li><strong>Connectivity.</strong> Public charge points installed or renovated since April 2024 must be digitally connected and capable of smart charging.</li>
+  <li><strong>ISO 15118.</strong> Delegated Regulation (EU) 2025/656 adds communication standards, including ISO 15118 for vehicle-to-charger communication and Plug &amp; Charge, phasing in for new and renovated public charge points during 2026 and 2027. Buy hardware that supports ISO 15118-20 now, rather than replacing controllers later.</li>
+</ul>
+
+<p>If you bill drivers per kWh, the meter has to be approved for trade use: a meter certified under the Measuring Instruments Directive for AC, and national rules for DC metering, where Germany's Eichrecht is the strictest in Europe.</p>
+
+<h2>Ireland: the SEAI register, grants and installation</h2>
+
+<p>For home installs, the SEAI's EV Home Charger Grant pays up to €300 towards buying and installing a charger. The grant only supports <strong>smart chargers registered on SEAI's Smart Charger Register</strong>. If your customers rely on the grant, a charger that isn't on the register is a charger you can't sell to them, however good the price. Check whether a model is listed, or what it takes to list it, before you order in volume.</p>
+
+<p>For apartments and other multi-unit developments, the SEAI runs an Apartment Charging Grant, funded by Zero Emission Vehicles Ireland (ZEVI). The owners' management company applies to build a shared charging network, which is a significant opportunity for installers who can supply load-managed, networked hardware.</p>
+
+<p>The installation itself must be done by a registered electrical contractor, who certifies the work. If you also install in Great Britain, note that the Electric Vehicles (Smart Charge Points) Regulations 2021 add their own smart-functionality and security rules for home and workplace chargers there.</p>
+
+<h2>A checklist before you order chargers from China</h2>
+
+<ol>
+  <li><strong>Settle the tariff code</strong> for each product, with a Binding Tariff Information decision for AC wallboxes if volumes justify it.</li>
+  <li><strong>Check the Declaration of Conformity</strong> cites the right directives: RED for connected chargers, otherwise LVD and EMC, plus RoHS.</li>
+  <li><strong>Get the test reports:</strong> EN IEC 61851-1, EN IEC 61851-23 for DC, EN 62196, and EMC, from a laboratory you can verify.</li>
+  <li><strong>Get EN 18031 cybersecurity reports</strong> for any internet-connected model, and ask how security updates will be delivered.</li>
+  <li><strong>For public chargers,</strong> confirm card payment on units of 50 kW or more, OCPP backend compatibility and ISO 15118-20 support.</li>
+  <li><strong>For Irish home installs,</strong> confirm the model is on the SEAI Smart Charger Register or can be added before launch.</li>
+  <li><strong>Inspect before shipment,</strong> including function tests, labelling and the documents in the box.</li>
+</ol>
+
+<p>Ériu Sourcing works with charger factories in China for Irish and UK installers, checking documents and test reports at the factory and inspecting before shipment. See our <a href="/source/ev-charger-sourcing-installers-ireland-uk/">EV charger sourcing service for installers</a>, or <a href="/contact/">send us your charger spec</a> for factory options and a landed-cost quote.</p>
+
+<p class="article-note">This article is general guidance, not legal or customs advice. Duty rates were checked against the EU tariff in December 2026. Classification, AFIR dates and the SEAI grant terms can change, so confirm them with your customs broker, the SEAI and your notified body before you order.</p>`,
+    excerpt: 'Which HS code an EV charger falls under, the EU duty (0% on 8504 40 lines, 2.1% under 8537 10), CE under RED, the cybersecurity rules in force since August 2025, AFIR for public charge points and the SEAI Smart Charger Register for Irish installers.',
+    image: '/images/zhengzhou-nev-ev-charger-industrial-park.webp',
+    imageAlt: 'DC chargers staged for export at a charging-pile manufacturing base in Zhengzhou, importing EV chargers from China',
+    sections: [
+      'Which HS code is an EV charger?',
+      'CE marking: RED, or LVD and EMC?',
+      'RED cybersecurity: mandatory since 1 August 2025',
+      'Public chargers: AFIR and metering',
+      'Ireland: the SEAI register, grants and installation',
+      'A checklist before you order chargers from China',
+    ],
+    faq: [
+      { q: 'What is the HS code for an EV charger?', a: 'DC chargers are static converters under heading 8504 40, usually 8504 40 60 90 as accumulator chargers in the EU tariff. AC wallboxes have been classified both under 8504 40 and under 8537 10 as control panels, depending on the design and the customs authority. For volume imports, get a Binding Tariff Information decision from Revenue.' },
+      { q: 'What import duty do I pay on EV chargers from China into Ireland?', a: 'At the time of writing the EU charges 0% duty on the 8504 40 charger lines, 2.1% on control panels under 8537 10, 3.3% on charging cables fitted with connectors and 2.3% on plugs and sockets. There is no EU anti-dumping duty on Chinese EV chargers. Import VAT of 23% applies on the customs value plus duty.' },
+      { q: 'Do EV chargers need to meet the RED cybersecurity requirements?', a: 'Yes, if they are radio equipment that can connect to the internet. Since 1 August 2025, Delegated Regulation (EU) 2022/30 requires such chargers to meet RED Article 3(3)(d), (e) and, where they handle payments, (f). The harmonised standards are EN 18031-1, -2 and -3.' },
+      { q: 'Can a charger imported from China qualify for the SEAI home charger grant?', a: 'Only if the model is registered on the SEAI Smart Charger Register. The EV Home Charger Grant, worth up to €300, supports only smart chargers on that register, so check registration before you order chargers for grant-funded installs.' },
+    ],
+    relatedSlugs: ['how-to-source-ev-chargers-from-china-europe-2026', 'ce-marking-china-imports-ireland', 'pre-shipment-inspection-china-irish-importers-quality-control'],
+    internalLinks: [
+      { text: 'EV charger sourcing for installers in Ireland and the UK', href: '/source/ev-charger-sourcing-installers-ireland-uk/' },
+      { text: 'How to source EV chargers from China safely', href: '/blog/how-to-source-ev-chargers-from-china-europe-2026/' },
+      { text: 'CE marking for China imports', href: '/blog/ce-marking-china-imports-ireland/' },
+      { text: 'Get a charger quote', href: '/contact/' },
+    ],
+  },
 ];
 // Helper: get published posts only
 export const publishedPosts = blogPosts.filter(p => !p.draft);

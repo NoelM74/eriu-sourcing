@@ -67,7 +67,7 @@ export const products = [
       'CE marking + Declaration of Performance (DoP) per CPR (EU) 305/2011',
       'QUALICOAT or equivalent coating certification on request',
     ],
-    pricingContext: 'Aluminium window profiles bought factory-direct from Henan typically land in Ireland 35–50% below quotes from Irish or UK trade merchants for equivalent system specification, after EU import duty (0% on aluminium profiles under most HS 7604 codes for finished goods, check current schedule), sea freight, and Dublin Port clearance.',
+    pricingContext: 'Aluminium window profiles bought factory-direct from Henan typically land in Ireland 35–50% below quotes from Irish or UK trade merchants for equivalent system specification, after EU import duty (7.5% on aluminium alloy profiles under HS 7604 29, plus EU anti-dumping duty of 21.2% to 32.1% on Chinese profiles depending on the factory), sea freight, and Dublin Port clearance. We check the factory\'s anti-dumping rate before we quote.',
     leadTime: '5–7 weeks production + 4–5 weeks sea freight (Shanghai/Ningbo → Dublin)',
     logistics: 'Profiles ship in protected wooden cradles inside a 20ft or 40ft HQ container. A full 20ft container holds approximately 18–22 tonnes of mixed profile depending on section weight. Ériu Sourcing coordinates door-to-door delivery to your Irish yard or fabrication facility.',
     faq: [
@@ -141,7 +141,7 @@ export const products = [
       },
       {
         q: 'How much does a container of porcelain tile from Foshan land at in Ireland?',
-        a: 'A 20ft container of standard 600×600 matt rectified porcelain (around 1,500 m²) typically lands in Ireland, including sea freight, EU import duty (currently around 5% on porcelain tile under HS 6907.21), 23% Irish VAT, and Dublin Port clearance, at €6–€12 per m² depending on tile specification. Ériu Sourcing provides a full duty-inclusive landed cost before order commitment.',
+        a: 'A 20ft container of standard 600×600 matt rectified porcelain (around 1,500 m²) typically lands in Ireland, including sea freight, EU import duty (5% on porcelain tile under HS 6907.21, plus EU anti-dumping duty of 13.9% to 69.7% on Chinese tiles depending on the factory), 23% Irish VAT, and Dublin Port clearance, at €6–€12 per m² depending on tile specification. Ériu Sourcing provides a full duty-inclusive landed cost before order commitment.',
       },
       {
         q: 'What slip resistance is available for commercial and wet-area applications?',
@@ -461,7 +461,7 @@ export const products = [
       'CE marking + Declaration of Performance per CPR (EU) 305/2011 for structural grades',
       'Mill test certificates (3.1 per EN 10204) provided per batch',
     ],
-    pricingContext: 'Construction fasteners are one of the highest-markup categories in Irish trade, Irish merchant pricing typically runs 3–5x the factory-direct landed cost. A 100-pack of M12 × 80 mm hot-dip galvanised structural bolts that sells at an Irish merchant for €38–€52 lands from Yongnian at €9–€14 per 100 on container volumes. The saving widens on stainless A4 and large-diameter / long-length fasteners where Irish stock is limited.',
+    pricingContext: 'Construction fasteners are one of the highest-markup categories in Irish trade, Irish merchant pricing typically runs 3–5x the factory-direct landed cost. A 100-pack of M12 × 80 mm hot-dip galvanised structural bolts that sells at an Irish merchant for €38–€52 lands from Yongnian at €9–€14 per 100 on container volumes. The saving widens on stainless A4 and large-diameter / long-length fasteners where Irish stock is limited. Carbon-steel screws, bolts and washers from China also carry EU anti-dumping duty of 22.1% to 86.5% depending on the factory (stainless steel fasteners are excluded), so we check the factory\'s rate before we quote.',
     leadTime: '3–5 weeks production + 4–5 weeks sea freight (Tianjin/Qingdao → Dublin)',
     logistics: 'Fasteners ship in cardboard cartons (typically 25 kg or 50 kg) on heat-treated pallets. A 20ft container holds approximately 22–25 tonnes of mixed fastener depending on size, very dense load. Mixed-SKU containers combining 30–80 different sizes are the common pattern for trade merchants stocking a broad range. Ériu Sourcing arranges full mill test certs (3.1) per batch, attached to the packing list.',
     faq: [
