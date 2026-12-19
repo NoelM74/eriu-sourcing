@@ -118,15 +118,15 @@ const pageSchemas = [
     <div class="container">
       <div class="pd-duo">
         <div class="pd-card fade-up">
-          <span class="section-eyebrow">Manufacturing Hub</span>
-          <h2>Where {page.eyebrow.toLowerCase()} is made in China</h2>
+          <span class="section-eyebrow">Where it's made</span>
+          <h2>We buy at the source, so you skip the resellers</h2>
           <p class="hub-location">{page.hub}</p>
           <p>{page.hubDetail}</p>
           <a href="/china-network/" class="inline-link">See our full China network →</a>
         </div>
         <div class="pd-card pd-card--plain fade-up">
           <span class="section-eyebrow">What we source</span>
-          <h2>{page.eyebrow}, products we source directly</h2>
+          <h2>What we can buy for you, direct from the factory</h2>
           <ul class="pd-checks">
             {page.keyProducts.map(product => <li>{product}</li>)}
           </ul>
@@ -140,9 +140,9 @@ const pageSchemas = [
     <section class="section section--alt">
       <div class="container">
         <span class="section-eyebrow">Product-level sourcing guides</span>
-        <h2>Specific products we source in {page.eyebrow.toLowerCase()}</h2>
+        <h2>Pick your product. See the numbers before you ask for a quote.</h2>
         <p style="max-width:64ch;color:#3a3a3a;margin-bottom:2rem">
-          Deeper, product-specific guides covering manufacturing region, technical specification, compliance for your market, and landed-cost context.
+          Each guide gives you the spec range, the compliance rules for your market and what it costs landed, so you walk into the conversation knowing the numbers.
         </p>
         <ul class="product-guide-grid">
           {categoryProducts.map(p => (
@@ -183,22 +183,22 @@ const pageSchemas = [
       <div class="process-steps">
         <div class="process-step">
           <span class="step-num">01</span>
-          <h3>Send a brief</h3>
+          <h3>You send a brief</h3>
           <p>Product name, quantity, quality grade, and target price. A photo or reference product is helpful. No commitment required to get a quote.</p>
         </div>
         <div class="process-step">
           <span class="step-num">02</span>
-          <h3>Factory identification</h3>
+          <h3>We find and visit the factory</h3>
           <p>We identify and physically visit shortlisted {page.eyebrow.toLowerCase()} factories in {page.hub.split('•')[0].trim()}. Factory-gate pricing negotiated directly.</p>
         </div>
         <div class="process-step">
           <span class="step-num">03</span>
-          <h3>Pre-shipment QC</h3>
+          <h3>We inspect before it ships</h3>
           <p>Finished goods inspected at the factory before the container is sealed. Compliance documentation verified. Failed goods stay in China.</p>
         </div>
         <div class="process-step">
           <span class="step-num">04</span>
-          <h3>Freight to your market</h3>
+          <h3>We deliver to your door</h3>
           <p>Sea, rail, air or express to your port or door, with the carrier schedule confirmed in your quote. Full documentation for customs clearance provided.</p>
         </div>
       </div>
@@ -213,7 +213,7 @@ const pageSchemas = [
     <section class="section">
       <div class="container--narrow editorial-body">
         <span class="section-eyebrow">What buyers need to know</span>
-        <h2>Sourcing {page.eyebrow.toLowerCase()} from China, the full picture</h2>
+        <h2>What to know before you buy {page.eyebrow.toLowerCase()} from China</h2>
         <div class="editorial-prose" set:html={page.contentBody} />
       </div>
     </section>
@@ -239,7 +239,7 @@ const pageSchemas = [
   <section class="section section--alt">
     <div class="container--narrow">
       <span class="section-eyebrow">Common questions</span>
-      <h2>{page.eyebrow}, sourcing questions answered</h2>
+      <h2>Questions buyers ask before ordering {page.eyebrow.toLowerCase()}</h2>
       <FAQAccordion items={page.faq} />
     </div>
   </section>
@@ -255,7 +255,7 @@ const pageSchemas = [
   <CtaSection
     eyebrow="Ready to start?"
     h2={`Get factory-direct ${page.eyebrow.toLowerCase()} pricing for your business`}
-    body="Send a brief, product, quantity, timeline. We come back with factory-level pricing, a supplier shortlist, and a clear plan. No obligation."
+    body="Tell us the product, the quantity and when you need it. You get the factory price, a shortlist of checked suppliers and the cost landed at your door. A quote commits you to nothing."
     ctas={[
       { href: '/contact/', label: 'Get a quote →', variant: 'white-outline' }
     ]}
