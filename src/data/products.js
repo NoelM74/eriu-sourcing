@@ -3266,14 +3266,14 @@ export const products = [
     categoryLabel: 'Hair & Beauty',
     global: true,
     marketLinks: [],
-    complianceStat: { figure: 'Burn + cuticle', label: 'Hair checks before shipment' },
-    title: 'Wholesale Human Hair Extensions from China | Ériu',
-    description: 'Factory-direct human hair extensions from Xuchang: tape-ins, keratin tips, wefts, clip-ins and toppers for salons and brands in Ireland, the UK and Australia.',
-    h1: 'Wholesale human hair extensions, factory-direct from Xuchang',
-    intro: 'Tape-ins, keratin bonds, wefts, clip-ins and toppers, made in Xuchang and Juancheng and checked by our team before they ship. For salons, extension educators, distributors and private-label hair brands in Ireland, the UK and Australia.',
+    complianceStat: { figure: '4 tests', label: 'Real human hair, checked before it ships' },
+    title: 'Wholesale Human Hair Extensions at Factory Prices | Ériu',
+    description: 'Buy human hair extensions from the factories that make them. Tape-ins, keratin tips, wefts and clip-ins, tested as real human hair before they ship to you.',
+    h1: 'Wholesale human hair extensions at factory prices',
+    intro: 'Most of the hair extensions sold in the UK, Ireland and Australia are made in China. Buy them from the factory, not through a wholesaler. Tape-ins, keratin bonds, wefts, clip-ins and toppers, under your own brand if you want, and tested as real human hair before they ship.',
     region: 'Xuchang, Henan Province (with Juancheng, Shandong)',
     regionShort: 'Xuchang, Henan',
-    regionContext: 'Xuchang is the centre of China\'s human-hair trade. In 2025 its hair-product imports and exports were reported at RMB 21.91 billion, with exports of RMB 17.2 billion, about 80% of the city\'s exports. Jian\'an district alone had 199 wig firms on Henan\'s 2024 cluster list. Xuchang East is 21 minutes from Zhengzhou East by high-speed train, so our team can visit, sample and inspect in the same day.',
+    regionContext: 'Our team works a short train ride from the factories, so samples are checked in person, not over WeChat. Xuchang is the centre of China\'s human-hair trade. In 2025 its hair-product imports and exports were reported at RMB 21.91 billion, with exports of RMB 17.2 billion, about 80% of the city\'s exports. Jian\'an district alone had 199 wig firms on Henan\'s 2024 cluster list. Xuchang East is 21 minutes from Zhengzhou East by high-speed train, so our team can visit, sample and inspect in the same day.',
     keyBuyers: [
       'Hair salons and salon groups fitting extensions',
       'Hair extension educators and training academies',
@@ -3300,8 +3300,8 @@ export const products = [
     ],
     pricingContext: 'Human hair is priced by type, grade, length and weight, so we quote per SKU after samples. As a guide to scale, the UK\'s 2025 imports of human-hair wigs and extensions from China had an average customs value of about USD 273 per kilo (UN Comtrade). Duty is low: 2.2% into the EU, including Ireland, 2% into the UK and none into Australia, with no anti-dumping duty in any of the three. We quote the landed cost for your market, including freight, duty and VAT or GST, before you commit.',
     leadTime: 'Samples first, then production time quoted per order; air freight or shared sea freight to Ireland, the UK or Australia',
-    leadTimeShort: '21 min',
-    leadTimeLabel: 'Xuchang from Zhengzhou East by rail',
+    leadTimeShort: '92%',
+    leadTimeLabel: 'of UK human-hair extension imports come from China',
     logistics: 'Hair is light and high in value, so first orders usually travel by air freight, or in a shared sea container once volumes grow. Each bundle is labelled with its SKU, colour and batch so reorders can be matched.',
     faq: [
       {
@@ -3326,7 +3326,7 @@ export const products = [
       },
     ],
     contentBody: `
-      <h2>What we source, by attachment type</h2>
+      <h2>Every attachment type your clients ask for</h2>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem;margin:1.5rem 0">
         <figure style="margin:0"><img src="/images/flat-tip-keratin-hair-extensions-factory-close-up.webp" alt="Flat-tip keratin pre-bonded human hair extensions, close-up at the factory" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Flat-tip keratin bonds</figcaption></figure>
         <figure style="margin:0"><img src="/images/i-tip-keratin-hair-extensions-in-hand-factory-qc.webp" alt="I-tip keratin human hair extensions in several shades held in a hand during a factory check" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>I-tips for micro-ring fitting</figcaption></figure>
