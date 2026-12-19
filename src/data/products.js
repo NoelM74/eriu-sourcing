@@ -3270,7 +3270,7 @@ export const products = [
     title: 'Wholesale Human Hair Extensions from China | Ériu',
     description: 'Factory-direct human hair extensions from Xuchang: tape-ins, keratin tips, wefts, clip-ins and toppers for salons and brands in Ireland, the UK and Australia.',
     h1: 'Wholesale human hair extensions, factory-direct from Xuchang',
-    intro: 'Tape-ins, keratin bonds, wefts, clip-ins and toppers, made in Xuchang and checked by our team before they ship. For salons, extension educators, distributors and private-label hair brands in Ireland, the UK and Australia.',
+    intro: 'Tape-ins, keratin bonds, wefts, clip-ins and toppers, made in Xuchang and Juancheng and checked by our team before they ship. For salons, extension educators, distributors and private-label hair brands in Ireland, the UK and Australia.',
     region: 'Xuchang, Henan Province (with Juancheng, Shandong)',
     regionShort: 'Xuchang, Henan',
     regionContext: 'Xuchang is the centre of China\'s human-hair trade. In 2025 its hair-product imports and exports were reported at RMB 21.91 billion, with exports of RMB 17.2 billion, about 80% of the city\'s exports. Jian\'an district alone had 199 wig firms on Henan\'s 2024 cluster list. Xuchang East is 21 minutes from Zhengzhou East by high-speed train, so our team can visit, sample and inspect in the same day.',
