@@ -19,6 +19,11 @@ const siteUrl = 'https://eriusourcing.com';
 // tagged with the product they came from.
 const productLookup = {
   ...Object.fromEntries(products.map(p => [p.slug, { label: p.h1, category: p.categorySlug }])),
+  'parts-for-chinese-cars': {
+    label: 'Parts for Chinese-brand cars (trade only)',
+    category: 'other',
+    starter: "Trade enquiry: parts for Chinese-brand cars.\n\nBusiness type (motor factor / distributor / garage group / fleet / other):\nCountry you sell in:\nCar models:\nParts and quantity per line:\nPart numbers or OE references (if you have them):",
+  },
 };
 
 // BreadcrumbList JSON-LD is emitted by the <Breadcrumbs> component itself.

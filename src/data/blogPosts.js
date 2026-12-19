@@ -3606,11 +3606,11 @@ export const blogPosts = [
 
 <h2>Anti-dumping duties: the FTA doesn't cover them</h2>
 
-<p>Australia's Anti-Dumping Commission investigates products sold into Australia below their normal value, and the government can impose dumping and countervailing duties on them. These sit on top of normal duty, and ChAFTA does not remove them.</p>
+<p>The Australian Trade Remedies Commission, called the Anti-Dumping Commission until September 2026, investigates products sold into Australia below their normal value, and the government can impose dumping and countervailing duties on them. These sit on top of normal duty, and ChAFTA does not remove them.</p>
 
 <p>Chinese steel and aluminium products are the main targets. Products that have been subject to Australian anti-dumping measures, reviews or investigations include <strong>aluminium extrusions, hollow structural sections, zinc-coated (galvanised) steel and steel reinforcing bar</strong>, with several cases active during 2026. Rates often differ by exporter, so the same profile can carry a different duty depending on which factory made it.</p>
 
-<p>Before you order any steel or aluminium product, check the Anti-Dumping Commission's Dumping Commodity Register for your product and country, and give your customs broker the factory's exact name. Measures are reviewed and changed regularly, so check at the time you order, not the time you last imported.</p>
+<p>Before you order any steel or aluminium product, check the Australian Trade Remedies Commission's Dumping Commodity Register for your product and country, and give your customs broker the factory's exact name. Measures are reviewed and changed regularly, so check at the time you order, not the time you last imported.</p>
 
 <h2>Asbestos: nil means nil</h2>
 
@@ -3671,7 +3671,7 @@ export const blogPosts = [
 
 <p>If you're sourcing building materials from China for an Australian project, <a href="/contact/">send us the product list</a>. We'll come back with factory options, the standards each product has to meet, and a quote.</p>
 
-<p class="article-note">This article is general guidance, not legal or customs advice. Duty rates, anti-dumping measures and product rules change, so confirm the current position with your customs broker, the Australian Border Force and the Anti-Dumping Commission before you order.</p>`,
+<p class="article-note">This article is general guidance, not legal or customs advice. Duty rates, anti-dumping measures and product rules change, so confirm the current position with your customs broker, the Australian Border Force and the Australian Trade Remedies Commission before you order.</p>`,
     excerpt: 'Most building materials from China enter Australia duty-free under ChAFTA with the right certificate, then pay 10% GST. What the FTA does not cover: anti-dumping duties on steel and aluminium, the nil-asbestos rule, and the standards that decide whether a product can be installed.',
     image: '/images/sydney-building-materials-project-1.webp',
     imageAlt: 'Cladding and façade materials on a commercial building in Sydney, importing building materials from China to Australia',
@@ -3960,6 +3960,141 @@ export const blogPosts = [
       { text: 'How to source EV chargers from China safely', href: '/blog/how-to-source-ev-chargers-from-china-europe-2026/' },
       { text: 'CE marking for China imports', href: '/blog/ce-marking-china-imports-ireland/' },
       { text: 'Get a charger quote', href: '/contact/' },
+    ],
+  },
+  {
+    slug: 'import-car-parts-from-china-duty-ireland-uk-australia',
+    title: 'Importing Car Parts from China: Duty, Anti-Dumping and Approval Rules for Ireland, the UK and Australia',
+    metaTitle: 'Import Duty on Car Parts from China: IE, UK, AU | Ériu',
+    metaDescription: 'Duty on car parts from China into Ireland, the UK and Australia, the tyre and wheel anti-dumping traps, R90 brake pad rules and asbestos checks.',
+    h1: 'Importing car parts from China: duty, anti-dumping and approval rules for Ireland, the UK and Australia',
+    eyebrow: 'Compliance · Car Parts',
+    category: 'compliance',
+    primaryKeyword: 'import duty car parts from China',
+    secondaryKeywords: ['importing car parts from China', 'car parts from China tariff', 'import duty car parts Australia', 'anti-dumping duty Chinese tyres', 'parts for Chinese cars', 'BYD parts availability'],
+    intent: 'informational',
+    targetReader: 'Motor factors, parts distributors, independent garages and EV specialists in Ireland, the UK and Australia importing aftermarket parts and accessories from Chinese factories, including parts for Chinese-brand cars',
+    estimatedWordCount: 1800,
+    publishDate: '2026-12-19',
+    draft: false,
+    body: `<p class="article-summary"><strong>The short answer:</strong> most car parts from China pay modest customs duty. Ireland and the rest of the EU charge 1.7% to 4.5%, the UK 0% to 4%, and Australia 5%, or nothing with a ChAFTA certificate of origin. Three lines are the exception for Ireland: Chinese car and van tyres now carry combined anti-dumping and anti-subsidy duty of up to 52%, steel wheels up to 66.4% and aluminium wheels 22.3%. Duty is rarely what goes wrong, though. The rules on the part itself are: replacement brake pads need UN R90 approval in the EU and UK, lamps need the right approval mark, and Australia treats asbestos in brake pads and gaskets as a prohibited import.</p>
+
+<h2>Import duty on car parts from China, part by part</h2>
+
+<p>The rates below are the customs duty on goods of Chinese origin. We checked them in December 2026 against the EU and UK tariffs on the <a href="https://www.trade-tariff.service.gov.uk/" target="_blank" rel="noopener noreferrer">UK Trade Tariff service</a>, which publishes both, and against Australia's Customs Tariff. The rates are unchanged for January 2027. Check the full 10-digit code for each part before you order, because a filter, a brake pad and a suspension arm all sit under different headings.</p>
+
+<table>
+  <thead>
+    <tr><th>Part</th><th>Typical heading</th><th>Ireland (EU)</th><th>UK</th><th>Australia</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Oil, air and cabin filters</td><td>8421</td><td>1.7%</td><td>0%</td><td>5%</td></tr>
+    <tr><td>Suspension and steering parts</td><td>8708 80, 8708 94</td><td>3.5%</td><td>2%</td><td>5%</td></tr>
+    <tr><td>Other body and chassis parts</td><td>8708 29, 8708 99</td><td>3.5% to 4.5%</td><td>2% to 4%</td><td>5%</td></tr>
+    <tr><td>Brake pads, discs and calipers</td><td>8708 30</td><td>4.5%</td><td>4%</td><td>5%</td></tr>
+    <tr><td>Lamps and lighting units</td><td>8512 20</td><td>2.7%</td><td>2%</td><td>5%</td></tr>
+    <tr><td>Charging cables with connectors</td><td>8544 42</td><td>3.3%</td><td>2%</td><td>5%</td></tr>
+    <tr><td>Lithium-ion batteries</td><td>8507 60</td><td>2.7%</td><td>2%</td><td>5%</td></tr>
+    <tr><td>Car and van tyres</td><td>4011 10</td><td>4.5% plus 23.94% to 52%</td><td>4%</td><td>5%</td></tr>
+    <tr><td>Steel road wheels</td><td>8708 70</td><td>4.5% plus 50.3% to 66.4%</td><td>4%</td><td>5%</td></tr>
+    <tr><td>Aluminium road wheels</td><td>8708 70</td><td>4.5% plus 22.3%</td><td>4%, plus 22.3% on forged and multi-piece wheels</td><td>5%</td></tr>
+  </tbody>
+</table>
+
+<p><strong>Australia:</strong> the 5% general rate drops to zero for goods that originate in China and ship with a valid ChAFTA certificate of origin. GST of 10% is then charged on the customs value plus international freight, insurance and any duty.</p>
+
+<p><strong>Ireland and the UK:</strong> import VAT is charged on the customs value plus duty, at 23% in Ireland and 20% in the UK. VAT-registered businesses reclaim it in the normal way. Anti-dumping duty is added before VAT is worked out, so it increases the VAT bill too.</p>
+
+<h2>Anti-dumping duty: the tyre and wheel trap for Ireland</h2>
+
+<p>Three parts that look like ordinary orders carry EU trade defence duties on top of normal customs duty. They apply in Ireland and every other EU country. They don't apply in Great Britain.</p>
+
+<ul>
+  <li><strong>Car and van tyres.</strong> Since 5 December 2026, tyres for cars and light commercial vehicles from China carry definitive anti-dumping duty under Implementing Regulation (EU) 2026/1540, as amended, and anti-subsidy duty under Implementing Regulation (EU) 2026/2650. The combined rate depends on the factory. It's 23.94% for Hankook's Chinese plants, around 28.7% for most named producers, about 31% for producers such as Linglong and Zhongce, 49.6% for Bridgestone's Chinese plants, and 52% for every factory not named in the regulations.</li>
+  <li><strong>Steel road wheels.</strong> Implementing Regulation (EU) 2026/428 renewed the duty in February 2026 for another five years: 50.3% for the named exporters and 66.4% for all others.</li>
+  <li><strong>Aluminium road wheels.</strong> 22.3% under Implementing Regulation (EU) 2023/112.</li>
+</ul>
+
+<p>The factory's own rate only applies if its commercial invoice carries the declaration the regulation requires. Without it, customs charge the all-others rate. Take €10,000 of tyres. From a factory with no individual rate you pay €450 customs duty plus €5,200 anti-dumping and anti-subsidy duty, a total of €5,650 before VAT. From the lowest-rated factory the total is €2,844. That gap decides whether an order makes money, so we confirm the factory's name in the regulation before we quote.</p>
+
+<p>The UK is different. It has no trade remedy on Chinese car tyres or steel wheels. The UK revoked its duty on cast aluminium wheels and kept 22.3% only on forged and multi-piece aluminium wheels, until 25 January 2027. We found no current Australian anti-dumping measure on these parts. Australia's old measures on Chinese aluminium road wheels were due to expire in July 2017. Check the Dumping Commodity Register kept by the Australian Trade Remedies Commission, formerly the Anti-Dumping Commission, for each line before you commit. Our guide to <a href="/blog/eu-anti-dumping-duties-chinese-building-materials-ireland/">EU anti-dumping duty on Chinese building materials</a> explains how these duties work in more detail.</p>
+
+<h2>Approval rules for replacement parts</h2>
+
+<p>In the EU and the UK, some replacement parts can't be sold without an approval mark, whatever the duty.</p>
+
+<ul>
+  <li><strong>Brake pads and shoes</strong> need approval to UN Regulation 90. Since 2001, replacement brake linings sold or fitted in the EU have needed it. R90 limits how far the friction performance can differ from the original part and requires sealed, marked packaging. Ask the factory for its R90 certificate and check that the approval number on the box matches it.</li>
+  <li><strong>Lamps</strong> need the UN approval mark for their function, and right-hand-drive beam patterns for Ireland, the UK and Australia. Plug-in LED bulbs for halogen headlamps are a common trap: unless a bulb is approved for that headlamp, it isn't road legal.</li>
+  <li><strong>Glass</strong> needs UN R43 approval marks.</li>
+  <li><strong>Tyres</strong> need UN approval marks and, in the EU, the EU tyre label and a registration in the EU product database (EPREL).</li>
+</ul>
+
+<p>Australia doesn't run an EU-style approval scheme for most replacement parts. Parts still have to keep a vehicle roadworthy under state and territory rules, and the Australian Consumer Law guarantees apply to what you sell. The bigger Australian risk is <strong>asbestos</strong>. Importing goods that contain asbestos is prohibited, the border standard is nil, and the <a href="https://www.abf.gov.au/importing-exporting-and-manufacturing/prohibited-goods/categories/asbestos" target="_blank" rel="noopener noreferrer">Australian Border Force</a> lists aftermarket brake pads and gaskets among the goods it has found contaminated. One example it gives is a consignment of new aftermarket disc brake pads made in China. For any friction material or gasket going to Australia, get test results from a laboratory accredited by NATA, or by a body with a mutual recognition arrangement with NATA, before the goods ship.</p>
+
+<h2>Parts for Chinese-brand cars: where the gap is</h2>
+
+<p>Chinese brands are now a large part of the car parc in all three markets. In Australia, China-made vehicles took 35.5% of new car sales in June 2026, and BYD came within 243 units of Toyota that month. In the UK, Chinese brands passed 5% of new registrations in 2025, led by BYD with 51,422, and reports citing SMMT put their share above 20% for some months of 2026. In Ireland they reached 5.69% of new cars in the first four months of 2026, up from 2.99%.</p>
+
+<p>Parts supply has lagged behind the sales. Auto Express has reported that insurers are wary of some Chinese models because of parts and repair support. LKQ, Europe's largest parts distributor, has said that growth in Chinese cars needs a new aftermarket strategy. The big aftermarket brands are responding. Delphi lists braking, steering and suspension parts for the MG4, MG ZS and BYD Dolphin, NAPA lists suspension parts for the BYD Dolphin, Omoda 5, Jaecoo J7 and MG ZS, and Omoda and Jaecoo have set up regional parts hubs that supply trade customers.</p>
+
+<p>That leaves the gap in newer and lower-volume models, trim and accessories, EV charging accessories, and own-label ranges for motor factors and distributors who want to buy direct rather than through a European brand.</p>
+
+<p>Independent garages have the law on their side. In the EU, the Motor Vehicle Block Exemption Regulation runs to 31 May 2028, and its guidelines protect independent repairers' access to technical information, tools, training and vehicle data. The UK has its own Motor Vehicle Block Exemption Order. In Australia, the <a href="https://www.accc.gov.au/focus-areas/motor-vehicle-information-scheme-mvis" target="_blank" rel="noopener noreferrer">Motor Vehicle Service and Repair Information Sharing Scheme</a> has applied since 1 July 2022, and the ACCC has already pushed BYD, Mazda and Kia to improve access. Garages can get the information to work on these cars. What they still need is the parts.</p>
+
+<h2>EV batteries and high-voltage parts: leave them to the dealer network</h2>
+
+<p>Traction batteries and high-voltage components are the parts to avoid as an importer. From 18 February 2027 the EU Battery Regulation requires a digital battery passport for EV batteries placed on the EU market. Lithium-ion batteries ship as dangerous goods, UN3480 when packed on their own and UN3481 when packed with or inside equipment. Warranty, insurance and the training needed to work on high-voltage systems all point the same way. These parts belong with the manufacturer's network.</p>
+
+<p>The EV parts that do work for an importer are the ones around the car: Type 2 charging cables, portable chargers, wallboxes and 12-volt accessories. Our <a href="/blog/ev-charger-hs-code-import-duty-compliance-china-ireland/">EV charger import and compliance checklist</a> covers the codes and the CE rules for those.</p>
+
+<h2>Trademarks, design rights and product liability</h2>
+
+<ul>
+  <li><strong>Trademarks.</strong> Describe parts as "to fit BYD Atto 3" or "for MG4", which is normal trade wording. Never put a carmaker's logo on a part, or call it genuine, unless it is. Customs can detain goods they suspect of infringing a trademark.</li>
+  <li><strong>Design rights.</strong> Visible body parts such as bumpers, lamps and mirror housings can be protected by the carmaker's design rights in some markets. Check before you order a copy of a shape.</li>
+  <li><strong>Product liability.</strong> The EU's new Product Liability Directive, (EU) 2024/2853, applies to products placed on the market after 9 December 2026. When the maker is outside the EU, the importer can be held liable for a defective product. That's another reason to keep safety-critical parts to certified factories and to check your product liability insurance.</li>
+</ul>
+
+<h2>A checklist before you order car parts from China</h2>
+
+<ol>
+  <li>Confirm the 10-digit code and duty for every line, in each market you sell into.</li>
+  <li>For tyres and wheels going to Ireland, check the factory's name and rate in the anti-dumping regulation, and make sure the invoice carries the required declaration.</li>
+  <li>Get R90 certificates for brake pads and approval certificates for lamps, glass and tyres, then check the marks on the parts themselves at inspection.</li>
+  <li>Match right-hand-drive part numbers for headlamps, wiper parts and trim.</li>
+  <li>For Australia, get a ChAFTA certificate of origin, plus asbestos test results from an accredited laboratory for friction material and gaskets.</li>
+  <li>Book lithium-ion batteries as dangerous goods, or leave them out.</li>
+  <li>Use "to fit" wording on packaging and listings, with no carmaker logos.</li>
+  <li>Inspect before shipment: check fitment against a sample part, dimensions, markings and packaging.</li>
+</ol>
+
+<p>Ériu Sourcing works from Zhengzhou, home to one of BYD's largest car plants, and from Shenzhen. We source aftermarket parts and accessories for Chinese-brand cars for trade buyers in Ireland, the UK and Australia. See <a href="/source/parts-for-chinese-cars-wholesale/">parts for Chinese cars, wholesale</a>, or <a href="/contact/?product=parts-for-chinese-cars">send us your parts list</a> for factory options and a landed-cost or FOB China quote.</p>`,
+    excerpt: 'Duty on car parts from China into Ireland, the UK and Australia, the anti-dumping duty on Chinese tyres and wheels, R90 brake pad approval, asbestos checks for Australia, and where the parts gap is for BYD, MG, Omoda and other Chinese-brand cars.',
+    image: '/images/chinese-electric-suv-wet-test-track.webp',
+    imageAlt: 'A Chinese-built electric SUV driving through water jets on a wet test track',
+    sections: [
+      'Import duty on car parts from China, part by part',
+      'Anti-dumping duty: the tyre and wheel trap for Ireland',
+      'Approval rules for replacement parts',
+      'Parts for Chinese-brand cars: where the gap is',
+      'EV batteries and high-voltage parts: leave them to the dealer network',
+      'Trademarks, design rights and product liability',
+      'A checklist before you order car parts from China',
+    ],
+    faq: [
+      { q: 'What is the import duty on car parts from China into Ireland?', a: 'Most car parts from China pay EU customs duty of 1.7% to 4.5%: for example 1.7% on filters, 3.5% on suspension parts and 4.5% on brake parts. Import VAT of 23% is charged on the customs value plus duty. Tyres, steel wheels and aluminium wheels also carry EU anti-dumping duty.' },
+      { q: 'Is there anti-dumping duty on tyres and wheels from China?', a: 'In the EU, yes. Since 5 December 2026 Chinese car and van tyres carry combined anti-dumping and anti-subsidy duty of 23.94% to 52% depending on the factory, on top of 4.5% customs duty. Steel road wheels carry 50.3% to 66.4% and aluminium road wheels 22.3%. The UK has no duty on Chinese car tyres and only keeps 22.3% on forged and multi-piece aluminium wheels until 25 January 2027.' },
+      { q: 'Do Chinese brake pads need approval to be sold in Ireland or the UK?', a: 'Yes. Replacement brake pads and shoes need approval to UN Regulation 90, which has applied to replacement brake linings sold or fitted in the EU since 2001. Ask the factory for its R90 certificate and check the approval number on the packaging.' },
+      { q: 'Can I import car parts from China to Australia duty free?', a: 'Car parts carry a 5% general rate of duty in Australia, but goods that originate in China enter free of duty with a valid ChAFTA certificate of origin. GST of 10% still applies. Brake pads and gaskets also need asbestos testing by an accredited laboratory, because Australia prohibits imports that contain asbestos.' },
+      { q: 'Can you get parts for BYD, MG and Omoda cars from China?', a: 'Yes, for many service, suspension, lighting and accessory parts. Chinese aftermarket factories already make parts for these models for the Chinese market. Order right-hand-drive part numbers, use "to fit" wording rather than a carmaker logo, and leave traction batteries and high-voltage parts to the dealer network.' },
+    ],
+    relatedSlugs: ['eu-anti-dumping-duties-chinese-building-materials-ireland', 'ev-charger-hs-code-import-duty-compliance-china-ireland', 'pre-shipment-inspection-china-irish-importers-quality-control'],
+    internalLinks: [
+      { text: 'Parts for Chinese cars, wholesale', href: '/source/parts-for-chinese-cars-wholesale/' },
+      { text: 'EU anti-dumping duty on Chinese building materials', href: '/blog/eu-anti-dumping-duties-chinese-building-materials-ireland/' },
+      { text: 'EV charger import and compliance checklist', href: '/blog/ev-charger-hs-code-import-duty-compliance-china-ireland/' },
+      { text: 'Send us your parts list', href: '/contact/?product=parts-for-chinese-cars' },
     ],
   },
 ];

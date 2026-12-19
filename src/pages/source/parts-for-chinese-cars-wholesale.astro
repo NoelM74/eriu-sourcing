@@ -1,0 +1,440 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = "Parts for Chinese Cars, Wholesale from China | Ériu";
+const description = "Aftermarket parts and accessories to fit BYD, MG, Omoda, Jaecoo, Chery and GWM cars, factory-direct for trade buyers in Ireland, the UK and Australia.";
+const canonical = "/source/parts-for-chinese-cars-wholesale/";
+const ogImage = "/images/zhengzhou-nev-ev-charger-industrial-park.webp";
+const ogImageAlt = "A Chinese-built electric SUV on a wet test track in China";
+const siteUrl = 'https://eriusourcing.com';
+const quoteHref = "/contact/?product=parts-for-chinese-cars";
+
+const faqs = [
+  {
+    q: "Do you sell genuine BYD, MG or Omoda parts?",
+    a: "No. We source aftermarket parts made to fit these models by independent Chinese factories, plus accessories and EV charging equipment. We describe them as \"to fit\" the model. We don't put carmaker logos on them and we don't sell them as genuine."
+  },
+  {
+    q: "Is there a minimum order?",
+    a: "We work with trade buyers only, on batch orders. A first order can mix several part lines. We don't supply single parts for one car: for that, your dealer or a local motor factor will be quicker. Tell us your volumes on the first call and we'll say straight away whether buying factory-direct makes sense for you."
+  },
+  {
+    q: "What duty will I pay on car parts from China?",
+    a: "At the time of writing, most car parts from China pay 1.7% to 4.5% EU duty into Ireland, 0% to 4% into the UK, and 5% into Australia, or nothing with a ChAFTA certificate of origin. Tyres, steel wheels and aluminium wheels carry EU anti-dumping duty on top. We work out the duty for every line before we quote."
+  },
+  {
+    q: "Can you supply tyres and wheels?",
+    a: "Rarely for Ireland. Since 5 December 2026 Chinese car and van tyres carry combined EU anti-dumping and anti-subsidy duty of 23.94% to 52%, steel wheels 50.3% to 66.4% and aluminium wheels 22.3%, which usually removes the saving. For the UK and Australia we can quote, subject to the approval marks each market needs."
+  },
+  {
+    q: "Which markets do you supply?",
+    a: "Trade buyers in Ireland, the UK and Australia, which all drive on the left. We match right-hand-drive part numbers for headlamps, wiper parts and trim, and check the approval rules for each market: R90 brake pads and E-marked lamps for Ireland and the UK, and asbestos test reports for brake parts and gaskets going to Australia. We quote either a landed cost, with freight and duty included, or FOB China if you use your own freight forwarder."
+  }
+];
+
+const pageSchemas = [
+  {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": siteUrl },
+      { "@type": "ListItem", "position": 2, "name": "What We Source", "item": `${siteUrl}/source/` },
+      { "@type": "ListItem", "position": 3, "name": "Parts for Chinese Cars, Wholesale", "item": `${siteUrl}${canonical}` }
+    ]
+  },
+  {
+    "@type": "Service",
+    "name": "Wholesale Parts and Accessories for Chinese-Brand Cars",
+    "description": description,
+    "provider": { "@type": "ProfessionalService", "@id": `${siteUrl}/#organization` },
+    "areaServed": [
+      { "@type": "Country", "name": "Ireland" },
+      { "@type": "Country", "name": "United Kingdom" },
+      { "@type": "Country", "name": "Australia" }
+    ],
+    "serviceType": "Automotive Parts Sourcing Agent",
+    "audience": { "@type": "BusinessAudience", "audienceType": "Motor factors, parts distributors, garage groups and fleet operators" }
+  },
+  {
+    "@type": "FAQPage",
+    "mainEntity": faqs.map(f => ({
+      "@type": "Question",
+      "name": f.q,
+      "acceptedAnswer": { "@type": "Answer", "text": f.a }
+    }))
+  }
+];
+---
+
+<BaseLayout title={title} description={description} canonical={canonical} ogImage={ogImage} ogImageAlt={ogImageAlt} jsonLd={pageSchemas}>
+
+  <!-- HERO -->
+  <section class="page-hero">
+    <div class="hero-bg">
+      <img
+        src="/images/zhengzhou-nev-ev-charger-industrial-park.webp"
+        alt="A Chinese-built electric SUV on a wet test track in China"
+        width="1600"
+        height="1067"
+        loading="eager"
+        fetchpriority="high"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content container">
+      <span class="hero-eyebrow">Trade only · Ireland, UK &amp; Australia</span>
+      <h1>Parts for Chinese cars, bought where the cars are built.</h1>
+      <p class="hero-sub">Aftermarket service parts, EV charging accessories and trim to fit BYD, MG, Omoda, Jaecoo, Chery and GWM models. Sourced from vetted Chinese factories, inspected before they ship, and quoted line by line as a landed cost or FOB China. For motor factors, parts distributors, garage groups and fleets. Batch orders only.</p>
+      <div class="hero-actions">
+        <a href={quoteHref} class="btn btn--white">Send your parts list →</a>
+        <a href="#parts" class="btn btn--white-outline">See what we source</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="trust-bar">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <span class="trust-num">35.5%</span>
+          <span class="trust-label">China-made share of Australian new car sales, June 2026</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <span class="trust-num">5.69%</span>
+          <span class="trust-label">Chinese brands' share of new cars in Ireland, Jan–Apr 2026</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <span class="trust-num">1.7–4.5%</span>
+          <span class="trust-label">EU duty on most car parts from China</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <span class="trust-num">Trade only</span>
+          <span class="trust-label">Batch orders, no single parts</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO THIS IS FOR -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="split-grid">
+        <div class="split-content">
+          <span class="section-eyebrow">Who this is for</span>
+          <h2>For the trade that keeps Chinese-brand cars on the road</h2>
+          <p>Chinese-brand cars are now a big part of the traffic in Ireland, the UK and Australia, and the parts supply hasn't kept up. We work with:</p>
+          <ul class="tick-list">
+            <li>Motor factors and parts distributors adding ranges for BYD, MG, Omoda, Jaecoo, Chery and GWM models.</li>
+            <li>Garage groups and EV specialists who service these cars in volume.</li>
+            <li>Fleet, taxi and rental operators running Chinese-brand cars.</li>
+            <li>Online parts and accessory sellers building their own range.</li>
+          </ul>
+          <p class="fit-note">Need one part for your own car? Your dealer or a local motor factor is the right call. We don't sell single parts.</p>
+        </div>
+        <div class="split-image">
+          <img
+            src="/images/eriu-warehouse-team-china.webp"
+            srcset="/images/eriu-warehouse-team-china-sm.webp 800w, /images/eriu-warehouse-team-china.webp 1200w"
+            sizes="(max-width: 900px) 100vw, 50vw"
+            alt="The Ériu team in green polos on a warehouse floor in China, cartons and racking behind them"
+            width="1200"
+            height="896"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT WE SOURCE -->
+  <section class="section" id="parts">
+    <div class="container">
+      <span class="section-eyebrow">What we source</span>
+      <h2>The parts and accessories that make sense to buy direct</h2>
+      <p class="cat-intro">Chinese aftermarket factories have made parts for these models for years, because the cars were on Chinese roads first. We focus on the lines that carry low duty and clear approval rules.</p>
+      <div class="cat-grid">
+        <div class="cat-card cat-card--static">
+          <h3>Service parts</h3>
+          <p>Oil, air and cabin filters, wiper blades and the routine service items your customers' cars use most. EU duty on filters is 1.7%.</p>
+        </div>
+        <div class="cat-card cat-card--static">
+          <h3>Suspension and steering</h3>
+          <p>Control arms, bushes, links, ball joints and shock absorbers, matched to the model and year. EU duty is 3.5%.</p>
+        </div>
+        <div class="cat-card cat-card--static">
+          <h3>Brake parts</h3>
+          <p>Brake pads and shoes from factories with UN R90 approval only, plus discs. Asbestos test reports for every friction line going to Australia.</p>
+        </div>
+        <div class="cat-card cat-card--static">
+          <h3>EV charging accessories</h3>
+          <p>Type 2 charging cables, portable chargers and wallboxes, CE-checked at the factory. See our <a href="/source/ev-charger-sourcing-installers-ireland-uk/" class="inline-link">EV charger sourcing service</a>.</p>
+        </div>
+        <div class="cat-card cat-card--static">
+          <h3>Accessories</h3>
+          <p>Floor mats, boot liners, screen protectors, roof bars and mud flaps, in your own branding if you want it.</p>
+        </div>
+        <div class="cat-card cat-card--static">
+          <h3>Lighting</h3>
+          <p>Approved, E-marked lamps with right-hand-drive beam patterns. Nothing without the right approval mark for road use.</p>
+        </div>
+      </div>
+      <p class="cat-note"><strong>What we leave out:</strong> traction batteries and other high-voltage parts, which belong with the dealer network, and tyres and steel wheels for Ireland, where EU anti-dumping duty reaches 52% and 66.4%. Our <a href="/blog/import-car-parts-from-china-duty-ireland-uk-australia/" class="inline-link">car parts import guide</a> explains why.</p>
+    </div>
+  </section>
+
+  <!-- WHY NOW -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="split-grid split-grid--reverse">
+        <div class="split-image">
+          <img
+            src="/images/chinese-electric-suv-wet-test-track.webp"
+            alt="A Chinese-built electric SUV driving through water jets on a wet test track"
+            width="1200"
+            height="675"
+            loading="lazy"
+          />
+        </div>
+        <div class="split-content">
+          <span class="section-eyebrow">Why now</span>
+          <h2>The cars arrived faster than the parts</h2>
+          <p>In Australia, China-made vehicles took 35.5% of new car sales in June 2026. In the UK, Chinese brands passed 5% of new registrations in 2025 and kept climbing through 2026. In Ireland they reached 5.69% of new cars in the first four months of 2026, nearly double the year before.</p>
+          <p>Parts supply has lagged. Insurers have flagged parts and repair support as a concern on some Chinese models, and the big aftermarket brands are only now filling the obvious lines. The gap is in newer models, trim and accessories, and own-label ranges for distributors who want to buy direct.</p>
+          <p>The law is on the independent side. The EU's motor vehicle block exemption rules, the UK's equivalent order and Australia's repair information sharing scheme all protect independent garages' access to repair information. What they still need is the parts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section">
+    <div class="container">
+      <div class="products-layout">
+        <div class="products-header">
+          <span class="section-eyebrow">Why buy through us</span>
+          <h2>A team on the ground in China, checking parts before you pay the balance</h2>
+          <p>Our team works from Zhengzhou, home to one of BYD's largest car plants, and from Shenzhen. Buying car parts direct goes wrong in predictable ways: wrong-hand part numbers, missing approval marks, a factory that isn't the one on the website. This is how we prevent that:</p>
+        </div>
+        <ul class="products-list">
+          <li><span class="product-check">✓</span><span>Factory visits and supplier checks before you place a deposit</span></li>
+          <li><span class="product-check">✓</span><span>Right-hand-drive part numbers matched for Ireland, the UK and Australia</span></li>
+          <li><span class="product-check">✓</span><span>R90, E-mark and other approval certificates checked against the parts themselves</span></li>
+          <li><span class="product-check">✓</span><span>Asbestos test reports from accredited laboratories for brake parts and gaskets going to Australia</span></li>
+          <li><span class="product-check">✓</span><span>Duty and any anti-dumping duty worked out for every line before we quote</span></li>
+          <li><span class="product-check">✓</span><span>Pre-shipment inspection against your sample or drawing: dimensions, markings and packaging</span></li>
+          <li><span class="product-check">✓</span><span>"To fit" labelling with no carmaker logos, so your stock clears customs</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section--alt">
+    <div class="container">
+      <span class="section-eyebrow">How it works</span>
+      <h2>From parts list to repeat orders</h2>
+      <div class="process-steps">
+        <div class="process-step">
+          <span class="step-num">01</span>
+          <h3>Send your list</h3>
+          <p>Models, part numbers or OE references, quantities per line, and the market you sell into.</p>
+        </div>
+        <div class="process-step">
+          <span class="step-num">02</span>
+          <h3>Factory options and quote</h3>
+          <p>We come back with factory options and a quote for each line: landed cost with duty included, or FOB China.</p>
+        </div>
+        <div class="process-step">
+          <span class="step-num">03</span>
+          <h3>Samples</h3>
+          <p>You check samples against the car before the first batch goes into production.</p>
+        </div>
+        <div class="process-step">
+          <span class="step-num">04</span>
+          <h3>Production and inspection</h3>
+          <p>We inspect the batch before shipment and send you the report before the balance is paid.</p>
+        </div>
+        <div class="process-step">
+          <span class="step-num">05</span>
+          <h3>Repeat orders</h3>
+          <p>Repeat orders run on the same factories and the same approved specs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPLIANCE -->
+  <section class="section section--emerald">
+    <div class="container--narrow">
+      <span class="section-eyebrow section-eyebrow--light">Duty and rules</span>
+      <h2>Low duty on most parts, with three traps to avoid</h2>
+      <p>Most car parts from China pay 1.7% to 4.5% EU duty into Ireland, 0% to 4% into the UK, and 5% into Australia, or nothing with a ChAFTA certificate of origin. The traps are tyres and wheels going into Ireland, where EU anti-dumping duty applies, and brake parts, which need R90 approval in Ireland and the UK and asbestos testing for Australia.</p>
+      <p>For the rates line by line, the anti-dumping rules and a pre-order checklist, read our <a href="/blog/import-car-parts-from-china-duty-ireland-uk-australia/" style="color:#fff">guide to importing car parts from China</a>.</p>
+    </div>
+  </section>
+
+  <!-- IS THIS RIGHT FOR YOU -->
+  <section class="section">
+    <div class="container--narrow">
+      <span class="section-eyebrow">Is this right for you?</span>
+      <h2>This is a good fit if…</h2>
+      <ul class="tick-list tick-list--lg">
+        <li>You sell or fit parts for Chinese-brand cars and want your own range, or better margins on it.</li>
+        <li>You can order by the batch, across several part lines.</li>
+        <li>You sell in Ireland, the UK or Australia.</li>
+      </ul>
+      <p class="fit-note">If you only need a few parts for one car, a local motor factor or the dealer will be faster. We'll tell you that on the first call rather than waste your time.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--alt">
+    <div class="container--narrow">
+      <span class="section-eyebrow">Common questions</span>
+      <h2>Parts for Chinese cars, questions answered</h2>
+      <p class="faq-updated">Last reviewed: December 2026</p>
+      <div class="faq-list">
+        {faqs.map(f => (
+          <details class="faq-item">
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section--emerald">
+    <div class="container--narrow" style="text-align:center">
+      <span class="section-eyebrow section-eyebrow--light">Trade enquiries</span>
+      <h2>Send us your parts list.</h2>
+      <p>Models, part numbers or OE references, quantities, and the market you sell into. We'll come back with factory options and a landed-cost or FOB China quote, line by line.</p>
+      <a href={quoteHref} class="btn btn--white-outline" style="margin-top:1rem">Send your parts list →</a>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  /* HERO */
+  .page-hero {
+    position: relative;
+    min-height: 70vh;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+  }
+  .hero-bg { position: absolute; inset: 0; }
+  .hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
+  .hero-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(10, 28, 18, .9) 0%, rgba(10, 28, 18, .55) 50%, rgba(10, 28, 18, .2) 100%);
+  }
+  .hero-content { position: relative; z-index: 2; padding-block: 4rem 5rem; max-width: 900px; }
+  .hero-eyebrow {
+    font-size: .8125rem; font-weight: 700; color: rgba(255,255,255, .65);
+    text-transform: uppercase; letter-spacing: .1em; margin-bottom: 1.25rem; display: block;
+  }
+  .hero-content h1 {
+    color: #fff; font-size: clamp(2.25rem, 5vw, 4rem); line-height: 1.05;
+    margin-bottom: 1.5rem; letter-spacing: -.03em;
+  }
+  .hero-sub {
+    font-size: clamp(1rem, 1.5vw, 1.1875rem); color: rgba(255,255,255, .82);
+    line-height: 1.7; margin-bottom: 2rem; max-width: 640px;
+  }
+  .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+  /* TRUST BAR */
+  .trust-bar { background: #fff; border-bottom: 1px solid rgba(15, 33, 49, .08); padding: 2.5rem 0; }
+  .trust-grid { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
+  .trust-item { display: flex; flex-direction: column; gap: .25rem; flex: 1; min-width: 160px; }
+  .trust-num {
+    font-family: var(--font-body); font-size: clamp(1.25rem, 2.5vw, 1.875rem);
+    font-weight: 700; color: var(--color-emerald); line-height: 1; letter-spacing: -.03em;
+  }
+  .trust-label { font-size: .875rem; color: #5a5a5a; }
+  .trust-divider { width: 1px; height: 48px; background: rgba(15, 33, 49, .12); flex-shrink: 0; }
+
+  /* SPLITS */
+  .split-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+  .split-grid--reverse { direction: rtl; }
+  .split-grid--reverse > * { direction: ltr; }
+  .split-content h2 { margin-bottom: 1.25rem; }
+  .split-content p { color: #3a3a3a; margin-bottom: 1rem; }
+  .split-image img { width: 100%; height: 420px; object-fit: cover; border-radius: 12px; }
+  .inline-link { color: var(--color-emerald); font-weight: 600; font-size: .9375rem; text-decoration: none; }
+  .inline-link:hover { text-decoration: underline; }
+
+  /* TICK LISTS */
+  .tick-list { list-style: none; margin: 0 0 1.25rem; padding: 0; display: flex; flex-direction: column; gap: .625rem; }
+  .tick-list li { position: relative; padding-left: 1.5rem; color: #3a3a3a; line-height: 1.55; }
+  .tick-list li::before { content: '✓'; position: absolute; left: 0; color: var(--color-emerald); font-weight: 700; }
+  .tick-list--lg li { font-size: 1.0625rem; color: var(--color-navy); }
+  .fit-note { color: var(--color-slate); font-size: .9375rem; margin-top: 1rem; }
+
+  /* HARDWARE CARDS */
+  .cat-intro { color: var(--color-slate); max-width: 70ch; margin: 1rem 0 2rem; }
+  .cat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+  .cat-grid--2 { grid-template-columns: 1fr 1fr; }
+  .cat-card {
+    display: block; padding: 1.5rem; background: var(--color-white);
+    border: 1px solid rgba(15, 33, 49, .09); border-radius: 12px;
+    text-decoration: none; color: inherit;
+  }
+  .cat-card--static h3 { font-size: 1.0625rem; color: var(--color-navy); margin: 0 0 .625rem; }
+  .cat-card--static p { font-size: .9375rem; color: #3a3a3a; margin: 0; line-height: 1.6; }
+  .cat-note { color: var(--color-slate); font-size: .9375rem; margin-top: 1.5rem; max-width: 70ch; }
+
+  /* PRODUCTS LAYOUT */
+  .products-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+  .products-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .875rem; }
+  .products-list li { display: flex; align-items: flex-start; gap: .75rem; font-size: 1rem; color: var(--color-navy); line-height: 1.5; }
+  .product-check { color: var(--color-emerald); font-weight: 700; flex-shrink: 0; margin-top: .1em; }
+  .products-header p { color: var(--color-slate); margin-top: 1rem; }
+
+  /* PROCESS STEPS */
+  .process-steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; margin-top: 2.5rem; }
+  .process-step { padding: 2rem 1.25rem 2rem 0; border-top: 2px solid var(--color-emerald); }
+  .step-num {
+    display: block; font-family: var(--font-body); font-size: 2.5rem; font-weight: 700;
+    color: var(--color-teal); opacity: .75; line-height: 1; margin-bottom: .75rem; letter-spacing: -.04em;
+  }
+  .process-step h3 { font-size: 1rem; font-weight: 700; margin-bottom: .5rem; color: var(--color-navy); }
+  .process-step p { font-size: .9375rem; color: #4a4a4a; max-width: 100%; margin: 0; }
+
+  /* FAQ */
+  .faq-updated { font-size: .8125rem; color: var(--color-text-muted); margin: .25rem 0 1.5rem; }
+  .faq-list { display: flex; flex-direction: column; gap: 0; margin-top: 1rem; }
+  .faq-item { border-bottom: 1px solid rgba(15, 33, 49, .1); padding: 0; }
+  .faq-item summary {
+    font-weight: 600; font-size: 1rem; color: var(--color-navy); cursor: pointer;
+    padding: 1.25rem 0; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary::after {
+    content: '+'; font-size: 1.25rem; font-weight: 300; color: var(--color-emerald);
+    flex-shrink: 0; transition: transform .2s ease;
+  }
+  .faq-item[open] summary::after { transform: rotate(45deg); }
+  .faq-item p { padding: 0 0 1.25rem; color: #4a4a4a; font-size: .9375rem; margin: 0; line-height: 1.65; }
+
+  @media (max-width: 900px) {
+    .split-grid, .split-grid--reverse { grid-template-columns: 1fr; gap: 2rem; direction: ltr; }
+    .split-image img { height: 280px; }
+    .products-layout { grid-template-columns: 1fr; gap: 2rem; }
+    .cat-grid, .cat-grid--2 { grid-template-columns: 1fr; }
+    .process-steps { grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    .process-step { padding: 1.5rem 0 0; }
+    .trust-divider { display: none; }
+  }
+  @media (max-width: 600px) {
+    .process-steps { grid-template-columns: 1fr; }
+    .hero-actions { flex-direction: column; }
+    .trust-grid { gap: 1rem; }
+  }
+</style>

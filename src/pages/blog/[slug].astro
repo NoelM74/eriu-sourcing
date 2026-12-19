@@ -439,6 +439,34 @@ const pageSchemas = [
   .article-content :global(blockquote p) { margin: 0 0 0.625rem; font-style: italic; }
   .article-content :global(blockquote p:last-child) { margin: 0; font-style: normal; font-size: 0.9375rem; font-weight: 500; }
 
+  /* Data tables inside article bodies */
+  .article-content :global(table) {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0 2rem;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+  .article-content :global(th),
+  .article-content :global(td) {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.625rem 0.75rem;
+    border-bottom: 1px solid rgba(15, 33, 49, 0.1);
+  }
+  .article-content :global(thead th) {
+    background: var(--color-bg-alt);
+    color: var(--color-navy);
+    font-weight: 600;
+    border-bottom: 2px solid var(--color-emerald);
+  }
+  .article-content :global(tbody tr:nth-child(even)) { background: rgba(15, 33, 49, 0.025); }
+  @media (max-width: 600px) {
+    .article-content :global(table) { font-size: 0.8125rem; }
+    .article-content :global(th),
+    .article-content :global(td) { padding: 0.5rem 0.375rem; }
+  }
+
   /* Inline article figures, use :global() so styles reach into set:html content */
   .article-content :global(figure),
   .article-content :global(.article-figure) {
