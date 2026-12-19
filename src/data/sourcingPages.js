@@ -979,6 +979,7 @@ export const sourcingPages = [
       'Clip-in sets and ponytails',
       'Toppers and human-hair wigs',
       'Private-label packaging for hair brands',
+      'Private-label makeup brushes and brush sets with your logo',
     ],
     stats: [
       { figure: '92%', label: 'of UK human-hair extension imports come from China' },

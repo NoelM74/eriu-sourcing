@@ -3389,4 +3389,89 @@ export const products = [
     image: '/images/human-hair-weft-extensions-colour-range-factory.webp',
     imageAlt: 'Human hair weft extensions in black, brown, ash and platinum shades at a Chinese hair factory, wholesale for salons in Ireland, the UK and Australia',
   },
+  {
+    slug: 'private-label-makeup-brushes-wholesale-china',
+    categorySlug: 'hair-and-beauty',
+    categoryFullSlug: 'hair-and-beauty-from-china',
+    categoryLabel: 'Hair & Beauty',
+    global: true,
+    marketLinks: [],
+    complianceStat: { figure: '3.7%', label: 'EU duty on makeup brushes (2% into the UK)' },
+    title: 'Private Label Makeup Brushes Wholesale, Factory Direct | Ériu',
+    description: 'Your own makeup brush line from the factories that make about half of China\'s brushes. Custom handles, ferrules, fibre and logo, sampled and checked before it ships.',
+    h1: 'Private-label makeup brushes with your logo, from the factory, not a trader',
+    shortName: 'Private-label makeup brushes',
+    intro: 'Most makeup brushes sold in the UK, Ireland and Australia are made in China, and about half of China\'s brushes come from one county in Henan. Many still reach you through a trading company that adds its margin and can\'t tell you who made them. We go to the factory instead. Your handle, ferrule, fibre and logo, approved on a sample before production and checked again before the brushes ship.',
+    region: 'Luyi County, Henan Province',
+    regionShort: 'Luyi, Henan',
+    regionContext: 'Xinhua reports more than 300 makeup-brush makers in Luyi, turning out 150 million sets a year with sales above RMB 13 billion. People\'s Daily puts the county at about half of China\'s output, most of it made for other people\'s brands. Goat hair, synthetic fibre, aluminium ferrules and wooden handles are all made locally, so a custom brush can be specified, sampled and changed without waiting on suppliers in other provinces. Luyi is about two hours from our Zhengzhou office by train and road, so samples and inspections are done in person.',
+    keyBuyers: [
+      'Indie beauty and makeup brands launching or expanding a brush line',
+      'Makeup artists and makeup academies buying student and pro kits',
+      'Salons, brow bars and beauty clinics adding retail products',
+      'Beauty wholesalers and distributors',
+      'Online beauty retailers and subscription boxes',
+    ],
+    specifications: [
+      { label: 'Brush types', value: 'Face (powder, foundation, blush, contour, kabuki), eye (shader, blending, liner, brow), lip, and full sets with pouches, rolls or cases' },
+      { label: 'Fibre', value: 'Synthetic fibre (vegan-friendly, consistent from batch to batch) or natural goat hair; blends on request' },
+      { label: 'Handles and ferrules', value: 'Wood, bamboo or acrylic handles; aluminium or copper ferrules; colour and finish matched to your reference' },
+      { label: 'Branding', value: 'Logo printed, hot-stamped or engraved on the handle; custom pouches, cases and retail boxes' },
+      { label: 'Approval', value: 'Paid sample set approved before production; the full spec agreed in writing so reorders match' },
+      { label: 'Orders', value: 'Typical Ériu orders €3,000–€10,000; the factory minimum confirmed in writing before you pay for samples' },
+    ],
+    compliance: [
+      'No CE marking applies to makeup brushes; general product safety law covers them',
+      'EU General Product Safety Regulation (EU) 2023/988 for Ireland and the EU, including your business name and contact details on the product or packaging',
+      'UK product safety rules for Great Britain',
+      'Australian Consumer Law for Australia',
+      'Natural-hair brushes: Australia lists animal hair as a biosecurity risk, so we check the BICON import conditions before you order; synthetic fibre avoids the question',
+      'Factory documents for handle paints, lacquers and glues; lab testing against REACH restricted-substance limits on request',
+      'Shedding test, ferrule pull test, glue check and logo rub test at inspection',
+    ],
+    pricingContext: 'Brushes are priced by fibre, handle, ferrule, finish and set size, so we quote per SKU after samples. As a guide to the gap: a branded nine-piece set retails at about £20 on the UK high street, while factory listings for brush sets on the main B2B platforms start at a few US dollars, before freight, duty and your own packaging. Duty is low: 3.7% into the EU, including Ireland, 2% into the UK, and 5% into Australia, or nothing with a ChAFTA certificate of origin. We quote the landed cost for your market, including freight, duty and VAT or GST, before you commit.',
+    leadTime: 'Samples first, then production time quoted per order; air freight for first runs or shared sea freight to Ireland, the UK or Australia',
+    leadTimeShort: '80%',
+    leadTimeLabel: 'of UK makeup-brush imports come from China',
+    logistics: 'Brushes are light but bulky once boxed, so small first runs usually travel by air and larger orders share a sea container. Every carton is labelled with its SKU and batch so reorders can be matched.',
+    faq: [
+      {
+        q: 'Can I get makeup brushes made with my own logo?',
+        a: 'Yes. Luyi factories make brushes for other people\'s brands every day. You choose the fibre, handle shape, handle colour, ferrule finish and logo method (print, hot stamp or engraving), plus pouches, cases and boxes. We put the full specification in writing and approve it on a paid sample set before production, so your reorders match the first order.',
+      },
+      {
+        q: 'What is the minimum order for private-label makeup brushes?',
+        a: 'Each factory sets its own minimum, and it depends on how custom the brush is: a stock brush with your logo needs far fewer units than a new handle shape in your own colour. We get the minimum confirmed in writing before you pay for samples. Typical Ériu orders are €3,000 to €10,000.',
+      },
+      {
+        q: 'Should I choose synthetic or natural hair brushes?',
+        a: 'Synthetic fibre suits most private-label lines: it can be sold as vegan, it is consistent from batch to batch, it works with liquid and cream products, and it raises no animal-product import questions. Natural goat hair is still chosen for some powder brushes. If you sell into Australia, animal hair is a listed biosecurity risk, so we check the import conditions for your exact product before you order.',
+      },
+      {
+        q: 'What duty do I pay on makeup brushes from China?',
+        a: 'Brushes for applying cosmetics (commodity code 9603 30 90) carry 3.7% duty into the EU, including Ireland, and 2% into the UK. Australia charges 5% under 9603.30.00, or nothing when the goods qualify under the China-Australia Free Trade Agreement with a certificate of origin. There is no anti-dumping duty in any of the three (checked 19 December 2026). Import VAT or GST is added: 23% in Ireland, 20% in the UK and 10% in Australia.',
+      },
+      {
+        q: 'How do you check brush quality before shipping?',
+        a: 'At sampling and again at inspection we comb and tug-test brushes for shedding, pull-test the ferrules, check the glue line and handle finish, rub-test the logo, and compare fibre density, shape and trim against your approved sample. You get the results and photos before the goods ship.',
+      },
+    ],
+    contentBody: `
+      <h2>Why the factory price beats the trader's price</h2>
+      <p>China supplied 80% of the UK's imported makeup brushes in 2025 (USD 44.6 million), 87% of Australia's and 72% of Ireland's, where imports from China have grown 41% since 2022 (<a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=372,826,36&partnerCode=156,0&period=2025&cmdCode=960330&flowCode=M" rel="noopener" target="_blank">UN Comtrade</a>). Much of it is made in Luyi, which <a href="https://www.news.cn/photo/20250620/10aed377c70c4f5387167011b92de21e/c.html" rel="noopener" target="_blank">Xinhua</a> credits with more than 300 brush makers and 150 million sets a year, and which <a href="https://paper.people.com.cn/rmrb/html/2024-04/14/nw.D110000renmrb_20240414_2-02.htm" rel="noopener" target="_blank">People's Daily</a> puts at about half of China's output.</p>
+      <p>Few Luyi factories market themselves in English. The brush suppliers you find first on the big B2B platforms are mostly based in other provinces, and many are traders rather than makers. Buying through one costs you twice: you pay their margin, and when a reorder comes back with a different shade of handle or a softer fibre, you have no one at the factory to hold to the spec. We deal with the maker directly, and the factory works from a written specification you approved.</p>
+      <h2>Your brush, built to your spec</h2>
+      <ul>
+        <li><strong>Fibre:</strong> synthetic in any density and cut, or natural goat hair for powder brushes.</li>
+        <li><strong>Handle:</strong> wood, bamboo or acrylic, in your colour and finish, with your logo printed, hot-stamped or engraved.</li>
+        <li><strong>Ferrule:</strong> aluminium or copper, in a finish matched to your packaging.</li>
+        <li><strong>Packaging:</strong> pouches, rolls, cases and retail boxes in your branding.</li>
+      </ul>
+      <p>Everything is approved on a paid sample set before production. Pay a little for samples and you avoid paying for a full run you can't sell.</p>
+      <h2>Duty, safety and the vegan question</h2>
+      <p>Duty is 3.7% into the EU and Ireland, 2% into the UK and 5% into Australia, or nothing with a ChAFTA certificate of origin. No CE mark applies to makeup brushes, but general product safety law does, and in the EU your name and contact details must appear on the product or its packaging. Synthetic fibre lets you sell the line as vegan and avoids animal-product import checks. If you want natural hair, we check the rules for your market first.</p>
+    `,
+    image: '/images/private-label-makeup-brushes-illustration.webp',
+    imageAlt: 'Illustration of a fan of private-label makeup brushes with wooden and acrylic handles and metal ferrules, in Ériu brand colours',
+  },
 ];
