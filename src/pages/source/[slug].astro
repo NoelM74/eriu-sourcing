@@ -5,6 +5,8 @@ import StatsRow from '../../components/StatsRow.astro';
 import FAQAccordion from '../../components/FAQAccordion.astro';
 import CtaSection from '../../components/CtaSection.astro';
 import TestimonialsSection from '../../components/TestimonialsSection.astro';
+import CheckUsStrip from '../../components/CheckUsStrip.astro';
+import BuyingOptionsTable from '../../components/BuyingOptionsTable.astro';
 import { sourcingPages } from '../../data/sourcingPages.js';
 import { products } from '../../data/products.js';
 import { getByTags } from '../../data/testimonials.js';
@@ -208,6 +210,8 @@ const pageSchemas = [
     </div>
   </section>
 
+  <BuyingOptionsTable bg="alt" />
+
   <!-- EDITORIAL BODY -->
   {page.contentBody && (
     <section class="section">
@@ -234,6 +238,8 @@ const pageSchemas = [
       </div>
     </section>
   )}
+
+  <CheckUsStrip />
 
   <!-- FAQ -->
   <section class="section section--alt">

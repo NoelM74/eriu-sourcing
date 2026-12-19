@@ -1,0 +1,83 @@
+---
+/**
+ * Side-by-side: local wholesaler vs buying on Alibaba yourself vs Ériu.
+ * Built only from claims the site already makes (sitewideFaqs, homepage):
+ * 20–40% trading-company margin, commission disclosed in the quote, failed goods
+ * held at the factory with rework at no cost, MOQ €3k–€10k (€15k+ construction),
+ * 8–14 weeks brief to delivery by sea. No competitor names.
+ */
+interface Props { eyebrow?: string; heading?: string; bg?: 'alt' | 'white' }
+const {
+  eyebrow = 'Your three options',
+  heading = 'Wholesaler, Alibaba or us: what each one really costs you',
+  bg = 'white',
+} = Astro.props;
+const rows = [
+  ['The price you pay', 'Factory price plus two or three layers of margin', 'Listing price, often from a trading company adding 20–40%', 'Factory price plus our commission, shown in the quote'],
+  ['Who makes your goods', 'Hidden behind the wholesaler', 'Often a trader posing as the factory', 'The factory, visited by our team'],
+  ['Quality check before it ships', 'None: you see it when it arrives', 'Up to you, from the other side of the world', 'Physical inspection at the factory before the container is sealed'],
+  ['If the goods are wrong', 'Return them to the wholesaler', 'You chase a fix from abroad, after paying', 'Held at the factory, reworked at no cost to you; you only pay for goods that pass'],
+  ['Compliance documents', 'The wholesaler\'s problem', 'Yours to check', 'Checked at the factory against the rules where you sell'],
+  ['Freight and customs', 'Included, from local stock', 'You arrange it', 'Handled, with the landed cost quoted before you commit'],
+  ['Minimum order', 'Any quantity', 'Set by the supplier', 'Typically €3,000–€10,000 (more for construction materials)'],
+  ['Speed', 'Days, from stock', 'Weeks', 'Typically 8–14 weeks from brief to delivery by sea'],
+  ['Best for', 'Small, urgent or one-off buys', 'Experienced importers with time to vet suppliers themselves', 'Repeat orders where price and quality both matter'],
+];
+---
+<section class={`section ${bg === 'alt' ? 'section--alt' : ''} buy-options`} aria-labelledby="buy-options-h">
+  <div class="container">
+    <span class="section-eyebrow">{eyebrow}</span>
+    <h2 id="buy-options-h">{heading}</h2>
+    <p class="buy-options-intro">There is a right answer for every order, and it isn't always us. Here is the honest comparison.</p>
+    <div class="buy-options-scroll" role="region" aria-label="Comparison of buying options" tabindex="0">
+      <table class="buy-options-table">
+        <thead>
+          <tr>
+            <th scope="col"><span class="visually-hidden">What you get</span></th>
+            <th scope="col">Local wholesaler</th>
+            <th scope="col">Buying on Alibaba yourself</th>
+            <th scope="col" class="is-us">Ériu Sourcing</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map(([label, a, b, c]) => (
+            <tr>
+              <th scope="row">{label}</th>
+              <td data-label="Local wholesaler">{a}</td>
+              <td data-label="Alibaba yourself">{b}</td>
+              <td class="is-us" data-label="Ériu Sourcing">{c}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<style>
+  .buy-options-intro { max-width: 62ch; color: var(--color-slate); margin: 0 0 1.75rem; }
+  .buy-options-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 12px; border: 1px solid var(--color-border); background: var(--color-white); }
+  .buy-options-table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 0.95rem; line-height: 1.5; }
+  .buy-options-table th, .buy-options-table td { padding: 0.9rem 1rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-border); }
+  .buy-options-table thead th { font-size: 0.95rem; color: var(--color-navy); background: var(--color-bg-alt); }
+  .buy-options-table tbody th { color: var(--color-navy); font-weight: 600; width: 18%; }
+  .buy-options-table td { color: var(--color-slate); }
+  .buy-options-table .is-us { background: var(--color-teal-light); color: var(--color-navy); }
+  .buy-options-table thead .is-us { background: var(--color-emerald); color: var(--color-white); }
+  .buy-options-table tbody tr:last-child th, .buy-options-table tbody tr:last-child td { border-bottom: 0; }
+  @media (max-width: 720px) {
+    .buy-options-scroll { overflow: visible; border: 0; background: none; }
+    .buy-options-table { min-width: 0; }
+    .buy-options-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    .buy-options-table tbody { display: grid; gap: 1rem; }
+    .buy-options-table tr { display: flex; flex-direction: column; background: var(--color-white); border: 1px solid var(--color-border); border-radius: 12px; overflow: hidden; }
+    .buy-options-table tbody th { width: auto; order: -2; background: var(--color-bg-alt); border-bottom: 1px solid var(--color-border); }
+    .buy-options-table tbody td.is-us { order: -1; }
+    .buy-options-table td { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.75rem; padding: 0.75rem 1rem; }
+    .buy-options-table td::before { content: attr(data-label); font-weight: 600; font-size: 0.85rem; color: var(--color-text-muted); }
+    .buy-options-table td.is-us::before { color: var(--color-emerald); }
+    .buy-options-table tbody tr:last-child td { border-bottom: 1px solid var(--color-border); }
+    .buy-options-table tbody tr td:last-child { border-bottom: 0; }
+  }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
