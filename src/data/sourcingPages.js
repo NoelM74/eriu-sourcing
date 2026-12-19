@@ -961,4 +961,65 @@ export const sourcingPages = [
       },
     ],
   },
+
+  {
+    slug: 'hair-and-beauty-from-china',
+    title: 'Wholesale Hair Extensions at Factory Prices, China | Ériu',
+    description: 'Buy human hair extensions, toppers and wigs at factory prices, tested as real human hair before they ship. For salons, distributors and hair brands.',
+    h1: 'Hair extensions at factory prices, without the fake-hair gamble',
+    eyebrow: 'Hair & Beauty',
+    categoryAnchor: 'hair',
+    intro: 'China makes 92% of the human hair extensions the UK imports. Wholesalers buy them there and add their margin. We take you to the same factories, test that every batch is real human hair before it ships, and deliver it to your door, under your own brand if you want one.',
+    hub: 'Xuchang (Henan) • Juancheng (Shandong) • Taihe (Anhui)',
+    hubDetail: 'Xuchang\'s Jian\'an district is the finished-goods centre: wefts, tape-ins, keratin bonds, toppers and full wigs. Juancheng in Shandong and Taihe in Anhui add raw and semi-finished human hair. All three are within about two hours of Zhengzhou East by rail and road, so our team can visit, sample and inspect in a day.',
+    keyProducts: [
+      'Tape-in human hair extensions',
+      'Keratin pre-bonded extensions (I-tip, U-tip, flat tip) and micro and nano rings',
+      'Machine and hand-tied wefts',
+      'Clip-in sets and ponytails',
+      'Toppers and human-hair wigs',
+      'Private-label packaging for hair brands',
+    ],
+    stats: [
+      { figure: '92%', label: 'of UK human-hair extension imports come from China' },
+      { figure: '18 yrs', label: 'China factory experience' },
+      { figure: '2–2.2%', label: 'UK and EU duty on human-hair extensions' },
+      { figure: '€3k–€10k', label: 'Typical trial order' },
+    ],
+    ceNote: 'Human hair extensions carry no CE marking. They fall under general product safety law: the EU General Product Safety Regulation, the UK\'s product safety rules and the Australian Consumer Law. Before shipment we check that the hair is what the label says it is, request the factory\'s documents for the dyes, tape adhesives and keratin bonds used, and ask for records of where the raw hair came from.',
+    image: '/images/keratin-tip-hair-extensions-colour-range-factory.webp',
+    imageAlt: 'Keratin I-tip human hair extensions in a range of shades at a Chinese hair factory, factory-direct for salons in Ireland, the UK and Australia',
+    contentBody: `
+      <p>China already supplies most of the human hair extensions sold in our three markets. In 2025 the UK imported USD 74.0 million of human-hair wigs and extensions from China, 92% of its total. Australia imported USD 14.6 million (80%) and Ireland USD 7.39 million (72%), with Ireland's imports from China up 43% on 2022 (<a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=372,826,36&partnerCode=156,0&period=2025&cmdCode=670420&flowCode=M" rel="noopener">UN Comtrade, HS 6704 20</a>).</p>
+      <p>Most of that hair passes through Xuchang. The city's wig and hair-product trade reached RMB 11.56 billion in the first half of 2026, up 10.8% on a year earlier and 79.8% of the city's foreign trade (<a href="https://m.thepaper.cn/newsDetail_forward_33770782" rel="noopener">The Paper, September 2026</a>). Our Zhengzhou team is 21 minutes away by high-speed train, so we check your samples on the factory floor, not from photos.</p>
+      <h3>How we stop fake and blended hair reaching your salon</h3>
+      <p>The risk in human hair is not finding a factory. It is getting the hair you paid for: blended or synthetic fibre sold as human hair, "Remy" hair with the cuticles running both ways, colours that drift between batches, and wefts that shed. Our team is in Zhengzhou, a short train ride from Xuchang. We visit the factory, approve samples against your colour ring, and inspect the production run before it ships.</p>
+      <h3>Your brand on the box, the same hair on every reorder</h3>
+      <p>Xuchang factories make extensions under the buyer's own brand, with custom packaging, swing tags and colour rings. We agree the specification in writing (hair type, grade, length, weight, colour and attachment method) so the reorder matches the first order.</p>
+      <h3>Low duty, no surprises at customs</h3>
+      <p>Human-hair wigs and extensions (HS 6704 20) carry 2.2% import duty into the EU, including Ireland, 2% into the UK and no duty into Australia, with no anti-dumping measures in any of the three (UK Trade Tariff and Australian Border Force tariff, checked 19 December 2026). Import VAT or GST is added on top. We quote the landed cost for your market before you commit.</p>
+    `,
+    faq: [
+      {
+        q: 'Where are most human hair extensions made?',
+        a: 'Most come from China, and most of China\'s trade runs through Xuchang in Henan Province. In 2025 China supplied 92% of the UK\'s imports of human-hair wigs and extensions, 80% of Australia\'s and 72% of Ireland\'s, according to UN Comtrade data for HS 6704 20.',
+      },
+      {
+        q: 'What import duty applies to human hair extensions from China?',
+        a: 'Under HS 6704 20, duty is 2.2% into the EU (including Ireland), 2% into the UK and free into Australia, with no anti-dumping duty in any of the three, checked on 19 December 2026. Import VAT or GST is charged on top: 23% in Ireland, 20% in the UK and 10% GST in Australia.',
+      },
+      {
+        q: 'Do human hair extensions need CE marking?',
+        a: 'No. CE marking does not apply to hair extensions. They are covered by general product safety law: the EU General Product Safety Regulation, the UK\'s product safety rules and the Australian Consumer Law. We request the factory\'s documents for dyes, tape adhesives and keratin bonds.',
+      },
+      {
+        q: 'How do you check that hair is 100% human and Remy?',
+        a: 'At sampling and at inspection we use standard trade checks: a burn test on a few strands (human hair turns to ash and smells of burnt protein, synthetic fibre melts into beads), a cuticle-direction check, a comb and tug test for shedding, and a colour match against your ring under daylight. Results and photos are sent to you before shipment.',
+      },
+      {
+        q: 'What is the minimum order for hair extensions from China?',
+        a: 'Ériu Sourcing orders typically run from €3,000 to €10,000 per order, depending on the product. Hair is light and high in value, so a first order often travels by air freight or as part of a shared sea container.',
+      },
+    ],
+  },
 ];

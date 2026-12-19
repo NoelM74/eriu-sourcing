@@ -3259,4 +3259,83 @@ export const products = [
     imageWidth: 1402,
     imageHeight: 1122,
   },
+  {
+    slug: 'human-hair-extensions-wholesale-china',
+    categorySlug: 'hair-and-beauty',
+    categoryFullSlug: 'hair-and-beauty-from-china',
+    categoryLabel: 'Hair & Beauty',
+    global: true,
+    marketLinks: [],
+    complianceStat: { figure: '4 tests', label: 'Real human hair, checked before it ships' },
+    title: 'Wholesale Human Hair Extensions at Factory Prices | Ériu',
+    description: 'Buy human hair extensions from the factories that make them. Tape-ins, keratin tips, wefts and clip-ins, tested as real human hair before they ship to you.',
+    h1: 'Wholesale human hair extensions at factory prices',
+    intro: 'Most of the hair extensions sold in the UK, Ireland and Australia are made in China. Buy them from the factory, not through a wholesaler. Tape-ins, keratin bonds, wefts, clip-ins and toppers, under your own brand if you want, and tested as real human hair before they ship.',
+    region: 'Xuchang, Henan Province (with Juancheng, Shandong)',
+    regionShort: 'Xuchang, Henan',
+    regionContext: 'Our team works a short train ride from the factories, so samples are checked in person, not over WeChat. Xuchang is the centre of China\'s human-hair trade. In 2025 its hair-product imports and exports were reported at RMB 21.91 billion, with exports of RMB 17.2 billion, about 80% of the city\'s exports. Jian\'an district alone had 199 wig firms on Henan\'s 2024 cluster list. Xuchang East is 21 minutes from Zhengzhou East by high-speed train, so our team can visit, sample and inspect in the same day.',
+    keyBuyers: [
+      'Hair salons and salon groups fitting extensions',
+      'Hair extension educators and training academies',
+      'Salon wholesalers and hair distributors',
+      'Private-label hair extension brands and online retailers',
+      'Hair-loss clinics and wig specialists (toppers and wigs)',
+    ],
+    specifications: [
+      { label: 'Attachment types', value: 'Tape-in, keratin pre-bonded (I-tip, U-tip, flat tip), micro and nano ring, machine weft, hand-tied weft, clip-in, ponytail, toppers and wigs' },
+      { label: 'Hair types', value: 'Remy (cuticle-aligned) human hair, double drawn or single drawn; virgin (unprocessed) hair on request' },
+      { label: 'Colour', value: 'Matched to your colour ring or a physical sample, approved before production' },
+      { label: 'Length and weight', value: 'To your specification, agreed in writing per SKU' },
+      { label: 'Branding', value: 'Private-label packaging, swing tags and colour rings' },
+      { label: 'Orders', value: 'Typical Ériu orders €3,000–€10,000; samples before the first production run' },
+    ],
+    compliance: [
+      'No CE marking applies to hair extensions; general product safety law covers them',
+      'EU General Product Safety Regulation (EU) 2023/988 for Ireland and the EU',
+      'UK product safety rules for Great Britain',
+      'Australian Consumer Law for Australia',
+      'Factory documents for dyes, tape adhesives and keratin bonds',
+      'Raw-hair origin records requested from the factory, ahead of the EU Forced Labour Regulation (EU) 2024/3015, which applies from December 2027',
+      'Burn test, cuticle-direction check, shedding test and colour match at inspection',
+    ],
+    pricingContext: 'Human hair is priced by type, grade, length and weight, so we quote per SKU after samples. As a guide to scale, the UK\'s 2025 imports of human-hair wigs and extensions from China had an average customs value of about USD 273 per kilo (UN Comtrade). Duty is low: 2.2% into the EU, including Ireland, 2% into the UK and none into Australia, with no anti-dumping duty in any of the three. We quote the landed cost for your market, including freight, duty and VAT or GST, before you commit.',
+    leadTime: 'Samples first, then production time quoted per order; air freight or shared sea freight to Ireland, the UK or Australia',
+    leadTimeShort: '92%',
+    leadTimeLabel: 'of UK human-hair extension imports come from China',
+    logistics: 'Hair is light and high in value, so first orders usually travel by air freight, or in a shared sea container once volumes grow. Each bundle is labelled with its SKU, colour and batch so reorders can be matched.',
+    faq: [
+      {
+        q: 'Can I get human hair extensions made under my own brand?',
+        a: 'Yes. Xuchang factories make tape-ins, keratin bonds, wefts and clip-ins under the buyer\'s brand, with custom packaging, swing tags and colour rings. We put the full specification in writing (hair type, grade, length, weight, colour and attachment) so reorders match the first order.',
+      },
+      {
+        q: 'How do you check that hair extensions are 100% human Remy hair?',
+        a: 'At sampling and again at inspection we burn-test a few strands (human hair turns to ash, synthetic fibre melts into beads), check that the cuticles run in one direction, comb and tug-test wefts and bonds for shedding, and match colour against your ring in daylight. You get the results and photos before the goods ship.',
+      },
+      {
+        q: 'What duty do I pay on hair extensions from China?',
+        a: 'Human-hair extensions and wigs (HS 6704 20) carry 2.2% duty into the EU, including Ireland, 2% into the UK and no duty into Australia, with no anti-dumping duty in any of the three (checked 19 December 2026). Import VAT or GST is added: 23% in Ireland, 20% in the UK and 10% in Australia.',
+      },
+      {
+        q: 'Where does the raw hair come from?',
+        a: 'Much of the raw hair processed in Xuchang is imported; Myanmar and India are among the city\'s largest trading partners. We ask each factory for records of where its raw hair came from. This matters more from December 2027, when the EU Forced Labour Regulation applies.',
+      },
+      {
+        q: 'Do you supply synthetic hair extensions too?',
+        a: 'Yes, on request, but we label them clearly as synthetic. Our checks exist to stop synthetic or blended fibre being sold as human hair.',
+      },
+    ],
+    contentBody: `
+      <h2>Every attachment type your clients ask for</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem;margin:1.5rem 0">
+        <figure style="margin:0"><img src="/images/flat-tip-keratin-hair-extensions-factory-close-up.webp" alt="Flat-tip keratin pre-bonded human hair extensions, close-up at the factory" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Flat-tip keratin bonds</figcaption></figure>
+        <figure style="margin:0"><img src="/images/i-tip-keratin-hair-extensions-in-hand-factory-qc.webp" alt="I-tip keratin human hair extensions in several shades held in a hand during a factory check" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>I-tips for micro-ring fitting</figcaption></figure>
+        <figure style="margin:0"><img src="/images/clip-in-human-hair-extensions-set-factory.webp" alt="Set of clip-in human hair extensions held in two hands at the factory" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Clip-in sets</figcaption></figure>
+        <figure style="margin:0"><img src="/images/human-hair-weft-bundle-close-up-factory.webp" alt="Close-up of a machine-weft human hair bundle tied for shipping" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Machine and hand-tied wefts</figcaption></figure>
+      </div>
+      <p>Photos are of production from hair factories in our network, used with their permission. Every order is sampled and checked against your specification before it ships.</p>
+    `,
+    image: '/images/human-hair-weft-extensions-colour-range-factory.webp',
+    imageAlt: 'Human hair weft extensions in black, brown, ash and platinum shades at a Chinese hair factory, wholesale for salons in Ireland, the UK and Australia',
+  },
 ];

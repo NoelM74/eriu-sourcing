@@ -49,11 +49,13 @@ for (let k = 1; k <= 8 && k < categoryProducts.length; k++) {
 const lastReviewedIso = new Date().toISOString().split('T')[0];
 // Market-neutral (worldwide) product pages vs Ireland-framed ones.
 const isGlobalProduct = product.global === true;
-const marketLinks = [
+const defaultMarketLinks = [
   ['United Kingdom', '/uk/electronics-from-china/'], ['Europe', '/europe/electronics-from-china/'], ['United States', '/usa/electronics-from-china/'],
   ['Canada', '/canada/electronics-from-china/'], ['Australia', '/australia/electronics-from-china/'], ['UAE & Gulf', '/uae/electronics-from-china/'],
   ['Ireland', '/source/electronics-from-china/'],
 ];
+// A product can set its own market links, or [] to hide the section.
+const marketLinks = product.marketLinks ?? defaultMarketLinks;
 
 // BreadcrumbList JSON-LD is emitted by the <Breadcrumbs> component itself.
 const pageSchemas = [
@@ -148,7 +150,7 @@ while (!product.regionShort && regionFigure.length > 24 && regionFigure.includes
   <StatsRow items={[
     { figure: regionFigure, label: 'Manufacturing region' },
     { figure: product.leadTimeShort ?? product.leadTime.split(/[+;(]/)[0].trim(), label: product.leadTimeLabel ?? 'Production lead time' },
-    { figure: 'EN + CE', label: 'Compliance verified at factory' }
+    product.complianceStat ?? { figure: 'EN + CE', label: 'Compliance verified at factory' }
   ]} />
 
   <!-- REGION + WHO BUYS -->
@@ -226,7 +228,7 @@ while (!product.regionShort && regionFigure.length > 24 && regionFigure.includes
     </div>
   </section>
 
-  {isGlobalProduct && (
+  {isGlobalProduct && marketLinks.length > 0 && (
     <section class="section section--alt">
       <div class="container split-section">
         <div class="split-head">
