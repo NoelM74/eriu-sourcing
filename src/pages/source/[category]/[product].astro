@@ -5,6 +5,8 @@ import PageHero from '../../../components/PageHero.astro';
 import StatsRow from '../../../components/StatsRow.astro';
 import FAQAccordion from '../../../components/FAQAccordion.astro';
 import CtaSection from '../../../components/CtaSection.astro';
+import CheckUsStrip from '../../../components/CheckUsStrip.astro';
+import { tradeoffsFor } from '../../../data/tradeoffs.js';
 import { products } from '../../../data/products.js';
 import { resolveImage, responsiveWidths } from '../../../lib/optimizedImages';
 
@@ -36,6 +38,7 @@ const heroWidths = heroImg ? responsiveWidths(heroImg, [400,600,900, 1200]) : []
 // rather than only the first few in array order.
 const categoryProducts = products.filter(p => p.categorySlug === product.categorySlug);
 const selfIndex = categoryProducts.findIndex(p => p.slug === product.slug);
+const tradeoffs = tradeoffsFor(product);
 const siblings = [];
 for (let k = 1; k <= 8 && k < categoryProducts.length; k++) {
   const p = categoryProducts[(selfIndex + k) % categoryProducts.length];
@@ -221,13 +224,41 @@ while (!product.regionShort && regionFigure.length > 24 && regionFigure.includes
         <h2>{isGlobalProduct ? 'What it really costs, landed at your door' : 'What it really costs, landed in Ireland'}</h2>
         <p>{product.pricingContext}</p>
       </div>
-      <div class="pd-card pd-card--plain">
-        <h3>Lead time and logistics</h3>
-        <p><strong>Lead time:</strong> {product.leadTime}.</p>
-        <p>{product.logistics}</p>
+      <div class="pd-stack">
+        <div class="pd-card pd-card--plain">
+          <h3>Lead time and logistics</h3>
+          <p><strong>Lead time:</strong> {product.leadTime}.</p>
+          <p>{product.logistics}</p>
+        </div>
+        <div class="pd-card pd-card--plain if-wrong">
+          <h3>If something goes wrong</h3>
+          <ul>
+            <li><strong>Failed goods stay at the factory.</strong> If the pre-shipment inspection finds defects above the agreed limit, the order is held and not loaded.</li>
+            <li><strong>Rework at no cost to you.</strong> We negotiate rework or replacement with the factory. It typically adds three to ten days.</li>
+            <li><strong>You only pay for goods that pass.</strong> No freight on rejected goods, and you never pay for units that failed inspection.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
+
+  <!-- HONEST LIMITS -->
+  {tradeoffs.length > 0 && (
+    <section class="section section--alt">
+      <div class="container split-section">
+        <div class="split-head">
+          <span class="section-eyebrow">Straight answer</span>
+          <h2>When buying direct isn't worth it</h2>
+          <p>Factory-direct is the cheaper route for most repeat orders, but not for every order. Here is when we'd tell you to buy elsewhere.</p>
+        </div>
+        <ul class="tradeoff-list">
+          {tradeoffs.map(t => (
+            <li><strong>{t.title}</strong><span>{t.text}</span></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
 
   {isGlobalProduct && marketLinks.length > 0 && (
     <section class="section section--alt">
@@ -254,6 +285,8 @@ while (!product.regionShort && regionFigure.length > 24 && regionFigure.includes
       </div>
     </section>
   )}
+
+  <CheckUsStrip alt tight />
 
   <!-- FAQ -->
   <section class="section section--alt">
@@ -299,6 +332,14 @@ while (!product.regionShort && regionFigure.length > 24 && regionFigure.includes
 </BaseLayout>
 
 <style>
+  .pd-stack { display: grid; gap: 1.25rem; align-content: start; }
+  .if-wrong { border-left: 4px solid var(--color-emerald); }
+  .if-wrong ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+  .if-wrong li { font-size: 0.95rem; line-height: 1.55; color: var(--color-slate); }
+  .if-wrong strong { color: var(--color-navy); }
+  .tradeoff-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+  .tradeoff-list li { display: grid; gap: 0.3rem; align-content: start; padding: 1rem 1.25rem; background: var(--color-white); border: 1px solid var(--color-border); border-radius: 10px; font-size: 0.95rem; line-height: 1.55; color: var(--color-slate); }
+  .tradeoff-list strong { color: var(--color-navy); font-size: 1rem; }
   .hub-location {
     font-size: 0.875rem;
     font-weight: 600;

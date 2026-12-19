@@ -1,0 +1,35 @@
+---
+/**
+ * "Check us before you pay": verifiable company facts, shown on hub and product pages.
+ * Facts mirror the homepage proof section and the footer. Keep them in sync.
+ * alt: grey section background; tight: no top padding (when it follows a section of the same colour).
+ */
+interface Props { alt?: boolean; tight?: boolean }
+const { alt = false, tight = false } = Astro.props;
+---
+<section class:list={['section', 'check-us', { 'section--alt': alt, 'check-us--tight': tight }]} aria-labelledby="check-us-h">
+  <div class="container">
+    <div class="check-us-box">
+      <div class="check-us-head">
+        <span class="section-eyebrow">Check us before you pay</span>
+        <h2 id="check-us-h">Before you send a deposit to anyone, including us, check who's behind it</h2>
+      </div>
+      <ul class="check-us-list">
+        <li><strong>Registered in Ireland</strong><span>Springfield Tectop Limited, trading as Ériu Sourcing, company no. 571256. <a href="https://core.cro.ie/" rel="noopener" target="_blank">Check the CRO register</a></span></li>
+        <li><strong>Offices you can visit</strong><span>Meiban Road, Longhua, Shenzhen and Nanyang Road, Huiji, Zhengzhou. Warehouse in Dongguan.</span></li>
+        <li><strong>53 people on the ground</strong><span>47 in Shenzhen and 6 in Zhengzhou, finding factories and checking goods. <a href="/about/">Meet the team</a></span></li>
+        <li><strong>Talk to a person</strong><span><a href="https://wa.me/353871187806" rel="noopener" target="_blank">WhatsApp Noel and the team</a> on +353 87 118 7806.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+  .check-us--tight { padding-top: 0; }
+  .check-us-box { background: var(--color-teal-light); border: 1px solid var(--color-border); border-radius: 14px; padding: clamp(1.5rem, 3vw, 2.5rem); display: grid; gap: 1.5rem; }
+  .check-us-head h2 { font-size: clamp(1.25rem, 2.2vw, 1.6rem); margin: 0.25rem 0 0; max-width: 40ch; }
+  .check-us-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; }
+  .check-us-list li { display: grid; gap: 0.3rem; align-content: start; font-size: 0.95rem; line-height: 1.55; color: var(--color-slate); }
+  .check-us-list strong { color: var(--color-navy); font-size: 1rem; }
+  .check-us-list a { color: var(--color-teal); text-decoration: underline; text-underline-offset: 2px; }
+</style>

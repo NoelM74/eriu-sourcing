@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import TestimonialsSection from '../components/TestimonialsSection.astro';
 import FAQAccordion from '../components/FAQAccordion.astro';
+import BuyingOptionsTable from '../components/BuyingOptionsTable.astro';
 import { getByTags } from '../data/testimonials.js';
 const homepageQuotes = getByTags(['homepage']);
 
@@ -166,6 +167,8 @@ const pageSchemas = [
       </div>
     </div>
   </section>
+
+  <BuyingOptionsTable />
 
   <!-- ================================================
        BUYER SEGMENTS, who's it for

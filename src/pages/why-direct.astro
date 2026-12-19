@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import FAQAccordion from '../components/FAQAccordion.astro';
 import CtaSection from '../components/CtaSection.astro';
+import BuyingOptionsTable from '../components/BuyingOptionsTable.astro';
 
 const title = "Why Buy Factory-Direct from China? | Ériu Sourcing Ireland";
 const description = "The real cost of buying through Irish wholesalers and Alibaba trading companies. Factory-direct saves 35–60% and eliminates CE compliance risk.";
@@ -121,6 +122,8 @@ const pageSchemas = [
       </div>
     </div>
   </section>
+
+  <BuyingOptionsTable eyebrow="Compare your options" />
 
   <section class="compliance-section section section--alt">
     <div class="container">
