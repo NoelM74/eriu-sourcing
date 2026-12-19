@@ -229,7 +229,7 @@ const anchors = [
 <style>
   .lead-figure { margin: 0; }
   .lead-figure img { width: 100%; height: auto; border-radius: var(--radius-lg); display: block; }
-  .lead-figure figcaption { font-size: 0.8125rem; color: #6b7280; font-style: italic; padding-top: 0.75rem; line-height: 1.6; max-width: 70ch; }
+  .lead-figure figcaption { font-size: 0.8125rem; color: var(--color-text-muted); font-style: italic; padding-top: 0.75rem; line-height: 1.6; max-width: 70ch; }
 
   .section-head { max-width: 720px; margin-bottom: 2rem; }
   .section-intro { color: var(--color-slate); margin-top: 1rem; }
@@ -241,7 +241,7 @@ const anchors = [
   .proof-metric { font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--color-slate); }
   .proof-value { font-size: 1.75rem; font-weight: 700; color: var(--color-emerald); line-height: 1.05; letter-spacing: -.02em; }
   .proof-detail { font-size: .875rem; color: #4a4a4a; line-height: 1.5; }
-  .source-note { font-size: .8125rem; color: #8a8a8a; margin-top: 1.5rem; line-height: 1.6; }
+  .source-note { font-size: .8125rem; color: var(--color-text-muted); margin-top: 1.5rem; line-height: 1.6; }
 
   /* PILLAR GRID */
   .pillar-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: 1rem; }
@@ -262,11 +262,11 @@ const anchors = [
   .anchor-list li { position: relative; padding-left: 1.25rem; color: #3a3a3a; line-height: 1.55; font-size: .9375rem; }
   .anchor-list li::before { content: '▸'; position: absolute; left: 0; color: var(--color-emerald); }
   .anchor-list strong { color: var(--color-navy); }
-  .inline-link { color: var(--color-emerald); font-weight: 600; font-size: .9375rem; text-decoration: none; }
+  .inline-link { color: var(--color-emerald); font-weight: 600; font-size: .9375rem; text-decoration: underline; text-underline-offset: 3px; }
   .inline-link:hover { text-decoration: underline; }
 
   /* FAQ */
-  .faq-updated { font-size: .8125rem; color: #888; margin: .25rem 0 1.5rem; }
+  .faq-updated { font-size: .8125rem; color: var(--color-text-muted); margin: .25rem 0 1.5rem; }
   .faq-list { display: flex; flex-direction: column; gap: 0; }
   .faq-item { border-bottom: 1px solid rgba(15, 33, 49, .1); }
   .faq-item summary { font-weight: 600; font-size: 1rem; color: var(--color-navy); cursor: pointer; padding: 1.25rem 0; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }

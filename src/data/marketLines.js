@@ -82,7 +82,7 @@ export const marketLines = [
     slug: 'private-label-manufacturing',
     nav: 'Private Label',
     titleTpl: 'Private Label Manufacturing for {demonym} Brands | Ériu',
-    descTpl: 'Your product, your brand, your packaging, made by vetted factories in Shenzhen and Dongguan and delivered to {country}. Samples, moulds, QC and shipping managed.',
+    descTpl: 'Your product, brand and packaging, made by vetted factories in Shenzhen and Dongguan and delivered to {country}. Samples, moulds, QC and shipping managed.',
     h1Tpl: 'Your own brand, made in China and delivered to {country}, without losing control of it.',
     subTpl: 'Private label and OEM products, custom moulds and printed retail packaging from vetted factories in Shenzhen and Dongguan. We manage samples, tooling ownership, quality control and shipping, so you build a brand instead of chasing suppliers.',
     image: '/images/injection-moulding-machine-robot.webp',

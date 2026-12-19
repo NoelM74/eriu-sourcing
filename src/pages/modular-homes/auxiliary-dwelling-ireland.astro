@@ -198,11 +198,11 @@ const pageSchemas = [
       <span class="section-eyebrow">Auxiliary dwelling vs garden room</span>
       <h2>Two legal categories. Two different rule sets.</h2>
       <p>It is essential to understand whether you are building an auxiliary habitable dwelling or a garden room/garden office, because the legal treatment of the two is fundamentally different.</p>
-      <div class="comparison-table-wrap">
+      <div class="comparison-table-wrap" tabindex="0" role="region" aria-label="Table, scroll sideways to see every column">
         <table class="comparison-table">
           <thead>
             <tr>
-              <th></th>
+              <th scope="col"><span class="sr-only">Rule</span></th>
               <th>Auxiliary Habitable Dwelling</th>
               <th>Garden Room / Office</th>
             </tr>
@@ -364,7 +364,7 @@ const pageSchemas = [
   .comparison-table tbody tr:last-child td { border-bottom: none; }
   .comparison-table tbody tr:nth-child(even) td { background: rgba(15, 33, 49, .02); }
 
-  .faq-updated { font-size: .8125rem; color: #888; margin: .25rem 0 1.5rem; }
+  .faq-updated { font-size: .8125rem; color: var(--color-text-muted); margin: .25rem 0 1.5rem; }
   .faq-list { display: flex; flex-direction: column; gap: 0; margin-top: 1rem; }
   .faq-item { border-bottom: 1px solid rgba(15, 33, 49, .1); padding: 0; }
   .faq-item summary { font-weight: 600; font-size: 1rem; color: var(--color-navy); cursor: pointer; padding: 1.25rem 0; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }

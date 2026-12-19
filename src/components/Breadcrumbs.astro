@@ -24,9 +24,11 @@ interface Props {
   items: BreadcrumbItem[];
   /** Optional override: skip the auto-prepended Home link. Defaults to false. */
   noHome?: boolean;
+  /** 'light' for breadcrumbs on a dark (navy/emerald) hero. Defaults to 'dark' text. */
+  tone?: 'dark' | 'light';
 }
 
-const { items, noHome = false } = Astro.props;
+const { items, noHome = false, tone = 'dark' } = Astro.props;
 
 const siteUrl = 'https://eriusourcing.com';
 const trail: BreadcrumbItem[] = noHome
@@ -46,7 +48,7 @@ const jsonLd = {
 };
 ---
 
-<nav class="breadcrumbs" aria-label="Breadcrumb">
+<nav class:list={["breadcrumbs", tone === 'light' && "breadcrumbs--light"]} aria-label="Breadcrumb">
   <ol>
     {trail.map((item, i) => {
       const isLast = i === trail.length - 1;
@@ -109,4 +111,11 @@ const jsonLd = {
     color: rgba(15, 33, 49, 0.35);
     user-select: none;
   }
+
+  /* On dark heroes */
+  .breadcrumbs--light,
+  .breadcrumbs--light a { color: rgba(255, 255, 255, 0.8); }
+  .breadcrumbs--light a:hover,
+  .breadcrumbs--light .is-current span { color: #fff; }
+  .breadcrumbs--light .sep { color: rgba(255, 255, 255, 0.5); }
 </style>

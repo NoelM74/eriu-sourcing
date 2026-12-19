@@ -180,7 +180,7 @@ const pageSchemas = [
       <h2>Full technical specification</h2>
 
       <h3 class="table-heading">Attenuation</h3>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Attenuation (table, scrolls sideways)">
         <table class="spec-table">
           <thead><tr><th>Parameter</th><th>Wavelength</th><th>Unit</th><th>Value</th></tr></thead>
           <tbody>
@@ -196,7 +196,7 @@ const pageSchemas = [
       </div>
 
       <h3 class="table-heading">Transmission characteristics</h3>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Transmission characteristics (table, scrolls sideways)">
         <table class="spec-table">
           <thead><tr><th>Parameter</th><th>Condition</th><th>Unit</th><th>Value</th></tr></thead>
           <tbody>
@@ -211,7 +211,7 @@ const pageSchemas = [
 
       <h3 class="table-heading">Macrobending attenuation</h3>
       <p class="table-note">The defining characteristic of G.657.A2, enabling tight-radius routing in data centres, FTTx deployments, and in-building cabling.</p>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Macrobending attenuation (table, scrolls sideways)">
         <table class="spec-table">
           <thead><tr><th>Bend radius</th><th>Turns</th><th>Wavelength</th><th>Unit</th><th>Max loss</th></tr></thead>
           <tbody>
@@ -226,7 +226,7 @@ const pageSchemas = [
       </div>
 
       <h3 class="table-heading">Geometrical characteristics</h3>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Geometrical characteristics (table, scrolls sideways)">
         <table class="spec-table">
           <thead><tr><th>Parameter</th><th>Unit</th><th>Value</th></tr></thead>
           <tbody>
@@ -241,7 +241,7 @@ const pageSchemas = [
       </div>
 
       <h3 class="table-heading">Environmental characteristics</h3>
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Environmental characteristics (table, scrolls sideways)">
         <table class="spec-table">
           <thead><tr><th>Parameter</th><th>Condition</th><th>Unit</th><th>Max additional loss</th></tr></thead>
           <tbody>
@@ -401,10 +401,10 @@ const pageSchemas = [
     align-items: center;
     gap: 0.5rem;
     font-size: 0.8125rem;
-    color: #7a7a7a;
+    color: var(--color-text-muted);
     margin-bottom: 1rem;
   }
-  .breadcrumb a { color: #7a7a7a; text-decoration: none; }
+  .breadcrumb a { color: var(--color-text-muted); text-decoration: none; }
   .breadcrumb a:hover { color: var(--color-emerald); }
   .product-hero h1 { margin: 0.5rem 0 1.25rem; }
   .lead {

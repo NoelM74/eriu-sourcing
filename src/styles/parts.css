@@ -52,7 +52,7 @@
 .pp-split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
 .pp-split--top { align-items: start; }
 .pp-img { width: 100%; height: auto; border-radius: 16px; display: block; box-shadow: 0 30px 60px rgba(15,33,49,.18); }
-.pp-img-note { font-size: .78rem; color: #8a8a8a; margin-top: .5rem; font-style: italic; }
+.pp-img-note { font-size: .78rem; color: var(--color-text-muted); margin-top: .5rem; font-style: italic; }
 
 /* Lists */
 .pp-checks { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: .8rem; }

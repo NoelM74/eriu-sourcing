@@ -56,7 +56,7 @@ const pageSchemas = [
     font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: var(--color-teal);
+    color: #8fd3d8; /* light teal: AA on navy */
     margin-bottom: 1rem;
   }
   .about-hero h1 {
@@ -155,7 +155,7 @@ const pageSchemas = [
   }
   .stat-label {
     font-size: 0.8rem;
-    color: #6b7280;
+    color: var(--color-text-muted);
     font-weight: 500;
     line-height: 1.3;
   }
@@ -211,7 +211,7 @@ const pageSchemas = [
   .infra-img figcaption {
     padding: 0.75rem 1rem;
     font-size: 0.8rem;
-    color: #6b7280;
+    color: var(--color-text-muted);
     font-style: italic;
     background: #f9fafb;
     border-top: 1px solid #f3f4f6;
@@ -242,7 +242,7 @@ const pageSchemas = [
     margin: 0;
   }
   .infra-context strong {
-    color: var(--color-teal);
+    color: #8fd3d8; /* light teal: AA on navy */
   }
 
   /* ── Team section ──────────────────────────────────── */
@@ -282,7 +282,7 @@ const pageSchemas = [
   .team-caption {
     text-align: center;
     font-size: 0.875rem;
-    color: #6b7280;
+    color: var(--color-text-muted);
     font-style: italic;
   }
 
@@ -335,7 +335,7 @@ const pageSchemas = [
   .client-photo figcaption {
     padding: 0.625rem 0.875rem;
     font-size: 0.78rem;
-    color: #6b7280;
+    color: var(--color-text-muted);
     font-style: italic;
     background: #f9fafb;
   }
@@ -365,7 +365,7 @@ const pageSchemas = [
     text-align: center;
     margin-top: 1.25rem;
     font-size: 0.8rem;
-    color: #9ca3af;
+    color: var(--color-text-muted);
     letter-spacing: 0.06em;
     text-transform: uppercase;
   }
@@ -411,6 +411,9 @@ const pageSchemas = [
     .founder-stats { grid-template-columns: repeat(3, 1fr); }
     .logos-strip { gap: 1.5rem; }
     .infra-context { flex-direction: column; gap: 1rem; padding: 1.5rem; }
+    /* Match the site-wide mobile section rhythm (3rem) */
+    .founder-section, .infra-section, .team-section, .clients-section, .about-cta { padding: 3rem 0; }
+    .about-hero { padding: 3.5rem 0 3rem; }
   }
   @media (max-width: 600px) {
     .client-photos { grid-template-columns: 1fr; }
@@ -420,7 +423,7 @@ const pageSchemas = [
 <!-- HERO -->
 <section class="about-hero">
   <div class="container">
-    <Breadcrumbs items={[{ label: 'About' }]} />
+    <Breadcrumbs items={[{ label: 'About' }]} tone="light" />
     <span class="eyebrow">About Ériu Sourcing</span>
     <h1>Built by someone who has actually lived and worked in China</h1>
     <p>18 years. Multiple businesses. Factories in 14 provinces. Over €100M in goods moved. This is what the operation behind Ériu Sourcing looks like.</p>
@@ -471,7 +474,7 @@ const pageSchemas = [
   <div class="container">
     <div class="infra-header">
       <span class="eyebrow">Our China Infrastructure</span>
-      <h2>A real operation, not a laptop and a Alibaba account</h2>
+      <h2>A real operation, not a laptop and an Alibaba account</h2>
       <p>Ériu Sourcing is backed by physical infrastructure built over 18 years: offices in Shenzhen and Zhengzhou, a China-based team, and established factory relationships across every major manufacturing region.</p>
     </div>
     <div class="infra-grid">

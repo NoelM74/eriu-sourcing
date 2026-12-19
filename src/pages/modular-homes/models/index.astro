@@ -81,7 +81,7 @@ const pageSchemas = [
       <span class="section-eyebrow">At a glance</span>
       <h2>Compare all four models</h2>
       <p class="table-intro">Folded dimensions are the shipping size. Expanded dimensions are the deployed size on your foundation. Internal dimensions are the usable habitable space.</p>
-      <div class="models-table-wrap">
+      <div class="models-table-wrap" tabindex="0" role="region" aria-label="Table, scroll sideways to see every column">
         <table class="models-table">
           <thead>
             <tr>
@@ -397,7 +397,7 @@ const pageSchemas = [
   .int-feature strong { color: #0F2131; display: block; margin-bottom: .2rem; }
 
   /* FAQ */
-  .faq-updated { font-size: .8125rem; color: #888; margin: .25rem 0 1.5rem; }
+  .faq-updated { font-size: .8125rem; color: var(--color-text-muted); margin: .25rem 0 1.5rem; }
   .faq-list { display: flex; flex-direction: column; gap: 0; margin-top: 1rem; }
   .faq-item { border-bottom: 1px solid rgba(15, 33, 49, .1); padding: 0; }
   .faq-item summary { font-weight: 600; font-size: 1rem; color: var(--color-navy); cursor: pointer; padding: 1.25rem 0; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
