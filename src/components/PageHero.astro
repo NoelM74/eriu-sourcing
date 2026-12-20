@@ -36,6 +36,8 @@ interface Props {
   image?: { src: string; alt: string; width: number; height: number; caption?: string };
   /** Caption for a photo passed through the "media" slot (e.g. an astro:assets <Image>). */
   mediaCaption?: string;
+  /** Focal point for the desktop portrait crop, as CSS object-position (e.g. "30% 50%"). */
+  focus?: string;
 }
 
 const {
@@ -48,7 +50,9 @@ const {
   variant = 'default',
   image,
   mediaCaption,
+  focus,
 } = Astro.props;
+const frameStyle = focus ? `--hero-focus:${focus}` : undefined;
 
 const hasMedia = !!image || Astro.slots.has('media');
 
@@ -88,11 +92,11 @@ const lastReviewedDisplay = lastReviewed
   </div>
   {image && (
     <figure class="page-hero-photo">
-      <div class="page-hero-photo-frame">
+      <div class="page-hero-photo-frame" style={frameStyle}>
         <img
           src={`${image.src}.webp`}
           srcset={`${image.src}-sm.webp 800w, ${image.src}.webp ${image.width}w`}
-          sizes="(max-width: 960px) 100vw, 520px"
+          sizes="(max-width: 960px) 100vw, 1100px"
           alt={image.alt}
           width={image.width}
           height={image.height}
@@ -105,7 +109,7 @@ const lastReviewedDisplay = lastReviewed
   )}
   {!image && Astro.slots.has('media') && (
     <figure class="page-hero-photo">
-      <div class="page-hero-photo-frame"><slot name="media" /></div>
+      <div class="page-hero-photo-frame" style={frameStyle}><slot name="media" /></div>
       {mediaCaption && <figcaption>{mediaCaption}</figcaption>}
     </figure>
   )}
@@ -154,6 +158,7 @@ const lastReviewedDisplay = lastReviewed
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: var(--hero-focus, 50% 50%);
     display: block;
     animation: pageHeroZoom 20s ease-in-out 1.2s infinite alternate;
   }
@@ -172,9 +177,31 @@ const lastReviewedDisplay = lastReviewed
   @keyframes pageHeroPhotoIn { from { opacity: 0; transform: translateY(24px) scale(.97); } to { opacity: 1; transform: none; } }
   @keyframes pageHeroZoom { from { transform: scale(1); } to { transform: scale(1.06); } }
 
+  /* Desktop art direction (2026-12-20). The text column (breadcrumbs, a
+     five-line H1, lead, CTAs) runs 750-1000px tall, so a centred 4:3 photo
+     left ~250px of empty space above and below it. The photo now fills the
+     column height as a portrait crop (object-fit: cover), capped so a short
+     text column never gets a towering image. Mobile keeps a landscape crop
+     (3:2) so the photo does not push the page content down. */
+  @media (min-width: 961px) {
+    .page-hero-grid { align-items: stretch; }
+    .page-hero-photo {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .page-hero-photo-frame {
+      aspect-ratio: auto;
+      flex: 1 1 auto;
+      min-height: 26rem;
+      max-height: 44rem;
+    }
+  }
+
   @media (max-width: 960px) {
     .page-hero-grid { grid-template-columns: 1fr; }
     .page-hero-photo { max-width: 640px; }
+    .page-hero-photo-frame { aspect-ratio: 3 / 2; }
   }
 
   .page-hero h1 {

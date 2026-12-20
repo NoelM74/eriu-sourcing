@@ -113,7 +113,11 @@ const groupsDef = [
       { hub: 'commercial-inflatables-from-china', label: 'Commercial inflatables' },
       { label: 'Private label products', href: '/source/private-label-from-china-ireland/' },
       { label: 'Stock for retailers & wholesalers', href: '/source/retail-wholesale-from-china-ireland/' },
-      { label: 'Custom packaging & printing', href: '/source/custom-packaging-printing-china-ireland/' },
+      {
+        hub: 'packaging-from-china',
+        label: 'Packaging & glass jars',
+        extras: [{ label: 'Custom packaging and printing', href: '/source/custom-packaging-printing-china-ireland/' }],
+      },
       { label: 'Injection moulding & tooling', href: '/source/injection-moulding-tooling-china-ireland/' },
     ],
   },

@@ -169,55 +169,70 @@ export const products = [
     categorySlug: 'construction-materials',
     categoryFullSlug: 'construction-materials-from-china',
     categoryLabel: 'Construction Materials',
-    title: 'PIR Insulated Sandwich Panels China to Ireland | Ériu',
-    description: 'Factory-direct PIR insulated sandwich panels for wall and roof, fire-rated, EN 14509 compliant. Cold-storage and industrial-grade. 30–45% below Irish trade.',
-    h1: "PIR sandwich panels, wall and roof, 30–45% under Irish trade dealer quotes",
+    title: 'PIR Sandwich Panels from China, Wall & Roof, to Ireland | Ériu',
+    description: 'Factory-direct PIR, PUR and mineral-wool sandwich panels to EN 14509. 100 mm PIR lands at €26–€34 per m² against €58–€78 at Irish merchants.',
+    h1: "PIR sandwich panels at €26–€34 per m² landed, against €58–€78 at Irish merchants",
     shortName: "PIR sandwich panels",
-    intro: "Panels are a big line on any cold store, shed or modular build, and the dealer margin on them is bigger than most contractors realise. We buy EN 14509-compliant PIR panels direct from Chinese panel manufacturers for Irish industrial contractors and modular builders, with the fire rating and thickness matched to your job and checked before the panels ship.",
-    region: 'Jiangsu and Hebei Provinces',
-    regionContext: 'China\'s sandwich panel industry is concentrated in Jiangsu (around Wuxi) and Hebei (around Cangzhou), close to the largest steel coil mills. The combination of coil supply and continuous-line PIR foaming plants delivers panel pricing that European panel brands cannot match, even after sea freight to Dublin.',
+    intro: "Panels are a big line on any cold store, shed or modular build, and the dealer margin on them is bigger than most contractors realise. We buy EN 14509 panels direct from Chinese panel makers and match the factory to the job: premium PIR and mineral-wool systems for cold stores and higher fire specs, and value-tier panels that land 15–20% lower again for general sheds and farm buildings. The fire rating and thickness are checked against your drawings before the panels ship.",
+    region: 'Jiangsu, Hebei and Henan Provinces',
+    regionContext: 'China\'s sandwich-panel industry is concentrated in Jiangsu (around Wuxi), with approximately 117 major manufacturers supplying premium-spec PIR and mineral-wool systems, and in Hebei (around Cangzhou), close to the largest steel coil mills. Henan has a smaller cluster of approximately 20 manufacturers with strong dispatch logistics out of Zhengzhou and competitive value-tier pricing for less demanding building envelopes. Coil supply plus continuous-line PIR foaming keeps panel pricing well below European panel brands, even after sea freight to Dublin.',
     keyBuyers: [
       'Irish industrial and warehouse contractors',
       'Cold-storage and food-processing facility builders',
       'Agricultural building installers',
       'Modular and container home manufacturers',
-      'Self-build and rural commercial projects',
+      'Builders\' merchants adding a trade panel range',
+      'Self-build, farm-diversification and rural commercial projects',
     ],
     specifications: [
-      { label: 'Core', value: 'PIR (polyisocyanurate), density 38–42 kg/m³' },
-      { label: 'Panel thickness', value: '50, 75,100,120,150,200 mm' },
-      { label: 'Facings', value: '0.4–0.6 mm pre-painted galvanised steel (PPGI), RAL colour' },
-      { label: 'Panel width', value: '1000 mm (standard module), 1150 mm available' },
-      { label: 'Panel length', value: 'Cut-to-length up to 12 m (containerisable)' },
-      { label: 'Thermal performance', value: 'λ ≈ 0.022 W/mK; U-value 0.21 W/m²K @ 100 mm; 0.11 W/m²K @ 200 mm' },
-      { label: 'Fire rating', value: 'Reaction-to-fire B-s2, d0 (PIR); fire resistance EI 30 / EI 60 available' },
+      { label: 'Core options', value: 'PIR (density 38–60 kg/m³); PUR (lower fire class, less common in EU spec); mineral wool (A2-s1, d0) for higher fire specs' },
+      { label: 'Panel thickness', value: 'PIR 30–200 mm (50, 75, 100, 120, 150, 200 mm most common); mineral wool 50–200 mm' },
+      { label: 'Facings', value: '0.4–0.6 mm pre-painted galvanised steel (PPGI), PE or PVDF coating, RAL colour' },
+      { label: 'Profiles and width', value: 'Mini-rib, micro-rib, flat or deep-rib; 1000 mm standard module, 1150 mm available' },
+      { label: 'Panel length', value: 'Cut to length up to 12 m for 40ft HQ loading; longer panels ship open-top or flat-rack' },
+      { label: 'Thermal performance', value: 'PIR λ ≈ 0.022 W/mK; U-value 0.21 W/m²K @ 100 mm; 0.11 W/m²K @ 200 mm' },
+      { label: 'Fire rating', value: 'Reaction to fire B-s2, d0 (PIR) or A2-s1, d0 (mineral wool); fire resistance EI 30 / EI 60 available' },
+      { label: 'Minimum order', value: 'One 40ft HQ container (roughly 280–450 m² depending on thickness); mixed-spec orders accepted' },
     ],
     compliance: [
       'EN 14509, Self-supporting double-skin metal-faced insulating panels (product standard)',
-      'EN 13501-1, Reaction-to-fire classification (B-s2, d0 for PIR)',
+      'EN 13501-1, Reaction-to-fire classification (B-s2, d0 for PIR; A2-s1, d0 for mineral wool)',
       'EN 1364-1 / EN 1365-2, Fire resistance testing (where EI rating required)',
-      'CE marking + Declaration of Performance per CPR (EU) 305/2011',
+      'CE marking + Declaration of Performance per CPR (EU) 305/2011, with the declared λ-value',
+      'EN ISO 12944, Corrosion protection (steel-skin coating spec)',
       'FM Approvals, available on specific panel lines for insurance-rated cold storage',
     ],
-    pricingContext: 'PIR wall and roof panels from Chinese factories typically land in Ireland 30–45% below quotes from Kingspan, Isopan, or Paroc trade dealers for equivalent thickness and fire rating, after EU import duty, sea freight, and customs. The saving widens on larger orders and on thicker panels (150 mm+) where Irish trade pricing carries a steep uplift.',
-    leadTime: '4–6 weeks production + 4–5 weeks sea freight (Shanghai/Ningbo → Dublin)',
-    logistics: 'Panels ship in custom wooden crates, length-restricted to 12 m for 40ft HQ container loading. A 40ft HQ container holds approximately 350–450 m² of 100 mm panel. Heavier orders (multiple containers, longer panels) ship break-bulk or in 40ft open-top with tarpaulin. Ériu Sourcing coordinates Dublin Port clearance and onward HIAB delivery to site.',
+    pricingContext: 'A standard 100 mm PIR panel with 0.5 mm galvanised steel skin and PE coating in a standard RAL colour costs €18 to €24 per m² FOB from a premium Jiangsu factory and lands in Ireland at approximately €26 to €34 per m² after freight, duty, VAT and customs. Irish builders\'-merchant trade pricing for the same specification typically runs €58 to €78 per m². Value-tier panels from Henan land 15–20% lower again. Against Kingspan, Isopan or Paroc trade dealer quotes for equivalent thickness and fire rating, the landed saving is typically 30–45%, widening on larger orders and on thicker panels (150 mm+) where Irish trade pricing carries a steep uplift.',
+    leadTime: '4–7 weeks production + 4–5 weeks sea freight (Shanghai/Ningbo → Dublin)',
+    logistics: 'Panels ship in wooden crates or banded on heat-treated pallets with edge protection, length-restricted to 12 m for 40ft HQ loading. A 40ft HQ holds roughly 280–450 m² depending on thickness (about 350–450 m² of 100 mm panel). Longer panels and heavier orders ship in open-top or flat-rack containers. Matching flashings, trims and fixings can travel in the same shipment. Ériu Sourcing coordinates Dublin Port or UK port clearance and onward HIAB delivery to your yard or site.',
     faq: [
       {
         q: 'Are PIR sandwich panels from China CE-compliant for use in Ireland?',
         a: 'Yes, when sourced from a factory producing to EN 14509. The Declaration of Performance must reference the harmonised standard, declare the reaction-to-fire class (B-s2, d0 for PIR), thermal conductivity, panel geometry, and where required, fire resistance (EI 30/60). Ériu Sourcing audits the factory\'s test reports and DoP before quoting, Chinese-issued certificates without EN 14509 traceability are rejected.',
       },
       {
+        q: 'Premium or value-tier panels: which does my project need?',
+        a: 'Premium-spec panels from the Jiangsu cluster suit cold stores, food and pharmaceutical buildings and projects with demanding fire classification, where core performance and steel-skin integrity matter most. Value-tier panels from Henan suit general industrial sheds, warehouses, agricultural buildings and modular envelopes where budget pressure is strong; they sit below the premium specification and are not a like-for-like substitute for premium European panels. We recommend the tier from your brief and verify the EN 14509 test reports and DoP at the factory either way.',
+      },
+      {
         q: 'What thickness do I need for cold storage versus general industrial use?',
         a: 'Typical cold-storage envelopes use 100–150 mm PIR for chill (0–5°C) and 150–200 mm for freezer (-18 to -25°C). General industrial wall use is commonly 75–100 mm; roof use 100–120 mm. For Irish Building Regs Part L compliance in commercial buildings, 120 mm or thicker is typically required on warm-roof and wall applications.',
+      },
+      {
+        q: 'Are the panels fire-compliant for Irish Building Regulations Part B?',
+        a: 'Premium-spec factories supply EN 14509 panels classified to EN 13501-1: B-s2, d0 with a PIR core and A2-s1, d0 with a mineral-wool core. PIR panels are appropriate for general industrial buildings; mineral-wool panels are typically specified for buildings above 18 m or where a higher fire classification is required. We verify the fire-classification test report at the factory and supply it with the order pack.',
+      },
+      {
+        q: 'What is the difference between PIR, PUR, mineral-wool and EPS panels?',
+        a: 'PIR (polyisocyanurate) is the standard fire-performing rigid insulation for sandwich panels, λ ≈ 0.022 W/mK, reaction-to-fire B-s2, d0. PUR (polyurethane) has similar thermal performance but lower fire performance (typically D-s3, d0). Mineral wool is heavier and less insulating per mm but reaches A2-s1, d0. EPS (expanded polystyrene) is cheaper but worse on both thermal (λ ≈ 0.036) and fire (E-class). For Irish commercial and cold-storage applications, PIR is the default specification.',
       },
       {
         q: 'Can I order panels cut to specific lengths for a modular building?',
         a: 'Yes. Chinese factories cut to length on the continuous line, typical maximum is 12 m to fit a 40ft HQ container. Length tolerance is ±5 mm. For modular and container-home applications, panels can be supplied with pre-cut window and door openings if working drawings are provided, though most builders prefer to cut openings on site.',
       },
       {
-        q: 'What is the difference between PIR, PUR, and EPS panels?',
-        a: 'PIR (polyisocyanurate) is the standard fire-performing rigid insulation for sandwich panels, λ ≈ 0.022 W/mK, reaction-to-fire B-s2, d0. PUR (polyurethane) has similar thermal performance but lower fire performance (typically D-s3, d0). EPS (expanded polystyrene) is cheaper but worse on both thermal (λ ≈ 0.036) and fire (E-class). For Irish commercial and cold-storage applications, PIR is the default specification.',
+        q: 'Can you supply matching flashings, trims and fixings?',
+        a: 'Yes. Ridge and eaves flashings, corner trims, valley gutters and panel-fixing screws come from the same factory in a matching colour and finish, and we consolidate the bill of materials into one shipment where possible. Carbon-steel fixings from China can carry EU anti-dumping duty, so we check the rate on the exact fixing before we quote.',
       },
       {
         q: 'How is panel quality verified before shipment?',
@@ -771,10 +786,12 @@ export const products = [
         a: "Yes. Spare parts come direct from the relevant Xuzhou factory through Ériu, by air for urgent items or consolidated sea freight for bulk orders, with timings confirmed when you order. We supply and ship only, so warranty service is arranged locally through the brand's dealer network in your country where one exists, and most fleet operators use their own workshop for routine maintenance with factory-supplied parts.",
       },
     ],
-    image: "/images/xuzhou-central-china-excavator-assembly-heavy-equipment.webp",
-    imageAlt: "XCMG crawler excavator production hall in Xuzhou, Jiangsu, home of China's #1 construction-machinery group",
-    imageWidth: 1920,
-    imageHeight: 1280,
+    image: "/images/xcmg-xuzhou-loading-machinery-dispatch-centre.webp",
+    imageAlt: "Rows of new XCMG loaders parked under the Loading Machinery Dispatch Center sign at XCMG in Xuzhou, Jiangsu, ready to ship",
+    imageWidth: 2490,
+    imageHeight: 880,
+    imageFocus: "84% 50%",
+    imageCredit: "xcmg-xuzhou-dispatch-centre",
   },
 
   {
@@ -909,10 +926,12 @@ export const products = [
         a: 'There is no formal minimum, and we do arrange single-unit orders. Freight spread across one unit is expensive, though, so the practical sweet spot is a small fleet of 10 or more units in a consolidated 40HQ container, which gives the best landed cost per unit.',
       },
     ],
-    image: '/images/zhengzhou-henan-commercial-bounce-house-inflatable-factory.webp',
-    imageAlt: 'Commercial bounce house production line in the Zhengzhou-Xinxiang Henan inflatables cluster, factory-direct for event-hire businesses',
-    imageWidth: 1920,
-    imageHeight: 1280,
+    image: '/images/commercial-bouncy-castle-funfair-barry-island.webp',
+    imageAlt: 'A clown-themed commercial bouncy castle at a seaside funfair on Barry Island, Wales, with families walking past: the kind of hire unit we source factory-direct',
+    imageWidth: 1600,
+    imageHeight: 1200,
+    imageFocus: '62% 45%',
+    imageCredit: 'barry-island-bouncy-castle',
   },
 
   {
@@ -1318,10 +1337,12 @@ export const products = [
         a: 'Two-part epoxy resin systems require appropriate chemical-import documentation at Dublin Port, the SDS (Safety Data Sheet) for each component, the resin formulation compliance statement, and any food-grade or specialty compliance certifications. Ériu coordinates with the Irish customs broker to ensure the documentation pack is complete before vessel arrival; clearance is typically straightforward for premium-spec EU-standard formulations.',
       },
     ],
-    image: '/images/inland-china-industrial-epoxy-flooring-self-levelling-resin-application.webp',
-    imageAlt: 'Industrial epoxy resin flooring application, inland-China premium-spec resin cluster, self-levelling mirror-grey finish',
-    imageWidth: 1920,
-    imageHeight: 1280,
+    image: '/images/epoxy-floor-coating-crew-applying-resin.webp',
+    imageAlt: 'A flooring crew in hard hats applying a grey epoxy coating to a concrete floor and plinths inside a temporary enclosure',
+    imageWidth: 1600,
+    imageHeight: 1062,
+    imageFocus: '60% 55%',
+    imageCredit: 'epoxy-floor-coating-crew',
   },
 
   {
@@ -1456,73 +1477,6 @@ export const products = [
     ],
     image: '/images/xinmi-henan-refractory-brick-tunnel-kiln-production-line.webp',
     imageAlt: 'Refractory brick tunnel kiln production line, Xinmi Henan, China\'s "Capital of Refractory"',
-    imageWidth: 1920,
-    imageHeight: 1280,
-  },
-
-  {
-    slug: 'pir-sandwich-panels-jiangsu-henan-china-ireland',
-    categorySlug: 'construction-materials',
-    categoryFullSlug: 'construction-materials-from-china',
-    categoryLabel: 'Construction Materials',
-    title: 'PIR Sandwich Panels Jiangsu & Henan to Ireland | Ériu',
-    description: 'Source PIR, PUR and mineral-wool sandwich panels direct from inland China, Jiangsu for premium spec, Henan for value-tier. 45–65% below Irish trade.',
-    h1: "PIR and PUR sandwich panels at €26–€34 per m² landed, against €58–€78 at Irish merchants",
-    shortName: "PIR and PUR sandwich panels",
-    intro: "Not every project needs a premium panel, and not every budget can carry one. We buy from two inland-China clusters so you pay for the spec your job needs: Jiangsu for premium PIR and mineral-wool systems comparable to European makers, and Henan for value-tier panels that land 15–20% lower again. Cold stores, industrial sheds, farm buildings, modular builds and distribution centres each get matched to the right factory by spec, budget and timeline.",
-    region: 'Jiangsu Province (premium-spec PIR cluster) · Henan Province (value-tier panel cluster)',
-    regionContext: 'The Jiangsu sandwich-panel cluster comprises approximately 117 major manufacturers, among the largest concentrations in China, supplying premium-spec PIR and mineral-wool panel systems to European industrial-building markets. The Henan cluster comprises approximately 20 manufacturers, smaller than Jiangsu but with strong dispatch logistics out of Zhengzhou and competitive value-tier pricing for less-demanding building envelope applications. Together the dual-cluster source covers the full European-market specification range from premium cold-storage to value-tier industrial shed.',
-    keyBuyers: [
-      'Irish industrial-building contractors (sheds, warehouses, distribution centres)',
-      'Cold-storage facility developers and operators',
-      'Agricultural-building contractors (housing, grain, processing)',
-      'Modular building manufacturers and container-conversion specialists',
-      'Builders\' merchants and trade-supply panel range',
-      'Self-build commercial and farm-diversification projects',
-    ],
-    specifications: [
-      { label: 'PIR core panels', value: 'Thicknesses 30, 40, 50, 60, 80,100,120,150,200 mm; densities 40–60 kg/m³' },
-      { label: 'PUR core panels', value: 'Similar thickness range; lower fire-classification than PIR (less common in EU spec)' },
-      { label: 'Mineral-wool core panels', value: 'Thicknesses 50–200 mm; Class A2-s1, d0 fire-rated; for higher fire-spec buildings' },
-      { label: 'Steel skin', value: 'Cold-rolled galvanised steel 0.4 / 0.5 / 0.6 mm; PE / PVDF coating; standard RAL colours' },
-      { label: 'Panel profiles', value: 'Standard mini-rib, micro-rib, flat, deep-rib; standard widths 1000 / 1150 mm; custom lengths to 13.5 m' },
-      { label: 'MOQ', value: 'Single 40HQ container (~280–400 m² depending on thickness); mixed-spec orders accepted' },
-    ],
-    compliance: [
-      'EN 14509, Self-supporting double skin metal-faced insulating panels',
-      'EN 13501-1, Reaction to fire (PIR typically B-s2, d0; mineral-wool A2-s1, d0)',
-      'CE marking + EU Declaration of Performance per CPR (EU) 305/2011',
-      'EN 1993-1-1, Steel structures (panel skin thickness validation)',
-      'EN ISO 12944, Corrosion protection (steel-skin coating spec)',
-      'Thermal-conductivity declared value (λ-value) on EU Declaration',
-    ],
-    pricingContext: 'A standard 100 mm PIR insulated sandwich panel with 0.5 mm galvanised steel skin and PE coating in standard RAL colour ships factory-direct from the Jiangsu premium cluster at €18 to €24 per m² FOB factory, landing in Ireland at approximately €26 to €34 per m² after freight, duty, VAT and customs. The Henan value-tier cluster typically lands 15–20% lower again. Irish builders\'-merchant trade pricing for equivalent specification typically runs €58 to €78 per m², a landed-cost saving of 45–55% from the Jiangsu cluster, 55–65% from the Henan cluster.',
-    leadTime: '4–7 weeks production + 4–5 weeks sea freight (Shanghai or Ningbo → Dublin)',
-    logistics: 'Sandwich panels ship in 40HQ containers, typical load 280–400 m² per container depending on panel thickness, banded on heat-treated wooden pallets with edge protection. Standard panel lengths up to 13.5 m fit in standard 40HQ, longer custom-length panels may require open-top or flat-rack shipment. Ériu coordinates Dublin Port or UK port reception and inland delivery to the contractor\'s yard or directly to project site.',
-    faq: [
-      {
-        q: 'When should I specify Jiangsu cluster vs Henan cluster sandwich panels?',
-        a: 'Jiangsu cluster premium-spec is the right choice for cold-storage facilities (where PIR panel performance and steel-skin integrity matter most), pharmaceutical and food-grade buildings, and projects with demanding fire-classification requirements. Henan cluster value-tier is the right choice for general industrial sheds, warehouse-distribution buildings, agricultural buildings, and modular-construction envelope where the Jiangsu premium specification isn\'t required and budget pressure is strong. Ériu evaluates each brief and recommends the right cluster.',
-      },
-      {
-        q: 'How does inland-China sandwich panel performance compare to Kingspan or Tata Steel?',
-        a: 'The premium-spec Jiangsu cluster produces PIR and mineral-wool sandwich panels comparable to Kingspan Kooltherm and Tata Steel ComFlor in thermal performance, fire classification, panel-joint integrity, and steel-skin durability. The Henan value-tier cluster sits below the Jiangsu specification level, adequate for general industrial-building envelope but not directly equivalent to Kingspan premium products. Ériu verifies the EN 14509 test reports and EU Declaration of Performance at the factory.',
-      },
-      {
-        q: 'What is the typical landed-cost saving versus Kingspan or Irish trade pricing?',
-        a: 'Jiangsu cluster typically lands at 45–55% below Irish trade-merchant pricing for equivalent Kingspan PIR or mineral-wool specification. Henan cluster typically lands at 55–65% below for value-tier applications. The saving is largest on thick (>120 mm) PIR systems for cold-storage where the Kingspan premium is highest, and smallest on basic 50 mm panels for general industrial-shed envelope.',
-      },
-      {
-        q: 'Are inland-China sandwich panels fire-compliant for Irish industrial-building Part B?',
-        a: 'Yes. Premium-spec Jiangsu cluster supplies EN 14509 + EN 13501-1 Class B-s2, d0 (PIR core) and Class A2-s1, d0 (mineral-wool core) panels for Irish Building Regs Part B compliance. PIR panels are appropriate for general industrial buildings; mineral-wool panels are typically specified for buildings above 18 m height or where higher fire-classification is required. Ériu verifies the fire-classification test report at the factory and supplies it with the order pack.',
-      },
-      {
-        q: 'Can the cluster supply matching flashings, trims, and fixings?',
-        a: 'Yes, matching ridge flashings, eaves flashings, corner trims, valley gutters, and panel-fixing screws all ship from the same Jiangsu or Henan cluster in matching colour and finish to the main panel order. Steel fixings source from the adjacent Yongnian (Hebei) fastener cluster, Ériu consolidates the full project bill-of-materials into a single shipment where possible.',
-      },
-    ],
-    image: '/images/jiangsu-pir-sandwich-panel-continuous-line.webp',
-    imageAlt: 'PIR sandwich panel continuous production line, Jiangsu premium cluster, paired with Henan value-tier cluster for dual sourcing',
     imageWidth: 1920,
     imageHeight: 1280,
   },
@@ -3481,5 +3435,99 @@ export const products = [
     `,
     image: '/images/private-label-makeup-brushes-walnut-handles-factory.webp',
     imageAlt: 'Eleven makeup brushes with walnut handles and synthetic fibre heads, powder, blush and contour shapes, made at a brush factory in China for private-label brands',
+  },
+  {
+    slug: 'glass-candle-jars-cosmetic-jars-wholesale-china',
+    categorySlug: 'packaging',
+    categoryFullSlug: 'packaging-from-china',
+    categoryLabel: 'Packaging',
+    global: true,
+    marketLinks: [],
+    complianceStat: { figure: '5%', label: 'EU and Irish duty on glass jars, with no anti-dumping duty' },
+    title: 'Glass Candle Jars & Cosmetic Jars Wholesale, Factory Direct | Ériu',
+    description: 'Glass candle jars, cosmetic jars and diffuser bottles by the pallet from Xuzhou factories. Your colour, finish, logo and lids, checked for cracks and fit before they ship.',
+    h1: 'Glass candle and cosmetic jars by the pallet, at factory prices instead of supply-shop prices',
+    shortName: 'Glass candle and cosmetic jars',
+    intro: "If you make candles, diffusers or skincare, the jar is one of your biggest costs after the fill. UK candle-supply shops sell empty jars at about £0.66 to £3.65 each ex VAT, in boxes of four or six. Factories in Xuzhou, Jiangsu list plain jars from about US$0.10 to US$0.80 each, depending on size, finish and how many you order. We buy there by the pallet or the container, in your colour and finish, with your logo and lids, and every batch is checked for cracks and lid fit before it is packed for the journey.",
+    region: 'Xuzhou, Jiangsu Province',
+    regionShort: 'Xuzhou, Jiangsu',
+    regionContext: "Xuzhou, in the north of Jiangsu, has a dense cluster of glass bottle and jar makers selling mainly for export: Xuzhou Degao Glassware, for one, reports that 90% to 94% of its output is exported. Xuzhou makers list candle jars, apothecary and hexagon jars, cosmetic jars and perfume bottles among their products. Xuzhou East is about 90 minutes from Zhengzhou East by high-speed train, so our team can visit, sample and inspect in person.",
+    keyBuyers: [
+      'Candle makers and home-fragrance brands moving from boxes of six to pallets',
+      'Skincare and cosmetics brands buying cream and balm jars',
+      'Reed diffuser and room-spray brands',
+      'Gift box and subscription companies',
+      'Wholesalers and shops selling candle-making supplies',
+    ],
+    specifications: [
+      { label: 'Jar types', value: 'Candle tumblers and vessels, apothecary and hexagon jars, cosmetic cream and balm jars, diffuser bottles' },
+      { label: 'Glass and finish', value: 'Clear or amber glass; spray-coloured, frosted, matte or electroplated finishes; colour matched to your reference on a sample' },
+      { label: 'Branding', value: 'Screen print, decal or hot-stamp logo; embossed logos and custom shapes need a new mould, quoted separately' },
+      { label: 'Lids and closures', value: 'Metal, bamboo, wood or glass lids; cosmetic jars with inner liners; lids sampled with the jar so the fit is checked' },
+      { label: 'Approval', value: 'Paid samples approved before production; capacity, weight, colour and finish agreed in writing so reorders match' },
+      { label: 'Orders', value: 'Factory listings set minimums of about 2,000 to 20,000 jars per design; typical Ériu orders are €3,000 to €10,000' },
+    ],
+    compliance: [
+      'No CE marking applies to empty glass jars. Your finished candle, diffuser or cosmetic must meet the rules for that product.',
+      'EU General Product Safety Regulation (EU) 2023/988 for Ireland and the EU; UK product safety rules for Great Britain; Australian Consumer Law for Australia',
+      'Candles: the European candle fire-safety standards include checks that the container does not crack or break in use, so burn-test the jar with your own wax and wick before a full order',
+      'Cosmetics: the safety report under the EU Cosmetics Regulation (EC) No 1223/2009, and the UK equivalent, must cover the packaging material; we request the factory\'s material information for your report',
+      'Food jars: food-contact rules under Regulation (EC) No 1935/2004, including a declaration of compliance for lids and seals',
+      'Great Britain: provisional anti-dumping duty on certain glass containers from China; we check whether your jar is in scope before quoting',
+      'At inspection: cracks, chips, bubbles and stones in the glass, rim finish, lid fit, colour match, capacity and carton drop test',
+    ],
+    pricingContext: "Jars are priced by capacity, glass weight, colour and finish, decoration, lids and quantity, so we quote per design after samples. As a guide to the gap: a simple hexagon jar lists at about US$0.08 to US$0.13 from a Xuzhou exporter on a 20,000-jar minimum, and other Xuzhou jars at about US$0.22 to US$0.80 on 2,000-jar minimums, while UK candle-supply shops charge about £0.66 to £3.65 per jar ex VAT. Glass is heavy and breakable, so packing and freight are a bigger share of the landed cost than for most products. Duty on glass jars is 5% into Ireland and the EU with no anti-dumping duty, and nothing into Australia. Jars classed as decorative glassware pay more (11% EU, 10% UK, 5% Australia), so we confirm the tariff code on your exact jar. We quote the landed cost per jar for your market, including freight, duty and VAT or GST, before you commit.",
+    leadTime: 'Production time quoted per order (custom colours and new moulds take longer than stock shapes), then 4–5 weeks sea freight',
+    leadTimeShort: '49%',
+    leadTimeLabel: "of Australia's imported glass jars and bottles come from China",
+    logistics: 'Glass jars travel by sea, packed in partitioned cartons or on layer pads, with pallets stretch-wrapped and corner-protected. We agree the packing spec with the factory before production, drop-test a master carton at inspection and photograph the load before the container is sealed. Lids can be packed separately or fitted, and travel in the same shipment as the jars.',
+    faq: [
+      {
+        q: 'What import duty applies to glass candle jars from China?',
+        a: 'Glass jars used as containers are classed under HS 7010. Into Ireland and the rest of the EU the duty is 5%, with no anti-dumping duty. Into Australia they are free of duty. Into Great Britain the normal duty is 0%, but a provisional anti-dumping duty of up to 52.97% has applied to certain glass containers from China since 9 September 2026. Jars classed as decorative glassware (HS 7013) pay 11% into the EU, 10% into the UK and 5% into Australia. We confirm the code on your exact jar before quoting. (UK Trade Tariff and Australian Border Force tariff, checked December 2026.)',
+      },
+      {
+        q: 'Can you supply glass jars to the UK?',
+        a: 'We can, but check the numbers first. Great Britain charges provisional anti-dumping duty on certain glass containers from China, up to 52.97% for exporters without their own rate. Goods outside the measure\'s description are excluded, so whether your jar is caught depends on its exact type and use. We get that confirmed before we quote, and if the duty applies we tell you plainly whether factory-direct still makes sense.',
+      },
+      {
+        q: 'What is the minimum order for custom candle jars?',
+        a: 'Each factory sets its own minimum per design. Listings for Xuzhou jars run from about 2,000 jars for stock shapes to 20,000 for the cheapest simple jars, and custom colours or new moulds can need more. We get the minimum confirmed in writing before you pay for samples. Typical Ériu orders are €3,000 to €10,000. If your volume is below the factory minimum, we tell you up front.',
+      },
+      {
+        q: 'Can I get jars in my own colour, with my logo?',
+        a: 'Yes. Factories spray-colour, frost and electroplate jars and apply logos by screen print, decal or hot stamping, and colour is matched to your reference on a paid sample. An embossed logo or a new jar shape needs its own mould, which adds cost and time, so we quote it separately. The approved sample and the written spec are what later orders are checked against.',
+      },
+      {
+        q: 'How do you stop the jars arriving broken?',
+        a: 'Breakage is decided before the jars leave the factory. We agree the packing spec in advance (partitions or layer pads, carton strength, pallet wrap), check the glass for cracks, chips and bubbles at inspection, drop-test a packed master carton and photograph the load before the container is sealed. If a batch fails inspection it is held at the factory and not loaded.',
+      },
+      {
+        q: 'Are the jars safe for candles and cosmetics?',
+        a: 'The jar is part of your product, so test it as one. For candles, burn-test the sample jar with your own wax, wick and fill level before the full order, because the European candle fire-safety standards include checks that the container does not crack. For cosmetics, your safety report needs information on the packaging material, which we request from the factory. For food, lids and seals need a food-contact declaration of compliance.',
+      },
+    ],
+    contentBody: `
+      <h2>Why the jar is where your margin goes</h2>
+      <p>China supplied 16% of the UK's imported glass bottles and jars in 2025 (USD 80.2 million, up 39% since 2022), 49% of Australia's (USD 53.6 million) and 2% of Ireland's (USD 5.2 million), where imports from China have grown 89% since 2022 (<a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=372&partnerCode=156,0&period=2025&cmdCode=701090&flowCode=M" rel="noopener" target="_blank">UN Comtrade, HS 7010 90</a>). Small and mid-sized candle and skincare brands mostly buy through supply shops, in boxes of four or six, at supply-shop prices. Buying by the pallet from the factory changes that, as long as your volume reaches the factory minimum.</p>
+      <h2>What sets the price of your jar</h2>
+      <ul style="margin:0 0 1.25rem">
+        <li><strong>Size and glass weight.</strong> Heavier, thicker glass costs more to make and to ship.</li>
+        <li><strong>Colour and finish.</strong> Clear glass is cheapest; spray colour, frosting and electroplating add a step each.</li>
+        <li><strong>Decoration.</strong> A printed or decal logo adds a little per jar; an embossed logo needs a mould.</li>
+        <li><strong>Lids.</strong> Metal, bamboo or glass lids are often made elsewhere and priced separately.</li>
+        <li><strong>Quantity.</strong> The cheapest listed prices come with the biggest minimums.</li>
+        <li><strong>Packing and freight.</strong> Glass is heavy and fragile, so the packing spec matters as much as the unit price.</li>
+      </ul>
+      <h2>Where the duty works, and where it doesn't</h2>
+      <p>Glass jars are one of the products where the three markets split. Ireland pays 5% with no anti-dumping duty and Australia pays nothing, while Great Britain has charged a provisional anti-dumping duty of up to 52.97% on certain glass containers from China since 9 September 2026 (<a href="https://www.trade-tariff.service.gov.uk/commodities/7010909100" rel="noopener" target="_blank">UK Trade Tariff</a>; <a href="https://www.gov.uk/government/publications/trade-remedies-notices-certain-glass-containers-originating-from-china" rel="noopener" target="_blank">UK trade remedies notices</a>). If you sell into Great Britain, we check your jar against the measure before we quote.</p>
+      <h2>Get a jar quote you can compare with your invoice</h2>
+      <p>Send us a photo or the spec of the jar you buy now, how many you use a year and the price you pay. We'll come back with the factory price, the minimum order, and the landed cost per jar for your market, so you can compare it line by line with your current invoice.</p>
+    `,
+    image: '/images/glass-candle-jars-lit-candles.webp',
+    imageAlt: 'Dozens of lit candles burning in clear glass jars and bottles, the kind of glass candle vessel bought wholesale from jar factories',
+    imageWidth: 1400,
+    imageHeight: 934,
+    imageCredit: 'candles-in-bottles',
   },
 ];
