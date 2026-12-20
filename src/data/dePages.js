@@ -235,8 +235,8 @@ export const dePages = [
     eyebrow: 'Stromspeicher für Installateure und Händler in Deutschland und Österreich',
     h1: 'Heimspeicher direkt ab Werk, mit Zertifikaten, die Ihr Netzbetreiber akzeptiert.',
     sub: 'LiFePO4-Speicher und Hybridwechselrichter aus dem Batteriecluster Huizhou, Shenzhen und Dongguan. Wir prüfen Netzanschluss-, Batterie- und Gefahrgutunterlagen, bevor etwas versendet wird. Wir liefern, Sie installieren.',
-    image: '/images/battery-pack-assembly-test-line.webp',
-    imageAlt: 'Batteriespeicher an einer Montage- und Prüflinie in einer Batteriefabrik in Shenzhen',
+    image: '/images/battery-cell-production-machines.webp',
+    imageAlt: 'Automatisierte Produktionsanlagen in einer Batteriefabrik in Shenzhen',
     cta: 'Installateurpreise anfragen',
     trust: [
       { num: 'LiFePO4', label: 'Zellhersteller und -qualität dokumentiert' },
