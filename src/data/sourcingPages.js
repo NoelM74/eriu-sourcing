@@ -91,8 +91,8 @@ export const sourcingPages = [
     minOrder: "€8,000–€20,000 per category",
     minOrderShort: "€8k–€20k",
     leadTime: "8–14 wks",
-    image: "/images/foshan-furniture-factory.webp",
-    imageAlt: "Foshan furniture factory showroom, direct furniture sourcing agent for retailers and hospitality",
+    image: "/images/sofa-production-factory-hall.webp",
+    imageAlt: "Rows of upholstered sofas in production on a Chinese furniture factory floor",
     contentBody: `
       <p>Foshan's furniture zone is not one district but a network of specialised clusters: Lecong and Longjiang for upholstered pieces and soft furnishings, Shunde for flat-pack and office furniture, and Dali for high-end residential. A first-time buyer faces over 5,000 separate factories across these districts.</p>
       <p>For retailers and hospitality projects, the question is not whether to buy from Foshan. Most mid-to-high-volume furniture buyers already do, through someone. The question is how to buy there without a trading company taking the margin. Our Shenzhen team is about 45 minutes from Foshan by high-speed rail, so factory visits, sample approvals and pre-shipment QC happen in person, not by video call.</p>
@@ -935,13 +935,13 @@ export const sourcingPages = [
       <h3>The Henan cluster, honestly</h3>
       <p>The Zhengzhou-Kaifeng-Xingyang corridor is a real industrial-machinery base. Xingyang has produced mineral, cement and heavy-process equipment, including dust collectors, since the 1950s, and Henan factories export metal-forming machines, roll-forming lines and complete grain-milling plants today. We name the cluster rather than parade supplier logos. The size and export claims factories make on their own profiles need checking case by case, and that audit work is what we do before recommending anyone. <a href="/zhengzhou/">More on Zhengzhou and Henan as a base →</a></p>
       <figure style="margin:1.75rem 0">
-        <img src="/images/china-wheat-flour-milling-plant-grain-processing-line.webp" alt="Complete wheat flour milling plant in China, cleaning, milling, sieving and packing line with steel ducting and roller mills" width="1280" height="720" loading="lazy" style="width:100%;height:auto;display:block;border-radius:8px" />
+        <img src="/images/flour-mill-equipment-factory-floor.webp" alt="Roller mills and grain cleaning machines on the floor of a flour milling equipment factory in Henan" width="900" height="600" loading="lazy" style="width:100%;height:auto;display:block;border-radius:8px" />
         <figcaption style="font-size:0.8125rem;color:#5f676d;font-style:italic;padding-top:0.5rem;line-height:1.5">Henan factories build complete wheat and maize milling lines, from compact ~30 T/D plants up to 200+ T/D. Grain and flour dust is explosive, so explosion-aware design and dust control are part of the specification, not an add-on.</figcaption>
       </figure>
       <h3>Compliance built in from the start</h3>
       <p>Each market sets its own machinery rules, and we work to the ones that apply to you. In the EU, industrial machinery needs CE marking under the Machinery Directive 2006/42/EC and, from 20 January 2027, the new Machinery Regulation (EU) 2023/1230, which for the first time covers software, updates and cybersecurity. Depending on the machine, EMC, Low Voltage and ATEX directives apply, and food and grain equipment carries food-contact and hygienic-design obligations. Production plus shipping can take months, and the equipment then runs for years, so the 2027 change matters for EU buyers now. Outside the EU, we check the machine and its documents against the standards your market requires.</p>
       <figure style="margin:1.75rem 0">
-        <img src="/images/china-baghouse-dust-collector-extraction-system.webp" alt="Industrial baghouse dust collector and extraction ducting in a Chinese factory, sized for workshop and process-plant dust capture" width="1280" height="720" loading="lazy" style="width:100%;height:auto;display:block;border-radius:8px" />
+        <img src="/images/baghouse-dust-collectors-factory.webp" alt="Industrial baghouse dust collectors with ducting and fans at a Chinese factory" width="900" height="600" loading="lazy" style="width:100%;height:auto;display:block;border-radius:8px" />
         <figcaption style="font-size:0.8125rem;color:#5f676d;font-style:italic;padding-top:0.5rem;line-height:1.5">Dust extraction is a safety system, not just an environmental one. Where dust is combustible (grinding, mineral processing, grain and flour), explosion-rated design, isolation and venting must be specified from the start.</figcaption>
       </figure>
       <h3>The risk that catches buyers out: support, spares and commissioning</h3>

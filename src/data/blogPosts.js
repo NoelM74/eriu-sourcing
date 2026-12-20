@@ -1302,8 +1302,8 @@ export const blogPosts = [
     publishDate: '2026-06-06',
     draft: false,
     excerpt: 'Foshan produces an estimated 75% of China\'s furniture output and is the largest furniture trading hub in the world. Here is how Irish buyers access Foshan factories directly, by district, with honest pricing and fire-compliance, without the European importer markup.',
-    image: '/images/foshan-furniture-factory.webp',
-    imageAlt: 'Foshan furniture factory, sourcing direct for Irish buyers',
+    image: '/images/sofa-production-factory-hall.webp',
+    imageAlt: 'Rows of upholstered sofas in production on a Chinese furniture factory floor',
     body: `<p>If you have bought furniture for a hotel, a restaurant, a retail range or a property development in Ireland, there is a strong chance it was made in Foshan, whether or not anyone told you. Foshan, in Guangdong Province, is the largest furniture manufacturing cluster on earth, and a great deal of what European importers and retailers sell originates there before the markups are added.</p>
 
 <p>This guide explains why Foshan dominates, how its districts are organised, what factory-gate buying actually looks like, and how an Irish buyer accesses those factories directly, without the European importer's margin stacked on top.</p>
@@ -1325,8 +1325,8 @@ export const blogPosts = [
 <p><strong>Longjiang</strong>, a few kilometres away, is the factory floor, a manufacturing base of thousands of furniture factories and the component suppliers that feed them. Lecong sells; Longjiang makes. Understanding this split matters, because a glossy showroom in Lecong is not necessarily the manufacturer, it may be a trading company displaying other factories' products, which is fine as long as you know it and price accordingly.</p>
 
 <figure class="article-figure">
-  <img src="/images/lecong-foshan-sofa-sets-production-wholesale-hall.webp" alt="Sofa sets displayed across a large Foshan furniture wholesale hall in Lecong, Shunde District" loading="lazy" width="1280" height="720">
-  <figcaption>Lecong's wholesale halls are the world's largest furniture showroom, the "front shop" to Longjiang's "back factory". Knowing which one you are standing in decides whether you are talking to a maker or a middleman.</figcaption>
+  <img src="/images/upholstered-sofa-factory-floor.webp" alt="Sofa sets displayed across a large Foshan furniture wholesale hall in Lecong, Shunde District" loading="lazy" width="1280" height="720">
+  <figcaption>A sofa factory floor: the "back factory" side of the trade. Lecong's wholesale halls are the world's largest furniture showroom, the "front shop" to Longjiang's "back factory". Knowing which one you are standing in decides whether you are talking to a maker or a middleman.</figcaption>
 </figure>
 
 <h2>What factory-gate pricing actually looks like</h2>
