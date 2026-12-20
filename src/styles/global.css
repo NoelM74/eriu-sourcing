@@ -180,11 +180,26 @@ img {
 }
 
 .section {
-  padding: var(--space-2xl) 0;
+  /* 2026-12-20: was 5rem; content blocks sat ~200px apart on wide screens */
+  padding: clamp(3rem, 4.5vw, 4rem) 0;
 }
 
 .section--lg {
-  padding: var(--space-3xl) 0;
+  padding: clamp(4rem, 6vw, 5.5rem) 0;
+}
+
+/* Two sections on the same background read as one band: don't double the gap.
+   (Checked across every built page on 2026-12-20; .critical-section is the only
+   plain section with its own white background, so it is excluded.) */
+.section--alt + .section--alt,
+.section:not(.section--alt, .section--emerald, .section--emerald-soft, .critical-section)
+  + .section:not(.section--alt, .section--emerald, .section--emerald-soft, .critical-section) {
+  padding-top: 0;
+}
+
+/* The last paragraph or list in a section shouldn't add its margin to the section padding */
+.section :is(p, ul, ol):last-child {
+  margin-bottom: 0;
 }
 
 .section--alt {
@@ -555,5 +570,48 @@ img {
 
   .lift:hover {
     transform: none;
+  }
+}
+
+/* ── Split-section art direction (2026-12-20) ─────────────────────────────
+   Text-and-photo split sections centred a landscape photo beside a much
+   taller text column, leaving 150-300px of empty space above and below it
+   on desktop. From 961px the photo column now stretches to the row height
+   and the photo fills it as a portrait crop (object-fit: cover), capped so
+   short text never gets a towering image. Below 961px each template's own
+   mobile rule (landscape, stacked) still applies. !important is needed to
+   beat the fixed heights in the page-scoped styles. */
+@media (min-width: 961px) {
+  :is(.split-grid, .split-row, .base-grid, .intro-split, .split-section, .visit-grid, .hb-grid) {
+    align-items: stretch !important;
+  }
+  :is(.split-image, .split-media, .base-image, .intro-img, .split-img, .visit-image, .hb-photo) {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-self: stretch !important;
+  }
+  :is(.split-image, .split-media, .base-image, .intro-img, .split-img, .visit-image, .hb-photo) > img,
+  :is(.split-image, .split-media, .base-image, .intro-img, .split-img, .visit-image, .hb-photo) > picture > img {
+    flex: 1 1 auto;
+    width: 100%;
+    height: auto !important;
+    min-height: 20rem;
+    max-height: 40rem;
+    aspect-ratio: auto !important;
+    object-fit: cover;
+    object-position: var(--img-focus, 50% 50%);
+  }
+  /* Phone-parts template: .pp-split > div > figure > img.pp-img */
+  .pp-split { align-items: stretch !important; }
+  .pp-split > div:has(> figure > .pp-img) { display: flex; flex-direction: column; justify-content: center; }
+  .pp-split figure:has(> .pp-img) { display: flex; flex-direction: column; flex: 1 1 auto; justify-content: center; }
+  .pp-split figure > .pp-img {
+    flex: 1 1 auto;
+    height: auto !important;
+    min-height: 20rem;
+    max-height: 40rem;
+    aspect-ratio: auto !important;
+    object-fit: cover;
   }
 }

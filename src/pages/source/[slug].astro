@@ -11,6 +11,8 @@ import BuyingOptionsTable from '../../components/BuyingOptionsTable.astro';
 import { sourcingPages } from '../../data/sourcingPages.js';
 import { products } from '../../data/products.js';
 import { getByTags } from '../../data/testimonials.js';
+import { Image } from 'astro:assets';
+import { resolveImage, responsiveWidths } from '../../lib/optimizedImages';
 
 export async function getStaticPaths() {
   return sourcingPages.map(page => ({
@@ -21,6 +23,8 @@ export async function getStaticPaths() {
 
 const { page } = Astro.props;
 const siteUrl = 'https://eriusourcing.com';
+const heroImg = resolveImage(page.image);
+const heroWidths = heroImg ? responsiveWidths(heroImg, [480, 800, 1100, 1400]) : [];
 
 // Build-time review stamp, surfaces a freshness signal to readers and matches
 // the dateModified value emitted in the Service JSON-LD below.
@@ -105,8 +109,13 @@ const pageSchemas = [
       { href: '/why-direct/', label: 'Why factory-direct →', variant: 'secondary' }
     ]}
     lastReviewed={new Date().toISOString().split('T')[0]}
+    focus={page.imageFocus}
   >
-    <img slot="media" src={page.image} alt={page.imageAlt} width="1400" height="934" loading="eager" fetchpriority="high" decoding="async" />
+    {heroImg ? (
+      <Image slot="media" src={heroImg} alt={page.imageAlt} widths={heroWidths} sizes="(max-width: 960px) 100vw, 1100px" loading="eager" fetchpriority="high" decoding="async" />
+    ) : (
+      <img slot="media" src={page.image} alt={page.imageAlt} width="1400" height="934" loading="eager" fetchpriority="high" decoding="async" />
+    )}
   </PageHero>
   {page.imageCredit && (
     <div class="container hero-credit"><PhotoCredit id={page.imageCredit} /></div>
@@ -243,7 +252,7 @@ const pageSchemas = [
     </section>
   )}
 
-  <CheckUsStrip />
+  <CheckUsStrip tight />
 
   <!-- FAQ -->
   <section class="section section--alt">
