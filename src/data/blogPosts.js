@@ -2754,7 +2754,7 @@ export const blogPosts = [
 <p>A partner embedded in China, and in a genuine logistics hub like Zhengzhou, can identify reliable factories from real-world performance rather than platform listings; visit and audit suppliers, checking fabrication, welding, powder coating and controls; coordinate multi-factory orders, consolidating racking, conveyors and ancillaries into optimised shipments; and use multimodal routes from Zhengzhou to Europe. Zhengzhou is one of China's top-ten China–Europe Railway Express departure points, with rail reaching European terminals in roughly 12–18 days against 30–40 by sea, faster than ocean freight and far cheaper than air. This is the role Ériu Sourcing plays for European 3PLs and warehouse operators.</p>
 
 <figure class="article-figure">
-  <img src="/images/zhengzhou-hsr-station.webp" alt="Zhengzhou rail hub, multimodal China–Europe routing for warehouse equipment shipments" loading="lazy" width="1280" height="720">
+  <img src="/images/zhengzhou-east-railway-station-west-facade.webp" alt="The west facade of Zhengzhou East Railway Station, the high-speed rail hub in Zhengzhou, Henan" loading="lazy" width="1280" height="720">
   <figcaption>Zhengzhou is one of China's top-ten China–Europe Railway Express departure points, rail reaches European terminals in about 12–18 days versus 30–40 by sea.</figcaption>
 </figure>
 
