@@ -740,7 +740,7 @@ export const sourcingPages = [
       <h3>Refractory and kiln systems: a specialist line worth getting right</h3>
       <p>A wrong refractory specification gets expensive fast. High-alumina brick, castables, ceramic fibre and kiln furniture must match the operating temperature, atmosphere and thermal cycling of your furnace or kiln. The Xinmi refractory belt serves steel, glass, cement and ceramics plants around the world, and many producers hold their own export licences. We verify grade, alumina content and test data at the factory against your furnace brief before anything loads.</p>
       <figure style="margin:1.75rem 0">
-        <img src="/images/refractory-bricks-kiln-lining-china.webp" alt="High-alumina refractory bricks being installed to line an industrial kiln, with stacked refractory products in the workshop" width="1280" height="720" loading="lazy" style="width:100%;height:auto;display:block;border-radius:8px" />
+        <img src="/images/refractory-brick-furnace-relining-workers.webp" alt="Two workers in protective clothing relining a round furnace with refractory brick" width="1600" height="1099" loading="lazy" style="width:100%;height:auto;display:block;border-radius:8px" />
         <figcaption style="font-size:0.8125rem;color:#5f676d;font-style:italic;padding-top:0.5rem;line-height:1.5">High-alumina brick and castables from the Xinmi refractory belt. Grade and test data are verified against your furnace or kiln brief before shipment.</figcaption>
       </figure>
       <h3>Start with one focused category</h3>
@@ -923,8 +923,10 @@ export const sourcingPages = [
     minOrder: 'Per machine or per line, from a single CNC table to a complete processing plant',
     minOrderShort: 'Per machine / line',
     leadTime: '8–16 wks',
-    image: '/images/henan-metal-fabrication-machinery-factory-export.webp',
-    imageAlt: 'Henan metal-fabrication machinery factory, CNC cutting tables, press brakes and rolling machines assembled and crated for export',
+    image: '/images/cnc-plasma-cutting-table-gantry-workshop.webp',
+    imageAlt: 'A CNC plasma cutting table at work in a fabrication workshop, the gantry torch cutting steel plate with a bright arc',
+    imageFocus: '55% 55%',
+    imageCredit: 'cnc-plasma-cutting-table',
     contentBody: `
       <p>We focus on four equipment families where Chinese factories already export at scale and often offer OEM/ODM work: metal fabrication and forming, dust extraction and filtration, grain and food milling, and drying, grinding and process equipment. An SME can realistically buy these direct, as long as someone competent filters the suppliers, audits the factory, and checks the machine and its documents before it ships.</p>
       <h3>Why source industrial equipment from China</h3>
