@@ -39,9 +39,9 @@ const lastReviewed = new Date().toLocaleDateString('en-IE', {
 const categoryProducts = products.filter(p => p.categoryFullSlug === page.slug);
 
 const caseStudyMap: Record<string, { anchor: string; label: string }> = {
-  'electronics-from-china': { anchor: 'electronics', label: 'Electronics Retail case study' },
+  'electronics-from-china': { anchor: 'electronics-retail', label: 'Electronics Retail case study' },
   'construction-materials-from-china': { anchor: 'construction', label: 'Construction & Materials case study' },
-  'hospitality-fitout-from-china': { anchor: 'hospitality', label: 'Hospitality Fit-Out case study' },
+  'hospitality-fitout-from-china': { anchor: 'hotel-fitout', label: 'Hospitality Fit-Out case study' },
 };
 const caseStudy = caseStudyMap[page.slug] ?? null;
 
@@ -243,7 +243,7 @@ const pageSchemas = [
         <div class="case-callout">
           <div class="case-callout-body">
             <span class="section-eyebrow">See it in practice</span>
-            <h2>How an Irish business sourced {page.eyebrow.toLowerCase()} direct from China</h2>
+            <h2>A real {page.eyebrow.toLowerCase()} order from China, start to finish</h2>
             <p>Read the {caseStudy.label} to see the actual savings, lead times, and compliance process on a real order.</p>
           </div>
           <a href={`/case-studies/#${caseStudy.anchor}`} class="btn btn--secondary">Read the case study →</a>

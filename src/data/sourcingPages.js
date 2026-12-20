@@ -242,7 +242,7 @@ export const sourcingPages = [
     faq: [
       {
         q: "How much can hotels save sourcing fit-out directly from China?",
-        a: "A full hotel bedroom furniture package sourced direct from Foshan typically lands at 40–45% of the cost quoted by local trade furniture suppliers for comparable specification. A documented case study shows a hotel chain completing a full fit-out at 45% below Irish wholesale cost.",
+        a: "A full hotel bedroom furniture package sourced direct from Foshan typically lands at 40–45% of the cost quoted by local trade furniture suppliers for comparable specification. A documented case study shows an Irish hotel group completing a full fit-out at 45% below the best Irish wholesale quote.",
       },
       {
         q: "Can you manage a complete hotel fit-out sourcing project from China?",
@@ -1051,7 +1051,7 @@ export const sourcingPages = [
       'Inserts, labels and sleeves',
     ],
     stats: [
-      { figure: '5%', label: 'EU and Irish duty on glass jars' },
+      { figure: '5%', label: 'EU duty on glass jars' },
       { figure: '49%', label: "of Australia's imported glass jars and bottles come from China" },
       { figure: '18 yrs', label: 'China factory experience' },
       { figure: '€3k–€10k', label: 'Typical order' },
