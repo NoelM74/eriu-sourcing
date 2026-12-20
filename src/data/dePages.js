@@ -235,8 +235,8 @@ export const dePages = [
     eyebrow: 'Stromspeicher für Installateure und Händler in Deutschland und Österreich',
     h1: 'Heimspeicher direkt ab Werk, mit Zertifikaten, die Ihr Netzbetreiber akzeptiert.',
     sub: 'LiFePO4-Speicher und Hybridwechselrichter aus dem Batteriecluster Huizhou, Shenzhen und Dongguan. Wir prüfen Netzanschluss-, Batterie- und Gefahrgutunterlagen, bevor etwas versendet wird. Wir liefern, Sie installieren.',
-    image: '/images/home-battery-storage-lifepo4-production-line-china.webp',
-    imageAlt: 'Wandmontierte Heimspeicher auf einer Produktions- und Prüflinie in einer Batteriefabrik in Guangdong',
+    image: '/images/battery-cell-production-machines.webp',
+    imageAlt: 'Automatisierte Produktionsanlagen in einer Batteriefabrik in Shenzhen',
     cta: 'Installateurpreise anfragen',
     trust: [
       { num: 'LiFePO4', label: 'Zellhersteller und -qualität dokumentiert' },
@@ -256,8 +256,8 @@ export const dePages = [
         'Lithiumbatterien sind Gefahrgut und brauchen für jede Sendung die richtigen Papiere.',
       ],
       after: 'Ein Speicher, der nicht angeschlossen, versichert oder legal versendet werden kann, ist für einen Installateur wertlos. Deshalb prüfen wir vor der Restzahlung.',
-      image: '/images/portable-power-station-qc-inspection-shenzhen.webp',
-      imageAlt: 'Prüfer testet ein Batteriegerät unter Last auf einem Prüftisch in Shenzhen',
+      image: '/images/portable-power-station-assembly-line.webp',
+      imageAlt: 'Montage von Powerstations an einer Produktionslinie in Shenzhen',
     },
     lines: [
       { href: '/de/balkonkraftwerk-grosshandel-china/', h: 'Balkonkraftwerke', p: 'Steckersolar-Sets, Module und Mikrowechselrichter ab Werk.' },
