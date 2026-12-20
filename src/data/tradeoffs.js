@@ -75,6 +75,11 @@ export function tradeoffsFor(product) {
       title: 'You need the supplier to install it',
       text: 'We supply and ship. Your own contractor installs.',
     });
+  } else if (c === 'packaging') {
+    items.push({
+      title: 'You sell mainly into Great Britain',
+      text: 'Great Britain charges provisional anti-dumping duty of up to 52.97% on certain glass containers from China. If your jars are caught by it, a UK or non-Chinese supplier may work out cheaper, and we will tell you so.',
+    });
   } else if (c === 'cutting-tools') {
     items.push({
       title: 'You only use a few blades a month',

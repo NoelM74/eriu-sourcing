@@ -1023,4 +1023,55 @@ export const sourcingPages = [
       },
     ],
   },
+  {
+    slug: 'packaging-from-china',
+    title: 'Packaging & Glass Jars from China, Factory Direct | Ériu',
+    description: 'Glass candle and cosmetic jars, printed boxes and custom packaging bought direct from Chinese factories, checked before they ship and quoted landed at your door.',
+    h1: 'Jars, boxes and packaging from the factory, at the price your supplier pays',
+    eyebrow: 'Packaging',
+    categoryAnchor: 'packaging',
+    intro: 'You pay for packaging on every unit you sell, so every cent on the jar or the box comes straight off your margin. We buy glass jars, printed boxes and custom packaging from the factories that make them, check them before they ship and quote the cost landed at your door.',
+    hub: 'Xuzhou (Jiangsu) • Dongguan and Shenzhen (Guangdong)',
+    hubDetail: 'Glass jars and bottles come from Xuzhou in Jiangsu, about 90 minutes from Zhengzhou East by high-speed train. Printed retail boxes, mailer boxes and rigid gift boxes come from printers in Dongguan and Shenzhen, close to our Shenzhen office, where packaging can be delivered to your product factory and packed before inspection.',
+    keyProducts: [
+      'Glass candle jars and tumblers, in your colour and finish',
+      'Cosmetic cream and balm jars with lids',
+      'Apothecary, hexagon and storage jars',
+      'Printed retail boxes, mailer boxes and rigid gift boxes',
+      'Inserts, labels and sleeves',
+    ],
+    stats: [
+      { figure: '5%', label: 'EU and Irish duty on glass jars' },
+      { figure: '49%', label: "of Australia's imported glass jars and bottles come from China" },
+      { figure: '18 yrs', label: 'China factory experience' },
+      { figure: '€3k–€10k', label: 'Typical order' },
+    ],
+    ceNote: 'Packaging carries no CE marking, but what goes in it may have rules of its own. For glass jars we check the glass for cracks, chips and bubbles, test lid fit and drop-test packed cartons. For cosmetic and food jars we request the factory\'s material information and food-contact declarations. For Great Britain we check glass containers against the provisional anti-dumping duty before quoting. For printed boxes, the EU and UK packaging rules are checked before print.',
+    image: '/images/glass-candle-jars-lit-candles.webp',
+    imageAlt: 'Dozens of lit candles burning in clear glass jars and bottles, the kind of glass candle vessel bought wholesale from jar factories',
+    imageCredit: 'candles-in-bottles',
+    contentBody: `
+      <p>Packaging is a line on every unit you sell. A candle maker buying jars in boxes of six, or a brand buying printed boxes from a local reseller, pays a margin on top of a margin before the product is even filled. Buying from the factory removes those layers, as long as the order reaches the factory's minimum.</p>
+      <p>Two products lead this category. <a href="/source/packaging/glass-candle-jars-cosmetic-jars-wholesale-china/">Glass candle and cosmetic jars</a> from Xuzhou, where duty is 5% into Ireland and the EU and nothing into Australia, and <a href="/source/custom-packaging-printing-china-ireland/">custom printed packaging</a> from Dongguan and Shenzhen, which can be delivered straight to your product factory so goods ship already boxed.</p>
+      <p>Glass is heavy and breakable, so the packing spec, the inspection and the freight matter as much as the unit price. We agree all three before production and quote the landed cost per unit for your market.</p>
+    `,
+    faq: [
+      {
+        q: 'What packaging can you source from China?',
+        a: 'Glass candle and cosmetic jars, apothecary and storage jars, and lids from Xuzhou, plus printed retail boxes, mailer boxes, rigid gift boxes, inserts, labels and sleeves from Dongguan and Shenzhen. Tell us what you use now and how many a year, and we will price it from the factory.',
+      },
+      {
+        q: 'What is the minimum order for packaging?',
+        a: 'Factories set their own minimums per design. For glass jars, listings run from about 2,000 to 20,000 jars per design. Typical Ériu orders are €3,000 to €10,000. We get the minimum confirmed in writing before you pay for samples.',
+      },
+      {
+        q: 'What duty applies to glass jars from China?',
+        a: 'Glass jars used as containers pay 5% into Ireland and the EU with no anti-dumping duty, and nothing into Australia. Great Britain charges a provisional anti-dumping duty of up to 52.97% on certain glass containers from China, so we check whether your jar is in scope before quoting.',
+      },
+      {
+        q: 'Can the packaging go straight to my product factory?',
+        a: 'Yes. Printed boxes made in Dongguan or Shenzhen can be delivered to the factory making your product, packed there and inspected as finished goods, so everything ships together.',
+      },
+    ],
+  },
 ];

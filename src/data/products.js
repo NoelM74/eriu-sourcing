@@ -3430,4 +3430,98 @@ export const products = [
     image: '/images/private-label-makeup-brushes-walnut-handles-factory.webp',
     imageAlt: 'Eleven makeup brushes with walnut handles and synthetic fibre heads, powder, blush and contour shapes, made at a brush factory in China for private-label brands',
   },
+  {
+    slug: 'glass-candle-jars-cosmetic-jars-wholesale-china',
+    categorySlug: 'packaging',
+    categoryFullSlug: 'packaging-from-china',
+    categoryLabel: 'Packaging',
+    global: true,
+    marketLinks: [],
+    complianceStat: { figure: '5%', label: 'EU and Irish duty on glass jars, with no anti-dumping duty' },
+    title: 'Glass Candle Jars & Cosmetic Jars Wholesale, Factory Direct | Ériu',
+    description: 'Glass candle jars, cosmetic jars and diffuser bottles by the pallet from Xuzhou factories. Your colour, finish, logo and lids, checked for cracks and fit before they ship.',
+    h1: 'Glass candle and cosmetic jars by the pallet, at factory prices instead of supply-shop prices',
+    shortName: 'Glass candle and cosmetic jars',
+    intro: "If you make candles, diffusers or skincare, the jar is one of your biggest costs after the fill. UK candle-supply shops sell empty jars at about £0.66 to £3.65 each ex VAT, in boxes of four or six. Factories in Xuzhou, Jiangsu list plain jars from about US$0.10 to US$0.80 each, depending on size, finish and how many you order. We buy there by the pallet or the container, in your colour and finish, with your logo and lids, and every batch is checked for cracks and lid fit before it is packed for the journey.",
+    region: 'Xuzhou, Jiangsu Province',
+    regionShort: 'Xuzhou, Jiangsu',
+    regionContext: "Xuzhou, in the north of Jiangsu, has a dense cluster of glass bottle and jar makers selling mainly for export: Xuzhou Degao Glassware, for one, reports that 90% to 94% of its output is exported. Xuzhou makers list candle jars, apothecary and hexagon jars, cosmetic jars and perfume bottles among their products. Xuzhou East is about 90 minutes from Zhengzhou East by high-speed train, so our team can visit, sample and inspect in person.",
+    keyBuyers: [
+      'Candle makers and home-fragrance brands moving from boxes of six to pallets',
+      'Skincare and cosmetics brands buying cream and balm jars',
+      'Reed diffuser and room-spray brands',
+      'Gift box and subscription companies',
+      'Wholesalers and shops selling candle-making supplies',
+    ],
+    specifications: [
+      { label: 'Jar types', value: 'Candle tumblers and vessels, apothecary and hexagon jars, cosmetic cream and balm jars, diffuser bottles' },
+      { label: 'Glass and finish', value: 'Clear or amber glass; spray-coloured, frosted, matte or electroplated finishes; colour matched to your reference on a sample' },
+      { label: 'Branding', value: 'Screen print, decal or hot-stamp logo; embossed logos and custom shapes need a new mould, quoted separately' },
+      { label: 'Lids and closures', value: 'Metal, bamboo, wood or glass lids; cosmetic jars with inner liners; lids sampled with the jar so the fit is checked' },
+      { label: 'Approval', value: 'Paid samples approved before production; capacity, weight, colour and finish agreed in writing so reorders match' },
+      { label: 'Orders', value: 'Factory listings set minimums of about 2,000 to 20,000 jars per design; typical Ériu orders are €3,000 to €10,000' },
+    ],
+    compliance: [
+      'No CE marking applies to empty glass jars. Your finished candle, diffuser or cosmetic must meet the rules for that product.',
+      'EU General Product Safety Regulation (EU) 2023/988 for Ireland and the EU; UK product safety rules for Great Britain; Australian Consumer Law for Australia',
+      'Candles: the European candle fire-safety standards include checks that the container does not crack or break in use, so burn-test the jar with your own wax and wick before a full order',
+      'Cosmetics: the safety report under the EU Cosmetics Regulation (EC) No 1223/2009, and the UK equivalent, must cover the packaging material; we request the factory\'s material information for your report',
+      'Food jars: food-contact rules under Regulation (EC) No 1935/2004, including a declaration of compliance for lids and seals',
+      'Great Britain: provisional anti-dumping duty on certain glass containers from China; we check whether your jar is in scope before quoting',
+      'At inspection: cracks, chips, bubbles and stones in the glass, rim finish, lid fit, colour match, capacity and carton drop test',
+    ],
+    pricingContext: "Jars are priced by capacity, glass weight, colour and finish, decoration, lids and quantity, so we quote per design after samples. As a guide to the gap: a simple hexagon jar lists at about US$0.08 to US$0.13 from a Xuzhou exporter on a 20,000-jar minimum, and other Xuzhou jars at about US$0.22 to US$0.80 on 2,000-jar minimums, while UK candle-supply shops charge about £0.66 to £3.65 per jar ex VAT. Glass is heavy and breakable, so packing and freight are a bigger share of the landed cost than for most products. Duty on glass jars is 5% into Ireland and the EU with no anti-dumping duty, and nothing into Australia. Jars classed as decorative glassware pay more (11% EU, 10% UK, 5% Australia), so we confirm the tariff code on your exact jar. We quote the landed cost per jar for your market, including freight, duty and VAT or GST, before you commit.",
+    leadTime: 'Production time quoted per order (custom colours and new moulds take longer than stock shapes), then 4–5 weeks sea freight',
+    leadTimeShort: '49%',
+    leadTimeLabel: "of Australia's imported glass jars and bottles come from China",
+    logistics: 'Glass jars travel by sea, packed in partitioned cartons or on layer pads, with pallets stretch-wrapped and corner-protected. We agree the packing spec with the factory before production, drop-test a master carton at inspection and photograph the load before the container is sealed. Lids can be packed separately or fitted, and travel in the same shipment as the jars.',
+    faq: [
+      {
+        q: 'What import duty applies to glass candle jars from China?',
+        a: 'Glass jars used as containers are classed under HS 7010. Into Ireland and the rest of the EU the duty is 5%, with no anti-dumping duty. Into Australia they are free of duty. Into Great Britain the normal duty is 0%, but a provisional anti-dumping duty of up to 52.97% has applied to certain glass containers from China since 9 September 2026. Jars classed as decorative glassware (HS 7013) pay 11% into the EU, 10% into the UK and 5% into Australia. We confirm the code on your exact jar before quoting. (UK Trade Tariff and Australian Border Force tariff, checked December 2026.)',
+      },
+      {
+        q: 'Can you supply glass jars to the UK?',
+        a: 'We can, but check the numbers first. Great Britain charges provisional anti-dumping duty on certain glass containers from China, up to 52.97% for exporters without their own rate. Goods outside the measure\'s description are excluded, so whether your jar is caught depends on its exact type and use. We get that confirmed before we quote, and if the duty applies we tell you plainly whether factory-direct still makes sense.',
+      },
+      {
+        q: 'What is the minimum order for custom candle jars?',
+        a: 'Each factory sets its own minimum per design. Listings for Xuzhou jars run from about 2,000 jars for stock shapes to 20,000 for the cheapest simple jars, and custom colours or new moulds can need more. We get the minimum confirmed in writing before you pay for samples. Typical Ériu orders are €3,000 to €10,000. If your volume is below the factory minimum, we tell you up front.',
+      },
+      {
+        q: 'Can I get jars in my own colour, with my logo?',
+        a: 'Yes. Factories spray-colour, frost and electroplate jars and apply logos by screen print, decal or hot stamping, and colour is matched to your reference on a paid sample. An embossed logo or a new jar shape needs its own mould, which adds cost and time, so we quote it separately. The approved sample and the written spec are what later orders are checked against.',
+      },
+      {
+        q: 'How do you stop the jars arriving broken?',
+        a: 'Breakage is decided before the jars leave the factory. We agree the packing spec in advance (partitions or layer pads, carton strength, pallet wrap), check the glass for cracks, chips and bubbles at inspection, drop-test a packed master carton and photograph the load before the container is sealed. If a batch fails inspection it is held at the factory and not loaded.',
+      },
+      {
+        q: 'Are the jars safe for candles and cosmetics?',
+        a: 'The jar is part of your product, so test it as one. For candles, burn-test the sample jar with your own wax, wick and fill level before the full order, because the European candle fire-safety standards include checks that the container does not crack. For cosmetics, your safety report needs information on the packaging material, which we request from the factory. For food, lids and seals need a food-contact declaration of compliance.',
+      },
+    ],
+    contentBody: `
+      <h2>Why the jar is where your margin goes</h2>
+      <p>China supplied 16% of the UK's imported glass bottles and jars in 2025 (USD 80.2 million, up 39% since 2022), 49% of Australia's (USD 53.6 million) and 2% of Ireland's (USD 5.2 million), where imports from China have grown 89% since 2022 (<a href="https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=372&partnerCode=156,0&period=2025&cmdCode=701090&flowCode=M" rel="noopener" target="_blank">UN Comtrade, HS 7010 90</a>). Small and mid-sized candle and skincare brands mostly buy through supply shops, in boxes of four or six, at supply-shop prices. Buying by the pallet from the factory changes that, as long as your volume reaches the factory minimum.</p>
+      <h2>What sets the price of your jar</h2>
+      <ul style="margin:0 0 1.25rem">
+        <li><strong>Size and glass weight.</strong> Heavier, thicker glass costs more to make and to ship.</li>
+        <li><strong>Colour and finish.</strong> Clear glass is cheapest; spray colour, frosting and electroplating add a step each.</li>
+        <li><strong>Decoration.</strong> A printed or decal logo adds a little per jar; an embossed logo needs a mould.</li>
+        <li><strong>Lids.</strong> Metal, bamboo or glass lids are often made elsewhere and priced separately.</li>
+        <li><strong>Quantity.</strong> The cheapest listed prices come with the biggest minimums.</li>
+        <li><strong>Packing and freight.</strong> Glass is heavy and fragile, so the packing spec matters as much as the unit price.</li>
+      </ul>
+      <h2>Where the duty works, and where it doesn't</h2>
+      <p>Glass jars are one of the products where the three markets split. Ireland pays 5% with no anti-dumping duty and Australia pays nothing, while Great Britain has charged a provisional anti-dumping duty of up to 52.97% on certain glass containers from China since 9 September 2026 (<a href="https://www.trade-tariff.service.gov.uk/commodities/7010909100" rel="noopener" target="_blank">UK Trade Tariff</a>; <a href="https://www.gov.uk/government/publications/trade-remedies-notices-certain-glass-containers-originating-from-china" rel="noopener" target="_blank">UK trade remedies notices</a>). If you sell into Great Britain, we check your jar against the measure before we quote.</p>
+      <h2>Get a jar quote you can compare with your invoice</h2>
+      <p>Send us a photo or the spec of the jar you buy now, how many you use a year and the price you pay. We'll come back with the factory price, the minimum order, and the landed cost per jar for your market, so you can compare it line by line with your current invoice.</p>
+    `,
+    image: '/images/glass-candle-jars-lit-candles.webp',
+    imageAlt: 'Dozens of lit candles burning in clear glass jars and bottles, the kind of glass candle vessel bought wholesale from jar factories',
+    imageWidth: 1400,
+    imageHeight: 934,
+    imageCredit: 'candles-in-bottles',
+  },
 ];
