@@ -222,8 +222,10 @@ export const sourcingPages = [
     minOrder: "€15,000–€40,000 for full room packages",
     minOrderShort: "€15k–€40k",
     leadTime: "10–14 wks",
-    image: "/images/hospitality-fitout-lobby.webp",
-    imageAlt: "Hotel lobby fit-out sourced direct from China, furniture, lighting and ceramics for hospitality projects",
+    image: "/images/hotel-lobby-marble-floor-lounge-beijing.webp",
+    imageAlt: "A hotel lobby in Beijing with a polished marble floor, columns, a circular ceiling and a lounge seating area",
+    imageFocus: "28% 45%",
+    imageCredit: "hotel-lobby-beijing",
     contentBody: `
       <p>Hotels, restaurants, bars and serviced apartments are among the biggest buyers of furniture, lighting and ceramics in any market. Most of that spend goes to fit-out contractors who source the products from China through their own supply chains, at full contractor margin.</p>
       <p>The alternative is direct procurement: hospitality operators buying their FF&E (furniture, fixtures and equipment) straight from Foshan and Zhongshan, without the contractor's China sourcing margin. Hotel groups operating at scale in Germany, France and the Netherlands already do this as standard for larger refurbishments.</p>
@@ -481,8 +483,10 @@ export const sourcingPages = [
     minOrder: '€2,500 single unit to €40,000+ multi-unit operator orders',
     minOrderShort: '€2.5k+',
     leadTime: '4–7 wks',
-    image: '/images/zhengzhou-henan-commercial-bounce-house-inflatable-factory.webp',
-    imageAlt: 'Commercial inflatables factory floor in the Zhengzhou-Xinxiang Henan corridor, bounce houses and inflatable structures',
+    image: '/images/commercial-inflatable-slide-bouncy-castles-village-fair.webp',
+    imageAlt: 'A giant inflatable rooster slide and bouncy castles at a village fair in Abridge, Essex: commercial-grade inflatables of the type event-hire firms buy',
+    imageFocus: '42% 45%',
+    imageCredit: 'abridge-inflatable-slide',
     contentBody: `
       <p>Commercial inflatables are not a Guangdong industry. The PVC tarpaulin supply, hot-air welding and heavy-duty sewing skills sit in central China, in the Henan corridor between Zhengzhou and Xinxiang. This cluster is the main production base for commercial bounce houses, obstacle courses, sealed-air water-park systems and advertising inflatables. They go to event-hire businesses, holiday parks, schools and outdoor leisure operators around the world.</p>
       <p>Most buyers source commercial inflatables in one of three ways: (a) local fabricators, many of whom buy PVC, components or finished units from Henan themselves; (b) online trading companies, who add 20–40% to Henan factory prices; (c) factory-direct sourcing, which is what Ériu arranges.</p>
@@ -660,8 +664,10 @@ export const sourcingPages = [
     minOrder: 'Single pod from ~€6,000 ex-factory; 3-pod cluster ~€45,000–€80,000 landed',
     minOrderShort: '€6k+/pod',
     leadTime: '12–20 wks',
-    image: '/images/glamping-factory-china.webp',
-    imageAlt: 'Chinese factory assembling glamping pods and container cabins for export, with quality-control checks on the production floor',
+    image: '/images/glamping-pods-timber-shingle-roof-campsite.webp',
+    imageAlt: 'Two timber glamping pods with dark shingle roofs on a grass pitch at Silverburn Park campsite',
+    imageFocus: '64% 60%',
+    imageCredit: 'silverburn-glamping-pods',
     contentBody: `
       <p>Cabins and pods are the units guests book first. They work in rain and cold, they look good in photos, and they can earn all year. The problem is cost. Buying a comparable unit from a local prefab supplier is expensive, and traditional builds take far longer. Factory-direct supply from China changes the maths.</p>
       <h3>Types of units: packages, not boxes</h3>
@@ -720,8 +726,10 @@ export const sourcingPages = [
     minOrder: 'Sandwich panels by the container; block plants & precast lines from ~US$65,000',
     minOrderShort: 'FCL / US$65k+',
     leadTime: '8–16 wks',
-    image: '/images/henan-sandwich-panel-factory-export.webp',
-    imageAlt: 'Henan sandwich panel production line making PU and rockwool panels for export in an ISO-certified factory',
+    image: '/images/pu-roof-sandwich-panels-stacked-factory-floor.webp',
+    imageAlt: 'A stack of finished PU-core roof sandwich panels with trapezoidal ribs on a factory floor, the product a panel line turns out',
+    imageFocus: '40% 55%',
+    imageCredit: 'roof-sandwich-panels-stack',
     contentBody: `
       <p>Chinese factories already export these products at scale, on established lines with the certificates to match. The opportunity is simple: buy the panel, or the line that makes the panel, at the factory gate, with our team on the ground checking the build and the paperwork before it ships.</p>
       <h3>Why source these systems from Henan and central China</h3>

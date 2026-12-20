@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
+import PhotoCredit from '../../components/parts/PhotoCredit.astro';
 import CtaSection from '../../components/CtaSection.astro';
 import ZhengzhouNav from '../../components/ZhengzhouNav.astro';
 
@@ -114,10 +115,11 @@ const modes = [
         </div>
         <div class="split-media">
           <img
-            src="/images/zhengzhou-cgo-air-cargo-hub-apron.webp"
-            alt="Freighter aircraft and cargo handling on the apron at Zhengzhou Xinzheng International Airport (CGO), central China's Tier-1 air-cargo hub"
-            width="600" height="450" loading="lazy"
+            src="/images/zhengzhou-cgo-airport-cargo-terminal-freighter.webp"
+            alt="A China Central Longhao Airlines Boeing 737 freighter parked in front of the North Cargo Zone international cargo terminal at Zhengzhou Xinzheng International Airport (CGO)"
+            width="1280" height="853" loading="lazy" style="--img-focus:38% 55%"
           />
+          <PhotoCredit id="zhengzhou-cgo-cargo-terminal" />
         </div>
       </div>
     </div>
