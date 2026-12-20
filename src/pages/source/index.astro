@@ -4,6 +4,19 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import TestimonialsSection from '../../components/TestimonialsSection.astro';
 import { getByTags } from '../../data/testimonials.js';
 import { sourcingPages } from '../../data/sourcingPages.js';
+import { catalogue } from '../../data/catalogue.js';
+
+// Fail the build if a standalone page under /source/ is missing from the catalogue.
+{
+  const listed = new Set(catalogue.flatMap(g => g.sections.flatMap(sec => [sec.href, ...sec.items.map(i => i.href)])));
+  const files = Object.keys(import.meta.glob(['./*.astro', './*/*.astro']));
+  for (const f of files) {
+    if (f.includes('[') || f === './index.astro') continue;
+    const href = '/source/' + f.slice(2).replace(/\.astro$/, '').replace(/(^|\/)index$/, '') + '/';
+    const clean = href.replace(/\/\/$/, '/');
+    if (!listed.has(clean)) throw new Error(`Add ${clean} to src/data/catalogue.js so it appears in the Products menu and the full list`);
+  }
+}
 const sourceQuotes = getByTags(['general']);
 
 const title = "Source Products Direct from China, Every Category | Ériu";
@@ -114,11 +127,42 @@ const categoryIcons = {
     </div>
   </section>
 
+  <!-- FULL CATALOGUE: generated from src/data/catalogue.js, so every page is listed -->
+  <section id="all-products" class="section catalogue">
+    <div class="container">
+      <div class="grid-header">
+        <span class="section-eyebrow">Every product we source</span>
+        <h2>Find your product, see the landed price, ask for a quote</h2>
+        <p class="catalogue-intro">Every product page on the site, in one list. Each page shows the factory price against the local trade price, lead times and what to check before you order. Not listed? We source to order: <a href="/contact/">send us the spec</a>.</p>
+      </div>
+      <nav class="catalogue-jump" aria-label="Product groups">
+        {catalogue.map(g => <a href={`#${g.id}`}>{g.label}</a>)}
+      </nav>
+      {catalogue.map(group => (
+        <div class="catalogue-group" id={group.id}>
+          <h3 class="catalogue-group-title">{group.label}</h3>
+          <div class="catalogue-sections">
+            {group.sections.map(sec => (
+              <div class:list={['catalogue-section', { 'catalogue-section--wide': sec.items.length > 8 }]}>
+                <h4><a href={sec.href}>{sec.label} <span aria-hidden="true">→</span></a></h4>
+                {sec.items.length > 0 && (
+                  <ul role="list">
+                    {sec.items.map(item => <li><a href={item.href}>{item.label}</a></li>)}
+                  </ul>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
   <!-- CATEGORY GRID -->
   <section id="categories" class="section section--alt">
     <div class="container">
       <div class="grid-header">
-        <span class="section-eyebrow">All categories</span>
+        <span class="section-eyebrow">Browse by category</span>
         <h2>Choose a category to see factory hubs, products, lead times, and typical pricing</h2>
       </div>
       <div class="category-grid">
@@ -688,4 +732,21 @@ const categoryIcons = {
       min-width: 130px;
     }
   }
+  .catalogue-intro { max-width: 62ch; color: var(--color-slate); margin-top: 0.75rem; }
+  .catalogue-intro a, .catalogue a { color: var(--color-navy); }
+  .catalogue-jump { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.5rem 0 2rem; }
+  .catalogue-jump a { font-size: 0.875rem; font-weight: 600; text-decoration: none; padding: 0.45rem 0.9rem; border: 1px solid var(--color-border); border-radius: 999px; background: var(--color-white); color: var(--color-emerald); }
+  .catalogue-jump a:hover { background: var(--color-teal-light); }
+  .catalogue-group { padding: 1.75rem 0; border-top: 1px solid var(--color-border); scroll-margin-top: 90px; }
+  .catalogue-group-title { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.09em; color: var(--color-teal); margin: 0 0 1rem; }
+  .catalogue-sections { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.5rem 2rem; }
+  .catalogue-section h4 { font-size: 1.05rem; margin: 0 0 0.5rem; }
+  .catalogue-section h4 a { text-decoration: none; color: var(--color-navy); }
+  .catalogue-section h4 a:hover { color: var(--color-emerald); }
+  .catalogue-section--wide { grid-column: 1 / -1; }
+  .catalogue-section--wide ul { display: block !important; columns: 4 200px; column-gap: 2rem; }
+  .catalogue-section--wide li { break-inside: avoid; padding: 0.15rem 0; }
+  .catalogue-section ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.3rem; }
+  .catalogue-section li a { font-size: 0.925rem; line-height: 1.45; color: var(--color-slate); text-decoration: none; }
+  .catalogue-section li a:hover { color: var(--color-emerald); text-decoration: underline; }
 </style>
