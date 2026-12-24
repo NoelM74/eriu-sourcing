@@ -95,10 +95,10 @@ export const products = [
       },
       { q: "Do you supply aluminium window profiles outside Ireland?", a: "Yes. We supply and ship to the UK, the rest of the EU, the US, Canada, Australia and the Gulf. The Irish prices on this page are a worked example. Duty, anti-dumping measures and product standards differ by country, so we check the rules and the duty rate for your market and quote the landed cost before you order." },
     ],
-    image: '/images/henan-aluminium-extrusion-press-line.webp',
-    imageAlt: 'Aluminium window profile extrusion run-out table in a Henan factory',
-    imageWidth: 1400,
-    imageHeight: 941,
+    image: '/images/aluminium-extrusion-run-out-table.webp',
+    imageAlt: 'Aluminium extrusion run-out table in a Chinese factory',
+    imageWidth: 910,
+    imageHeight: 607,
   },
 
   {
@@ -162,10 +162,10 @@ export const products = [
       },
       { q: "Do you supply porcelain floor tiles outside Ireland?", a: "Yes. We supply and ship to the UK, the rest of the EU, the US, Canada, Australia and the Gulf. The Irish prices on this page are a worked example. Duty, anti-dumping measures and product standards differ by country, so we check the rules and the duty rate for your market and quote the landed cost before you order." },
     ],
-    image: '/images/foshan-porcelain-tile-kiln-production.webp',
-    imageAlt: 'Foshan porcelain tile production line with KEDA roller kiln and KUKA palletising robot',
-    imageWidth: 1400,
-    imageHeight: 934,
+    image: '/images/porcelain-tile-roller-kilns.webp',
+    imageAlt: 'Long roller kilns in a Chinese porcelain tile factory',
+    imageWidth: 1751,
+    imageHeight: 1168,
   },
 
   {
@@ -245,10 +245,10 @@ export const products = [
       },
       { q: "Do you supply PIR sandwich panels outside Ireland?", a: "Yes. We supply and ship to the UK, the rest of the EU, the US, Canada, Australia and the Gulf. The Irish prices on this page are a worked example. Duty, anti-dumping measures and product standards differ by country, so we check the rules and the duty rate for your market and quote the landed cost before you order." },
     ],
-    image: '/images/jiangsu-pir-sandwich-panel-continuous-line.webp',
-    imageAlt: 'PIR sandwich panel continuous double-belt production line in Jiangsu',
-    imageWidth: 1400,
-    imageHeight: 934,
+    image: '/images/insulated-panel-line-steel-coils.webp',
+    imageAlt: 'Insulated sandwich panel line with steel coils in a Chinese factory',
+    imageWidth: 1407,
+    imageHeight: 937,
   },
 
   {
@@ -386,10 +386,10 @@ export const products = [
       },
       { q: "Do you supply sanitaryware outside Ireland?", a: "Yes. We supply and ship to the UK, the rest of the EU, the US, Canada, Australia and the Gulf. The Irish prices on this page are a worked example. Duty, anti-dumping measures and product standards differ by country, so we check the rules and the duty rate for your market and quote the landed cost before you order." },
     ],
-    image: '/images/foshan-sanitaryware-vitreous-china-glazing-line.webp',
-    imageAlt: 'Foshan vitreous china sanitaryware glazing line with kiln entry',
-    imageWidth: 1400,
-    imageHeight: 932,
+    image: '/images/ceramic-toilets-factory-floor.webp',
+    imageAlt: 'Ceramic toilets being finished on the floor of a Chinese sanitaryware factory',
+    imageWidth: 1244,
+    imageHeight: 933,
   },
 
   {
@@ -1154,10 +1154,10 @@ export const products = [
       },
       { q: "Do you supply diamond cutting tools outside Ireland?", a: "Yes. We supply and ship to the UK, the rest of the EU, the US, Canada, Australia and the Gulf. The Irish prices on this page are a worked example. Duty, anti-dumping measures and product standards differ by country, so we check the rules and the duty rate for your market and quote the landed cost before you order." },
     ],
-    image: '/images/xuchang-zhecheng-henan-lab-grown-diamond-cutting-tool-saw-blade.webp',
-    imageAlt: 'Diamond cutting tool inspection, Zhecheng-Xuchang Henan superhard-materials cluster, China\'s lab-grown diamond capital',
+    image: '/images/diamond-tool-press-machines.webp',
+    imageAlt: 'Operator at a row of presses in a Chinese diamond tool factory',
     imageWidth: 1920,
-    imageHeight: 1280,
+    imageHeight: 1080,
   },
 
   // ── CONSTRUCTION NICHES, WPC fencing, decorative wall panels, flooring ──
@@ -1225,10 +1225,10 @@ export const products = [
       },
       { q: "Do you supply WPC composite fencing outside Ireland?", a: "Yes. We supply and ship to the UK, the rest of the EU, the US, Canada, Australia and the Gulf. The Irish prices on this page are a worked example. Duty, anti-dumping measures and product standards differ by country, so we check the rules and the duty rate for your market and quote the landed cost before you order." },
     ],
-    image: '/images/henan-wpc-composite-fencing-extrusion-co-extrusion-line.webp',
-    imageAlt: 'WPC composite fencing extrusion line, inland-China premium-spec capped WPC cluster',
+    image: '/images/wpc-boards-sanding-line.webp',
+    imageAlt: 'Stacks of dark composite boards beside sanding machines in a Chinese WPC factory',
     imageWidth: 1920,
-    imageHeight: 1280,
+    imageHeight: 1282,
   },
 
   {
@@ -2509,10 +2509,10 @@ export const products = [
       },
     ],
     contentBody: '<p>Screens are usually the biggest line on a phone shop\'s parts bill, so the grade you fit matters more than any other buying decision. If you are weighing up in-cell against OLED, read our guide to <a href="/blog/phone-screen-grades-incell-hard-oled-soft-oled-explained/">phone screen grades, explained for repair shops</a>.</p><p>Most shops order screens together with batteries, small parts and accessories on one consolidated shipment. See how that works on our <a href="/source/phone-repair-parts-supplier-ireland/">phone repair parts service for Irish shops</a>.</p>',
-    image: '/images/shenzhen-phone-screen-qc-testing-replacement-oled.webp',
-    imageAlt: 'Inspector in Shenzhen testing a replacement phone screen on a test fixture, with rows of screens in anti-static trays waiting for checking',
-    imageWidth: 1216,
-    imageHeight: 832,
+    image: '/images/phone-screen-assembly-line.webp',
+    imageAlt: 'Workers in blue clean suits assembling and checking phone screens in a Chinese factory',
+    imageWidth: 1047,
+    imageHeight: 669,
   },
 
   {
@@ -2569,10 +2569,10 @@ export const products = [
         a: 'If your business is the importer that places batteries on the Irish market, producer obligations under the EU Battery Regulation and Irish rules apply, usually met by registering and joining a compliance scheme. We flag this at quote stage so you can set it up before the first shipment lands.',
       },
     ],
-    image: '/images/phone-replacement-battery-capacity-testing-shenzhen.webp',
-    imageAlt: 'Replacement phone batteries on a multi-channel capacity testing rack in Shenzhen, checked before shipment to Ireland',
-    imageWidth: 1216,
-    imageHeight: 832,
+    image: '/images/lithium-battery-test-racks.webp',
+    imageAlt: 'Racks of lithium battery cells on test, with red indicator lights, in a Chinese battery factory',
+    imageWidth: 1417,
+    imageHeight: 805,
   },
 
   {
@@ -2624,10 +2624,10 @@ export const products = [
         a: 'Yes, and that is how most shops order them. Combining small parts with screens and batteries in one consolidated shipment keeps the freight cost per part low.',
       },
     ],
-    image: '/images/phone-repair-spare-parts-charging-ports-cameras-trays.webp',
-    imageAlt: 'Phone repair spare parts sorted in clear trays: charging-port flexes, camera modules, speakers and a replacement glass panel',
-    imageWidth: 1216,
-    imageHeight: 832,
+    image: '/images/phone-parts-stockroom-bins.webp',
+    imageAlt: 'Staff picking phone parts from labelled blue bins in a Chinese stockroom',
+    imageWidth: 900,
+    imageHeight: 600,
   },
 
   {
@@ -2802,10 +2802,10 @@ export const products = [
         a: 'Many Shenzhen cameras share chipsets and housings but differ in sensor, stabilisation and battery quality. We collect samples from shortlisted factories and compare them side by side on footage, battery life and app before you place an order.',
       },
     ],
-    image: '/images/action-camera-body-camera-inspection-shenzhen.webp',
-    imageAlt: 'Inspector checking action cameras and a waterproof housing on an inspection bench in a Shenzhen electronics factory',
-    imageWidth: 1216,
-    imageHeight: 832,
+    image: '/images/small-electronics-assembly-benches.webp',
+    imageAlt: 'Workers assembling and checking small electronic devices at benches in a Shenzhen factory',
+    imageWidth: 1707,
+    imageHeight: 1280,
   },
 
   {
@@ -2865,10 +2865,10 @@ export const products = [
       },
     ],
     contentBody: '<p>Grades only describe how a phone looks. Before you buy refurbished stock in volume, read our guide to <a href="/blog/buying-refurbished-phones-wholesale-grades-imei-vat-ireland/">buying refurbished phones wholesale: grades, IMEI checks and VAT</a>, including the VAT point that catches importers out.</p><p>Refurbished phones can ship on the same order as screens, batteries, accessories and gadgets. See our <a href="/source/phone-repair-parts-supplier-ireland/">phone shop supply service</a>.</p>',
-    image: '/images/shenzhen-refurbished-phone-grading-testing-centre.webp',
-    imageAlt: 'Technicians grading and testing refurbished smartphones at benches in a Shenzhen refurbishment centre',
-    imageWidth: 1216,
-    imageHeight: 832,
+    image: '/images/phone-workshop-bench-handling.webp',
+    imageAlt: 'Worker in gloves handling smartphones at a bench in a Chinese phone factory',
+    imageWidth: 900,
+    imageHeight: 600,
   },
 
   {
@@ -3310,10 +3310,10 @@ export const products = [
         a: 'From a few sets per model, consolidated with the rest of your fit-out. Production typically takes 5–7 weeks, and we confirm the carrier schedule to your port in your quote, along with the exact MOQ against your terrace plan.',
       },
     ],
-    image: '/images/foshan-outdoor-garden-furniture-display-showroom.webp',
-    imageAlt: 'Outdoor furniture display showroom in Foshan, factory-direct commercial terrace furniture',
-    imageWidth: 1402,
-    imageHeight: 1122,
+    image: '/images/outdoor-furniture-showroom-parasols.webp',
+    imageAlt: 'Outdoor tables, chairs and parasols in a Foshan furniture showroom',
+    imageWidth: 1860,
+    imageHeight: 1125,
   },
   {
     slug: 'human-hair-extensions-wholesale-china',

@@ -76,8 +76,8 @@ export const blogPosts = [
 <p>Document the approved sample with photographs, measurements, and material specifications. This documentation becomes the inspection standard your pre-shipment QC inspector will use on the production run.</p>
 
 <figure class="article-figure">
-  <img src="/images/article-factory-qc-inspection.webp" alt="Quality control inspector in emerald hi-vis vest checking products on Chinese factory production line with clipboard" loading="lazy" width="1280" height="720">
-  <figcaption>Pre-shipment inspection at the factory, while there is still time to correct problems before goods leave China</figcaption>
+  <img src="/images/eriu-team-final-inspection-cartons.webp" alt="An Ériu team member in a green Ériu Sourcing polo with a colleague beside stacked cartons in a warehouse in China" loading="lazy" width="1200" height="896">
+  <figcaption>Final checks before the goods leave China, while there is still time to correct problems</figcaption>
 </figure>
 
 <h2>Pre-shipment QC: what good inspection looks like</h2>
@@ -230,8 +230,8 @@ export const blogPosts = [
 <p>Low MOQ (minimum order quantity) is another indicator, though not definitive. Real factories run production in batches. They need volume to justify a production run setup. Trading companies can offer lower MOQs because they hold stock or aggregate orders across multiple buyers. If a "factory" offers you 50 units of a custom product with a 2-week lead time, the supply chain behind that claim is worth questioning.</p>
 
 <figure class="article-figure">
-  <img src="/images/article-alibaba-trading-company.webp" alt="Chinese trading company office-showroom in Shenzhen, product samples across unrelated categories, sales staff, no production equipment" width="1200" height="630" loading="lazy" />
-  <figcaption>A trading company showroom: product samples across unrelated categories, sales staff, supplier certificates on the wall. No production floor, no workers, no machinery.</figcaption>
+  <img src="/images/product-showroom-mixed-goods.webp" alt="Showroom of a Chinese export company with shelves of mixed gift products" width="935" height="1247" loading="lazy" />
+  <figcaption>A trading company showroom: shelves of unrelated products under one roof. No production floor, no workers, no machinery.</figcaption>
 </figure>
 
 <h2>The real cost of the markup layer</h2>
@@ -603,8 +603,8 @@ export const blogPosts = [
 <p>There is also an IP exposure. If you share your packaging design, brand elements, or market positioning with an ODM factory, that information is accessible to the factory's sales team, who also work with your competitors. An ODM factory that sees strong demand for a particular product configuration from an Irish brand will proactively offer that configuration to other Western buyers.</p>
 
 <figure class="article-figure">
-  <img src="/images/the-odm-showroom-shelf-six-brand.webp" alt="Factory showroom shelf displaying six identical vacuum-insulated water bottles in a row, each with a different brand logo and colour scheme. A shelf label shows a Chinese factory model number. All six brands are selling the same ODM product with different branding applied." loading="lazy" width="1280" height="720">
-  <figcaption>ODM reality: six different brands, one product, one factory model number. The bottles are physically identical, the only difference is the logo and the colour. If your competitor finds the same factory, they are selling the same thing.</figcaption>
+  <img src="/images/drinks-bottle-factory-showroom.webp" alt="Shelves of drinks bottles and flasks in a Chinese factory showroom" loading="lazy" width="1706" height="1279">
+  <figcaption>A drinks bottle factory showroom. With ODM, you choose an existing design from shelves like these and add your logo. If your competitor finds the same factory, they can sell the same thing.</figcaption>
 </figure>
 
 <h2>OEM vs ODM: the decision framework for Irish brands</h2>
@@ -758,8 +758,8 @@ export const blogPosts = [
 <p>Non-compliant goods entering Ireland face enforcement at two stages. Customs at Dublin Port can identify and hold shipments when there is reason to suspect non-compliance, triggered by documentation that does not align, a commodity flag in the customs intelligence system, or a random sampling exercise on a regulated product category. Goods that cannot be cleared by production of compliant documentation can be refused entry, returned to origin at the importer's cost, or destroyed in Ireland at the importer's expense.</p>
 
 <figure class="article-figure">
-  <img src="/images/non-compliant-ce-goods-detained-customs-european-port-ireland.webp" alt="Shipping container held under customs detention at a European port for non-compliant CE goods" loading="lazy" width="1280" height="720">
-  <figcaption>This is what non-compliance looks like at the port. A container detained, goods held, customs officers pulling samples. The cost is not just the inspection, it is storage charges, destruction fees, re-export costs, and the shipment you cannot sell. Every week this container sits here costs money. CE verification at the factory in China costs a fraction of what this costs in Dublin.</figcaption>
+  <img src="/images/container-ship-loading-port.webp" alt="Gantry cranes loading a container ship at a busy container terminal" loading="lazy" width="1023" height="558">
+  <figcaption>Non-compliant goods get stopped at the port. The cost is not just the inspection. It is storage charges, destruction fees, re-export costs and a shipment you cannot sell. Checking CE at the factory in China costs a fraction of that.</figcaption>
 </figure>
 
 <p>Goods that pass customs and reach the Irish market face market surveillance. The Competition and Consumer Protection Commission (CCPC) and sector-specific authorities, the NSAI, the Health and Safety Authority, and others depending on the product category, conduct market surveillance and can order product recalls, prohibit sale, and impose financial penalties on the importer of record.</p>
@@ -773,8 +773,8 @@ export const blogPosts = [
 <p>Verification must happen before goods leave China. Once a container is sealed and a ship has departed, your options reduce to hoping the documentation holds up at customs or managing the consequences of a failed shipment.</p>
 
 <figure class="article-figure">
-  <img src="/images/ce-marking-pre-shipment-inspection-chinese-factory-quality-control.webp" alt="Photorealistic photograph inside a Chinese factory quality control station. A QC inspector in a white lab coat and blue nitrile gloves examines a small white electronics product while holding an EU Declaration of Conformity document. On the stainless steel inspection table: a digital multimeter, magnifying loupe, bound test reports, an open shipping carton with the CE mark visible, and a clipboard with a pre-shipment inspection checklist showing green ticks and yellow highlights. Sealed cartons stacked on a pallet in the blurred background. Fluorescent overhead lighting, 50mm lens, documentary photography style." loading="lazy" width="1280" height="720">
-  <figcaption>CE compliance is verified here, on the factory floor in China, before the container is sealed, or it is not verified at all. A Declaration of Conformity, matching test reports, and a physical product inspection at the source is the only way to know what is inside those cartons before they arrive at Dublin Port.</figcaption>
+  <img src="/images/temperature-humidity-test-chamber.webp" alt="Technician setting a temperature and humidity test chamber in a Chinese electronics factory" loading="lazy" width="1381" height="1371">
+  <figcaption>Testing happens in China, before the container is sealed, or it does not happen at all. A Declaration of Conformity, matching test reports and a physical product inspection tell you what is inside those cartons before they reach Ireland.</figcaption>
 </figure>
 
 <p>Verification covers four things.</p>
@@ -823,8 +823,8 @@ export const blogPosts = [
 
 <p>Ériu Sourcing has been working with Irish businesses on China-sourced goods and CE compliance since 2007. We carry out CE documentation reviews at source, pre-shipment inspections with compliance documentation coverage, and factory audits that include quality management and CE evidence verification. If you are ordering CE-regulated goods from China and are not certain the documentation you have received will clear Irish customs, <a href="/contact/">get in touch before the container is sealed</a>.</p>`,
     excerpt: 'Self-declared CE is not the same as verified CE. Most Irish importers find this out at the worst possible time, at customs, or after a product recall. Here is what CE compliance actually requires for China-sourced goods.',
-    image: '/images/ce-marking-pre-shipment-inspection-chinese-factory-quality-control.webp',
-    imageAlt: 'QC inspector verifying CE compliance documents at a Chinese factory pre-shipment inspection',
+    image: '/images/temperature-humidity-test-chamber.webp',
+    imageAlt: 'Technician setting a temperature and humidity test chamber in a Chinese electronics factory',
     images: [
       {
         src: '/images/ce-mark-vs-china-export-mark-visual-comparison-irish-importers.webp',
@@ -832,14 +832,14 @@ export const blogPosts = [
         caption: 'The difference is millimetres, and it is worth thousands. The EU CE mark on the left means the product has been assessed against EU safety directives. The China Export mark on the right means absolutely nothing. If the letters on your product are touching, you do not have CE compliance. You have a label.',
       },
       {
-        src: '/images/ce-marking-pre-shipment-inspection-chinese-factory-quality-control.webp',
-        alt: 'QC inspector checking CE compliance documentation and product at Chinese factory inspection station',
-        caption: 'CE compliance is verified here, on the factory floor in China, before the container is sealed, or it is not verified at all. A Declaration of Conformity, matching test reports, and a physical product inspection at the source is the only way to know what is inside those cartons before they arrive at Dublin Port.',
+        src: '/images/temperature-humidity-test-chamber.webp',
+        alt: 'Technician setting a temperature and humidity test chamber in a Chinese electronics factory',
+        caption: 'Testing happens in China, before the container is sealed, or it does not happen at all. A Declaration of Conformity, matching test reports and a physical product inspection tell you what is inside those cartons before they reach Ireland.',
       },
       {
-        src: '/images/non-compliant-ce-goods-detained-customs-european-port-ireland.webp',
-        alt: 'Shipping container detained at European port customs for non-compliant imported goods',
-        caption: 'This is what non-compliance looks like at the port. A container detained, goods held, customs officers pulling samples. The cost is not just the inspection, it is storage charges, destruction fees, re-export costs, and the shipment you cannot sell. Every week this container sits here costs money. CE verification at the factory in China costs a fraction of what this costs in Dublin.',
+        src: '/images/container-ship-loading-port.webp',
+        alt: 'Gantry cranes loading a container ship at a busy container terminal',
+        caption: 'Non-compliant goods get stopped at the port. The cost is not just the inspection. It is storage charges, destruction fees, re-export costs and a shipment you cannot sell. Checking CE at the factory in China costs a fraction of that.',
       },
     ],
     sections: [
@@ -1085,8 +1085,8 @@ export const blogPosts = [
     publishDate: '2026-06-03',
     draft: false,
     excerpt: 'A sourcing agent is not a middleman who just forwards emails. Done right, they are your eyes on the factory floor, negotiating prices, verifying suppliers, inspecting goods, and managing freight before you ever see the product. Here is what you should actually expect.',
-    image: '/images/sourcing-expert-factory-visit.webp',
-    imageAlt: 'Sourcing agent visiting Chinese factory, what an agent actually does for Irish importers',
+    image: '/images/eriu-team-meeting-noel-murphy.webp',
+    imageAlt: 'Noel Murphy and the Ériu team at a meeting table in the China office',
     body: `<p>"Sourcing agent" is one of the most abused terms in international trade. It is claimed by genuine on-the-ground operators with offices, staff and factory relationships in China, and by people with a laptop, a Gmail address and an Alibaba account who simply forward your enquiry to a supplier and add a margin.</p>
 
 <p>The difference matters, because you are trusting this person with your deposit, your specification and your delivery date. This guide explains what a real China sourcing agent actually does for an Irish business, what it should cost, and how to tell the operators from the middlemen before you commit.</p>
@@ -1123,7 +1123,7 @@ export const blogPosts = [
 <p>This is the single most valuable thing a sourcing agent does, and the step amateur middlemen skip. Before the balance is paid and the goods are loaded, an inspector physically checks the production run against your specification, dimensions, materials, function, finish, packaging and quantity, and produces a report with photographs.</p>
 
 <figure class="article-figure">
-  <img src="/images/pre-shipment-qc-inspector-chinese-factory-product-check-ireland.webp" alt="Inspector conducting a pre-shipment quality control check on a production run at a Chinese factory, with checklist and product samples" loading="lazy" width="1280" height="720">
+  <img src="/images/parts-measured-with-dial-caliper.webp" alt="Inspector measuring small metal parts with a dial caliper in a Chinese factory" loading="lazy" width="1500" height="1500">
   <figcaption>Pre-shipment inspection is the buyer's insurance policy. It happens after production but before the balance is paid and the container is sealed, the only point at which problems are still cheap to fix.</figcaption>
 </figure>
 
@@ -1465,8 +1465,8 @@ export const blogPosts = [
 <p>L/Cs are bulletproof security, but they are expensive, administratively exhausting, and generally ignored by Chinese factories for orders under $100,000. For an Irish SME importing €30,000 of goods, the bank fees and setup time make an L/C economically unviable. Stick to 30/70 T/T with rigid pre-shipment inspections.</p>
 
 <figure class="article-figure">
-  <img src="/images/eur-usd-cny-currency-exchange-rate-dashboard-irish-importer-fx-risk.webp" alt="Photorealistic close-up of a curved ultrawide monitor displaying a dark-mode foreign exchange dashboard" loading="lazy" width="1280" height="720">
-  <figcaption>The exchange rate your Irish bank quotes you is not the exchange rate. EUR/USD moved 3.4 percent in the last three weeks of this chart, on a €50,000 payment, that is €1,700 gained or lost depending on your timing. This section of the article shows you how to stop treating FX as a fixed cost and start managing it as a variable you can control.</figcaption>
+  <img src="/images/eur-usd-cny-currency-exchange-rate-dashboard-irish-importer-fx-risk.webp" alt="Illustration of a currency dashboard on a monitor" loading="lazy" width="1280" height="720">
+  <figcaption>The exchange rate your Irish bank quotes you is not the exchange rate. If EUR/USD moves 3.4 percent, that is €1,700 gained or lost on a €50,000 payment, depending on your timing. This section of the article shows you how to stop treating FX as a fixed cost and start managing it as a variable you can control.</figcaption>
 </figure>
 
 <h2>The Hidden Cost of High Street Banks</h2>
@@ -1531,8 +1531,8 @@ export const blogPosts = [
     publishDate: '2026-01-20',
     draft: false,
     excerpt: 'Getting goods manufactured in China is only half the battle. Navigating the post-Brexit logistics landscape, understanding EORI requirements, and clearing Dublin customs determines whether your products arrive on time or get stuck in a warehouse. Here is the 2026 reality.',
-    image: '/images/dublin-port-container-ship-arrival-gantry-crane-customs-freight-ireland.webp',
-    imageAlt: 'Cargo container ship arriving at Dublin Port under grey skies',
+    image: '/images/container-ship-gantry-cranes.webp',
+    imageAlt: 'A container ship berthed under gantry cranes at a container port',
     body: `<p>The logistics of moving a shipping container from Shenzhen to Dublin shifted permanently following Brexit. For decades, the default route involved transshipping through massive UK ports like Felixstowe or Southampton, running the goods across the UK on trucks, and ferrying them across the Irish Sea via the "landbridge."</p>
 
 <p>Today, moving goods bound for the Republic of Ireland through the UK customs jurisdiction is a bureaucratic liability. Irish importers now overwhelmingly bypass the UK, relying on direct maritime routes originating from continental European hubs like Rotterdam, Antwerp, or Le Havre, sailing directly into Dublin, Cork, or Rosslare.</p>
@@ -1638,8 +1638,8 @@ export const blogPosts = [
     publishDate: '2026-05-14',
     draft: false,
     excerpt: 'Your container will be sealed in Shenzhen in three weeks. When it opens in Dublin, will the goods match what you ordered? Pre-shipment inspection is the only moment you can catch defects before you own them. Here is exactly how it works.',
-    image: '/images/pre-shipment-qc-inspector-chinese-factory-product-check-ireland.webp',
-    imageAlt: 'Photorealistic medium close-up of a Chinese QC inspector in a white shirt and cotton inspection gloves examining a small white electronics product held at eye level inside a clean factory. His brow is furrowed in concentration as he studies the product surface. In his other hand a clipboard shows a pre-shipment inspection checklist with green ticks and red X marks.',
+    image: '/images/parts-measured-with-dial-caliper.webp',
+    imageAlt: 'Inspector measuring small metal parts with a dial caliper in a Chinese factory',
     sections: [
       'Why pre-shipment inspection is non-negotiable for Irish importers',
       'What is AQL sampling and how does it work?',
@@ -1665,8 +1665,8 @@ export const blogPosts = [
 <p>Third-party pre-shipment inspection removes that conflict entirely. An inspector from outside the factory, representing your interests alone, checks the finished goods against your written specification before shipment is authorised. The factory knows that inspection is coming. That knowledge alone changes production behaviour.</p>
 
 <figure class="article-figure">
-  <img src="/images/pre-shipment-qc-inspector-chinese-factory-product-check-ireland.webp" alt="Photorealistic medium close-up of a Chinese QC inspector in a white shirt and cotton inspection gloves examining a small white electronics product held at eye level inside a clean factory. His brow is furrowed in concentration as he studies the product surface. Behind him, a production line of seated workers in pale blue smocks assembles products under magnifying work lamps." loading="lazy" width="1280" height="720">
-  <figcaption>This is what stands between your purchase order and your container being sealed. A QC inspector, on the factory floor, product in hand, checking every specification line on your checklist. The red marks on that clipboard are the defects he has found. This is the inspection that happens before your goods ship, or does not happen, and you find the defects in Dublin.</figcaption>
+  <img src="/images/parts-measured-with-dial-caliper.webp" alt="Inspector measuring small metal parts with a dial caliper in a Chinese factory" loading="lazy" width="1500" height="1500">
+  <figcaption>Parts being measured against the specification. This check happens before your goods ship, or it does not happen and you find the defects in Dublin.</figcaption>
 </figure>
 
 <h2>What Is AQL Sampling?</h2>
@@ -1686,8 +1686,8 @@ export const blogPosts = [
 <p><strong>Minor defects</strong> are imperfections that would not typically cause a return but deviate from specification. Slight variations in finish, minor packaging inconsistencies, small cosmetic deviations within agreed tolerances. These are tracked and counted, but the AQL threshold is more lenient.</p>
 
 <figure class="article-figure">
-  <img src="/images/aql-inspection-defect-report-chinese-factory-failed-goods-ireland.webp" alt="Overhead flat-lay photograph of a pre-shipment inspection report stamped FAILED in bright red ink on a brushed stainless steel inspection table. The report shows a defect log table listing surface scratches, colour mismatch, assembly gaps, and a missing screw, with 14 major defects in red and 23 minor defects in amber." loading="lazy" width="1280" height="720">
-  <figcaption>A failed pre-shipment inspection. 14 major defects in a sample of 200 units, surface scratches, colour variance, assembly gaps, missing hardware. AQL 2.5 says this batch does not ship. Without this inspection, those 5,000 units would be in a container on their way to Dublin, and you would find the defects when you opened the boxes in your warehouse. The inspection costs a few hundred Euro. The defective shipment costs your entire order.</figcaption>
+  <img src="/images/optical-measuring-machine-inspection.webp" alt="Inspector checking a part on an optical measuring machine in a Chinese factory" loading="lazy" width="1500" height="1500">
+  <figcaption>An example: on a 5,000-unit order, the inspector samples 200 units and finds 14 major defects. At AQL 2.5 that batch does not ship. The inspection costs a few hundred euro. A defective shipment can cost you the whole order.</figcaption>
 </figure>
 
 <h2>What a QC Inspector Actually Checks</h2>
@@ -1721,8 +1721,8 @@ export const blogPosts = [
 <p>A failed inspection triggers one of three responses depending on the severity of the failure, the relationship with the factory, and your timeline.</p>
 
 <figure class="article-figure">
-  <img src="/images/rejected-goods-chinese-factory-rework-before-shipment-qc-failed.webp" alt="Photorealistic wide shot of a factory hold area inside a Chinese manufacturing facility. A rectangular zone on the grey concrete floor is marked with bold yellow-and-black hazard tape, containing approximately 35 stacked brown cartons, each bearing a large red tag reading QC HOLD DO NOT SHIP. A factory supervisor writes on a clipboard outside the tape." loading="lazy" width="1280" height="720">
-  <figcaption>The hold area. Every carton in this zone has been pulled from the shipment after a failed pre-shipment inspection. The red tags say "do not ship" in two languages. The supervisor is documenting each carton for rework tracking. Without a QC inspector who triggered this hold, these cartons would already be in a sealed container heading for the port.</figcaption>
+  <img src="/images/export-cartons-stacked-loading-door.webp" alt="Cartons stacked beside the loading doors of a warehouse in China" loading="lazy" width="1920" height="1281">
+  <figcaption>If an order fails inspection, the cartons stay in the warehouse until the faults are fixed and the goods are checked again. Without an inspection, they would already be in a sealed container on the way to the port.</figcaption>
 </figure>
 
 <p><strong>Rework:</strong> The most common outcome for Major defects that are correctable. Defective units are repaired at the factory. A reinspection is then conducted (at additional cost) to verify the rework meets standard. Under correct payment terms (30% deposit, 70% on inspection pass), you do not release the balance until the reinspection passes.</p>
@@ -1774,8 +1774,8 @@ export const blogPosts = [
     publishDate: '2026-06-06',
     draft: false,
     excerpt: 'You found a factory on Alibaba with good prices and fast replies. Now what? Before you wire a deposit, you need to know whether you are talking to a manufacturer, a trading company, or a scammer. Here is the five-layer framework Irish importers use to verify Chinese suppliers before placing an order.',
-    image: '/images/irish-buyer-chinese-factory-manager-supplier-vetting-meeting.webp',
-    imageAlt: 'Photorealistic medium-wide shot inside a modern Chinese factory sample showroom. A European buyer in his 40s in a light blue Oxford shirt and visitor lanyard holds a white product sample, pointing at a detail while speaking to a Chinese factory manager in his late 40s in a dark navy blazer.',
+    image: '/images/noel-murphy-factory-floor-dongguan.webp',
+    imageAlt: 'Noel Murphy with a factory owner and a project manager on a busy production floor in Dongguan',
     sections: [
       'Why supplier vetting matters more than price',
       'The 5-layer verification framework for Irish importers',
@@ -1802,8 +1802,8 @@ export const blogPosts = [
 <p>Vetting costs time, typically two to four weeks for a full verification. That time is the cheapest insurance you will ever buy against a five-figure loss on your first import order.</p>
 
 <figure class="article-figure">
-  <img src="/images/irish-buyer-chinese-factory-manager-supplier-vetting-meeting.webp" alt="Photorealistic medium-wide shot inside a modern Chinese factory sample showroom. A European buyer in his 40s in a light blue Oxford shirt and visitor lanyard holds a white product sample, pointing at a detail while speaking to a Chinese factory manager in his late 40s in a dark navy blazer and company badge, who leans in studying the product while holding a printed specification sheet." loading="lazy" width="1280" height="720">
-  <figcaption>Supplier vetting starts here, face to face, in the factory's own showroom, with the production floor visible through the glass behind you. The product is in your hand. The specification sheet is in theirs. The factory that made both is ten metres away. This is what "verified" actually looks like, and it is the visit that separates a real manufacturing partner from a trading company with a nice website.</figcaption>
+  <img src="/images/noel-murphy-factory-floor-dongguan.webp" alt="Noel Murphy with a factory owner and a project manager on a busy production floor in Dongguan" loading="lazy" width="1600" height="893">
+  <figcaption>Supplier vetting starts on the factory floor, face to face with the people who run it. A visit is what separates a real manufacturing partner from a trading company with a nice website.</figcaption>
 </figure>
 
 <h2>The 5-Layer Verification Framework</h2>
@@ -1815,8 +1815,8 @@ export const blogPosts = [
 <p><strong>Layer 2: Document verification.</strong> Request the Business Licence (营业执照), Export Licence, relevant product certification (CE certificates, ISO 9001, BSCI audit report), and a sample commercial invoice showing bank account details. Critically, cross-reference the Business Licence registration number through China's State Administration for Market Regulation (SAMR) free public database at gsxt.gov.cn. This confirms the company legally exists, its registration status, legal representative, and, critically, its business scope, which tells you whether you are talking to a manufacturer or a trader.</p>
 
 <figure class="article-figure">
-  <img src="/images/chinese-business-licence-samr-registration-supplier-verification-ireland.webp" alt="Photorealistic close-up of an official Chinese business registration document on a clean desk. The document has a red official stamp visible, Chinese text, the 18-digit unified social credit code, and a gold government seal. A laptop screen beside it shows the SAMR business registration verification website." loading="lazy" width="1280" height="720">
-  <figcaption>The document that tells you whether your supplier is a manufacturer or a trading company. The 营业执照, business licence, shows the company name, registration number, legal representative, and critically, the 经营范围 (business scope). If the scope says 生产制造 (production and manufacturing), you are talking to a factory. If it says 贸易 or 销售 (trade or sales), you are talking to a middleman. The GSXT database on the laptop confirms whether the physical document in front of you is genuine. This check takes ten minutes and costs nothing.</figcaption>
+  <img src="/images/chinese-business-licence-samr-registration-supplier-verification-ireland.webp" alt="Illustration of a Chinese business licence beside a laptop" loading="lazy" width="1280" height="720">
+  <figcaption>The document that tells you whether your supplier is a manufacturer or a trading company. The 营业执照, business licence, shows the company name, registration number, legal representative, and critically, the 经营范围 (business scope). If the scope says 生产制造 (production and manufacturing), you are talking to a factory. If it says 贸易 or 销售 (trade or sales), you are talking to a middleman. The GSXT database confirms whether the document you were sent is genuine. This check takes ten minutes and costs nothing.</figcaption>
 </figure>
 
 <p><strong>Layer 3: Live video call factory tour.</strong> Request a live WeChat or WhatsApp video call factory tour. Minimum 20 minutes. Ask to see: the production floor where your specific product would be made, raw material storage, the QC inspection area, and the warehouse. Ask them to show you machinery nameplates (model, year, capacity). Ask them to show you a product currently in production, preferably similar to your category. A legitimate factory does this without hesitation. A trading company will make excuses, use pre-recorded footage, or claim the factory is "too busy."</p>
@@ -1826,8 +1826,8 @@ export const blogPosts = [
 <p><strong>Layer 5: Physical factory audit.</strong> For orders above €50,000, or suppliers intended as long-term manufacturing partners, an independent factory audit (Sedex, BSCI, SGS) is strongly recommended. An audit verifies production capacity, machine inventory, labour force size, financial stability, environmental and social compliance, and sub-contracting practices. Factories that sub-contract your production to third parties without disclosure are a serious quality and compliance risk.</p>
 
 <figure class="article-figure">
-  <img src="/images/factory-audit-inspector-chinese-manufacturer-production-floor-check.webp" alt="Photorealistic wide-angle shot of a Chinese factory production floor. A third-party auditor in a white polo, white hard hat, and blue lanyard ID badge stands beside a large CNC machine, studying its manufacturer data plate while holding a clipboard audit checklist. A factory production supervisor in a dark blue uniform stands behind with hands clasped, observing." loading="lazy" width="1280" height="720">
-  <figcaption>A factory audit in progress. The auditor is verifying the machine specification plate against the factory's claimed production capabilities, model, serial number, year, capacity. The production line behind them is running, this is not a staged visit, it is a check of what the factory can actually do. If the machine data does not match what the factory claimed in their qualification documents, that discrepancy goes on the audit report.</figcaption>
+  <img src="/images/cnc-machining-hall-china.webp" alt="CNC machining hall in a Chinese factory" loading="lazy" width="1705" height="1137">
+  <figcaption>The machines are the first thing to check in an audit. Compare what is on the floor with what the factory claimed: model, serial number, year and capacity. Any gap goes on the audit report.</figcaption>
 </figure>
 
 <h2>The 7 Red Flags That End a Supplier Relationship</h2>
@@ -2367,8 +2367,8 @@ export const blogPosts = [
 <p>Reputable Chinese charger manufacturers can provide test reports from recognised labs, EU Declarations of Conformity, and quality-system certificates (ISO 9001, ISO 14001). Your responsibility is to confirm these documents are genuine, current, and applicable to the exact models you are buying, and to ensure installation complies with local electrical codes and grid-connection approval. A "CE certificate" issued by a Chinese third party is not the same as a manufacturer's EU Declaration of Conformity referencing the correct harmonised standards.</p>
 
 <figure class="article-figure">
-  <img src="/images/ev-charger-ce-iec-compliance-test-report.webp" alt="EV charger rating plate showing the CE mark and IEC 61851 rating beside an EVSE third-party test report" loading="lazy" width="1280" height="720">
-  <figcaption>What real compliance looks like: a charger rating plate citing CE and IEC 61851, alongside a third-party EVSE test report. We verify this at the factory, and confirm it matches the exact model you are buying.</figcaption>
+  <img src="/images/ev-charging-connector-testing.webp" alt="Gloved workers plugging EV charging connectors into test sockets in a Chinese factory" loading="lazy" width="900" height="600">
+  <figcaption>EV charging connectors on test in a Chinese factory. Ask for the CE and IEC 61851 test reports, and confirm they match the exact model you are buying.</figcaption>
 </figure>
 
 <h2>How to select a reliable EV charger supplier in China</h2>
@@ -2406,8 +2406,8 @@ export const blogPosts = [
 <p>This is exactly where Ériu Sourcing operates: we sit inside China's NEV ecosystem, including Zhengzhou's new-energy-vehicle industrial parks and major battery investment, and act as your bridge to European projects.</p>
 
 <figure class="article-figure">
-  <img src="/images/zhengzhou-nev-ev-charger-industrial-park.webp" alt="Zhengzhou New Energy Industrial Park charging-pile manufacturing base in China, with DC chargers staged in the export shipping area" loading="lazy" width="1280" height="720">
-  <figcaption>Inside Zhengzhou's new-energy-vehicle ecosystem: a charging-pile (充电桩) smart-manufacturing base, with finished DC chargers staged in the export shipping area. This is the cluster Ériu Sourcing works from.</figcaption>
+  <img src="/images/dc-ev-chargers-factory-line.webp" alt="Finished DC EV chargers lined up in a Chinese factory" loading="lazy" width="900" height="600">
+  <figcaption>Finished DC chargers lined up in a Chinese factory, ready for packing.</figcaption>
 </figure>
 
 <h2>Common mistakes to avoid when importing EV chargers</h2>
@@ -2542,8 +2542,8 @@ export const blogPosts = [
 <p>The risks are real, though: quality variation between factories, gaps in documentation (especially structural and energy performance), and logistics complexity with potential damage in transit. This is where a China-based sourcing partner with a permanent presence in Zhengzhou, and experience in logistics, QC, and EU imports, becomes critical. A structured approach typically involves defining your unit types, sizes, and performance requirements; shortlisting and auditing suitable export-experienced factories; coordinating design, samples, and technical documentation; carrying out in-person inspections before shipment; and managing inland transport, export, and import logistics.</p>
 
 <figure class="article-figure">
-  <img src="/images/glamping-qc-inspection.webp" alt="Inspector checking a glamping cabin door and finish before export at a Chinese factory, with units crated for shipment" loading="lazy" width="1280" height="720">
-  <figcaption>Inside the Chinese modular cluster: pre-shipment inspection of a finished cabin, structure, fit-out, and finish signed off before units are crated and loaded for Europe.</figcaption>
+  <img src="/images/prefab-cabin-wall-assembly.webp" alt="Worker fitting out the wall of a prefab cabin in a Chinese factory" loading="lazy" width="900" height="600">
+  <figcaption>A prefab cabin wall being fitted out in a Chinese factory. Structure, fit-out and finish should be checked before units are packed and loaded for Europe.</figcaption>
 </figure>
 
 <h2>Next steps: linking your glamping plans to real numbers</h2>
@@ -2645,8 +2645,8 @@ export const blogPosts = [
 <p>Good vetting is concrete. Check export history and markets, many Henan suppliers list exports to Europe and North America, which signals experience with higher standards. Review quality systems and certifications: ISO 9001/14001 and CE/SGS/GOST documentation for panel lines, test reports and conformity for machinery. Insist on factory visits or independent audits to see production lines, QC procedures, and storage first-hand. And demand clear technical documentation, panel datasheets, structural tables, machine manuals, and installation guides. The same credibility checks apply across the cluster, including refractory producers such as Henan Lite that emphasise a full industrial base, standardised production, and independent export licences.</p>
 
 <figure class="article-figure">
-  <img src="/images/sandwich-panel-machine-europe-china-comparison.webp" alt="Europe-versus-China sourcing comparison for sandwich panels and wall-panel machinery, cost summaries, standards and a decision-factors checklist" loading="lazy" width="1280" height="720">
-  <figcaption>The decision that matters: a like-for-like comparison of European versus Chinese options on configuration, throughput, support, and total cost, not headline price.</figcaption>
+  <img src="/images/sandwich-panel-line-steel-coil-feed.webp" alt="Sandwich panel production line fed from a steel coil in a Chinese factory" loading="lazy" width="900" height="600">
+  <figcaption>A sandwich panel line in a Chinese factory. Compare European and Chinese options on configuration, throughput, support and total cost, not headline price.</figcaption>
 </figure>
 
 <h2>Where a Zhengzhou-based sourcing partner helps</h2>
@@ -2741,7 +2741,7 @@ export const blogPosts = [
 <p>The equipment cost advantage versus European or North American systems is commonly cited in the region of 15–25%, but it varies with category, configuration and the steel price, and is partly offset by freight and local installation. The discipline that protects you is comparing total cost of ownership, equipment, freight, installation, power, maintenance and spares, rather than the headline number.</p>
 
 <figure class="article-figure">
-  <img src="/images/warehouse-layout-cost-comparison-europe-china.webp" alt="Side-by-side local-versus-China warehouse layout and cost comparison on a desk, with a Zhengzhou–Europe logistics route map" loading="lazy" width="1280" height="720">
+  <img src="/images/pallet-racking-beams-packed.webp" alt="Orange and blue pallet racking beams wrapped and stacked in a Chinese factory" loading="lazy" width="1516" height="1137">
   <figcaption>Compare like for like on total cost of ownership, equipment, freight, installation, spares and support, not a headline price. Illustrative only; we quote against your real layout.</figcaption>
 </figure>
 
@@ -2827,8 +2827,8 @@ export const blogPosts = [
 <p>For an imported machine this means the engine must be Stage V-approved, with type-approval documentation to prove it. Fitting a random industrial diesel that meets an older regional standard will not pass, and national authorities are increasingly monitoring in-service emissions. Confirm the engine and its paperwork before anything else.</p>
 
 <figure class="article-figure">
-  <img src="/images/construction-machinery-ce-stage-v-compliance-docs.webp" alt="Construction machinery compliance documents, engine data plate with CE marking, EU Declaration of Conformity, Stage V type-approval certificate and operation manual, with an engineer checking the details" loading="lazy" width="1280" height="720">
-  <figcaption>EU compliance is non-negotiable: a CE plate backed by a real Declaration of Conformity, and a Stage V type-approval certificate for the engine, verified against the exact machine, not taken on trust.</figcaption>
+  <img src="/images/mini-excavators-lined-up-factory.webp" alt="Mini excavators lined up in a Chinese factory before shipping" loading="lazy" width="900" height="600">
+  <figcaption>Before machines like these ship to the EU, check the CE plate, the Declaration of Conformity and the engine Stage V type-approval certificate against the exact machine you are buying.</figcaption>
 </figure>
 
 <h2>Common pitfalls when importing machinery from China</h2>
@@ -2844,7 +2844,7 @@ export const blogPosts = [
 <p>For excavators, loaders and concrete equipment, hydraulic and structural integrity is everything. On <strong>hydraulics</strong>, verify the quality of pumps, valves, cylinders, hoses and seals, ensure components are rated for the pressures and cycles typical of European use, and check CE/EN compliance on hose assemblies and fittings where relevant. On <strong>structure</strong>, inspect weld quality (penetration and finish), steel specifications and stress-relief, and look for robust reinforcement at the boom, arm and undercarriage. On <strong>routing</strong>, make sure hoses and cables are shielded against chafing and damage. Some Chinese OEMs run strong QA and partner with recognised hydraulic suppliers; others cut corners, and differentiating between them is the single most valuable thing a buyer (or their agent) can do.</p>
 
 <figure class="article-figure">
-  <img src="/images/china-construction-machinery-sourcing-process-europe.webp" alt="European buyer reviewing a China-versus-Europe OEM comparison and a CE/Stage V/hydraulics checklist at a desk, with hydraulic component samples" loading="lazy" width="1280" height="720">
+  <img src="/images/mini-excavators-factory-hall.webp" alt="Rows of finished mini excavators in a Chinese factory hall" loading="lazy" width="1200" height="675">
   <figcaption>A vetted Chinese machine might land at €40,000–€55,000 against €65,000–€80,000 for a comparable Western OEM, but the honest comparison is total cost of ownership, not the sticker. Illustrative only.</figcaption>
 </figure>
 
@@ -2899,8 +2899,8 @@ export const blogPosts = [
     publishDate: '2026-06-06',
     draft: false,
     excerpt: 'When you are buying a five- or six-figure machine, the biggest risk is not price, it is the wrong supplier. A structured factory audit is the only reliable way to separate a real manufacturer from a trading company or an under-resourced workshop. Here is the playbook for SMEs buying industrial equipment from China.',
-    image: '/images/factory-audit-inspector-chinese-manufacturer-production-floor-check.webp',
-    imageAlt: 'Third-party auditor checking a CNC machine data plate against the factory\'s claimed capabilities on a Chinese production floor',
+    image: '/images/cnc-machining-hall-china.webp',
+    imageAlt: 'CNC machining hall in a Chinese factory',
     body: `<p>The biggest risk in importing industrial equipment from China is not the price, it is choosing the wrong supplier. A machine built in a factory with weak quality systems or shaky finances can cost far more in downtime, scrap and safety problems than you ever saved on the purchase order.</p>
 
 <p>This is a different exercise from vetting a supplier for a one-off product order. With capital equipment you are buying a relationship that has to survive installation, commissioning, spares and years of service. A structured, evidence-based factory audit is the only reliable way to separate a serious manufacturer from a trading company or an under-resourced workshop. This is the playbook we use, written for SMEs buying CNC, forming, dust-extraction or processing equipment. (If you are at the earlier stage of a first general product order, start with our broader <a href="/blog/how-to-vet-chinese-suppliers-factory-audit-verification-ireland/">guide to vetting Chinese suppliers</a>.)</p>
@@ -2939,7 +2939,7 @@ export const blogPosts = [
 <p>For equipment, inspect maintenance and calibration too: maintenance logs for the production machines, and calibration records for the measuring tools (calipers, gauges, levels) that determine whether your machine will actually hold its stated accuracy.</p>
 
 <figure class="article-figure">
-  <img src="/images/pre-shipment-qc-inspector-chinese-factory-product-check-ireland.webp" alt="QC inspector checking a machine and components against specification on the factory floor before shipment" loading="lazy" width="1280" height="720">
+  <img src="/images/parts-measured-with-dial-caliper.webp" alt="Inspector measuring small metal parts with a dial caliper in a Chinese factory" loading="lazy" width="1500" height="1500">
   <figcaption>A quality system you can see running, incoming checks, in-process checkpoints, calibrated instruments, beats any framed certificate on the wall.</figcaption>
 </figure>
 
@@ -3175,8 +3175,8 @@ export const blogPosts = [
 
 <p class="article-note">This article is general guidance, not legal or tax advice. CBAM rules are still being refined, so check the current position with the EPA, Revenue or your customs broker before you rely on it.</p>`,
     excerpt: "CBAM's definitive phase started on 1 January 2026. Which steel and aluminium goods from China are covered, whether the 50-tonne exemption applies to you, how to become an authorised CBAM declarant in Ireland, and what it will cost.",
-    image: '/images/henan-aluminium-extrusion-press-line.webp',
-    imageAlt: 'Aluminium extrusion press line in a Henan factory, CBAM for Irish importers of Chinese steel and aluminium',
+    image: '/images/aluminium-extrusion-run-out-table.webp',
+    imageAlt: 'Aluminium extrusion run-out table in a Chinese factory',
     sections: [
       'What is CBAM?',
       'Which goods from China are covered?',
@@ -3258,7 +3258,7 @@ export const blogPosts = [
 <p>Soft OLED is the grade to offer customers who want the closest thing to the original without paying for a genuine part. It costs more than hard OLED, and quality varies between makers more than the label suggests.</p>
 
 <figure class="article-figure">
-  <img src="/images/shenzhen-phone-screen-qc-testing-replacement-oled.webp" alt="Inspector in Shenzhen testing a replacement phone screen on a test fixture, with trays of screens waiting to be checked" loading="lazy" width="1216" height="832">
+  <img src="/images/phone-screen-assembly-line.webp" alt="Workers in blue clean suits assembling and checking phone screens in a Chinese factory" loading="lazy" width="1047" height="669">
   <figcaption>The only reliable way to know a screen's real grade and condition is to power it up and test it before it ships</figcaption>
 </figure>
 
@@ -3299,8 +3299,8 @@ export const blogPosts = [
 
 <p>Ériu Sourcing does this on the ground in Shenzhen for Irish phone shops: we buy screens by grade, test every one before it is packed, reject failures there, and ship the rest to Ireland with the test record. See our <a href="/source/phone-repair-parts-supplier-ireland/">phone repair parts service for Irish shops</a>, or go straight to <a href="/source/electronics/phone-replacement-screens-china-ireland/">replacement screens</a>.</p>`,
     excerpt: 'In-cell, hard OLED, soft OLED or a genuine pull? What each replacement phone screen grade is, how it performs, what iPhone customers will see, and how repair shops can buy screens without surprises.',
-    image: '/images/shenzhen-phone-screen-qc-testing-replacement-oled.webp',
-    imageAlt: 'Replacement phone screens being tested in Shenzhen before shipment to Irish repair shops',
+    image: '/images/phone-screen-assembly-line.webp',
+    imageAlt: 'Workers in blue clean suits assembling and checking phone screens in a Chinese factory',
     sections: [
       'Why screen grades exist',
       'In-cell LCD: the budget grade',
@@ -3354,8 +3354,8 @@ export const blogPosts = [
 <p>Buying closer to the source cuts those margins out. It also means nobody else has checked the phones for you, so the checks below become your job, or your agent's.</p>
 
 <figure class="article-figure">
-  <img src="/images/shenzhen-refurbished-phone-grading-testing-centre.webp" alt="Technicians grading and testing refurbished smartphones at benches in a Shenzhen refurbishment centre" loading="lazy" width="1216" height="832">
-  <figcaption>Grading and testing happens phone by phone. The grade on the invoice is only as good as the checks behind it.</figcaption>
+  <img src="/images/phone-workshop-bench-handling.webp" alt="Worker in gloves handling smartphones at a bench in a Chinese phone factory" loading="lazy" width="900" height="600">
+  <figcaption>Every phone has to be handled and checked one by one. The grade on the invoice is only as good as the checks behind it.</figcaption>
 </figure>
 
 <h2>What grades A, B and C actually mean</h2>
@@ -3397,8 +3397,8 @@ export const blogPosts = [
 
 <p>We buy graded stock through the Shenzhen and Hong Kong trade against your written grade definitions, check every phone (IMEI, locks, battery health, full function, parts history) before it is packed, reject anything that fails, and ship to Ireland with a per-phone report. See <a href="/source/electronics/refurbished-phones-wholesale-china-ireland/">wholesale refurbished phones</a>, or our full <a href="/source/phone-repair-parts-supplier-ireland/">phone shop supply service</a> for parts, accessories and gadgets on the same order.</p>`,
     excerpt: 'Grades only describe how a phone looks. Here is what to check on every refurbished phone before you buy in bulk (IMEI, locks, battery, function) and the VAT trap on second-hand phones imported from outside the EU.',
-    image: '/images/shenzhen-refurbished-phone-grading-testing-centre.webp',
-    imageAlt: 'Refurbished smartphones being graded and tested in a Shenzhen refurbishment centre',
+    image: '/images/phone-workshop-bench-handling.webp',
+    imageAlt: 'Worker in gloves handling smartphones at a bench in a Chinese phone factory',
     sections: [
       'Where wholesale refurbished phones come from',
       'What grades A, B and C actually mean',
@@ -3744,8 +3744,8 @@ export const blogPosts = [
 <p>Conventional duty on porcelain tile is 5% on top. Chinese tile can still compete in Ireland, particularly large-format and specialist ranges, but only if the factory is on the cooperating list and the invoice declaration is right. Ask any tile factory for its TARIC additional code before you ask for a price.</p>
 
 <figure class="article-figure">
-  <img src="/images/foshan-porcelain-tile-kiln-production.webp" alt="Porcelain tile production line with roller kiln in a Foshan factory" loading="lazy" width="1280" height="853">
-  <figcaption>Foshan porcelain tile: the anti-dumping rate depends on whether the factory is a named or cooperating exporter</figcaption>
+  <img src="/images/porcelain-tile-roller-kilns.webp" alt="Long roller kilns in a Chinese porcelain tile factory" loading="lazy" width="1751" height="1168">
+  <figcaption>Roller kilns in a porcelain tile factory. The anti-dumping rate depends on whether the factory is a named or cooperating exporter</figcaption>
 </figure>
 
 <h2>Aluminium profiles and extrusions: 21.2% to 32.1%</h2>
@@ -3823,8 +3823,8 @@ export const blogPosts = [
 
 <p class="article-note">This article is general guidance, not legal or customs advice. Rates are taken from the regulations named above and were checked against the EU tariff in December 2026. Anti-dumping measures are reviewed and amended, so confirm the current rate in TARIC or with your customs broker before you order.</p>`,
     excerpt: 'Which Chinese building materials carry EU anti-dumping duty, and how much: tiles 13.9% to 69.7%, aluminium profiles 21.2% to 32.1%, steel screws 22.1% to 86.5%, hardwood plywood 43.3% or 86.8%, plus the new 50% out-of-quota steel duty. How to check a product before you order.',
-    image: '/images/henan-aluminium-extrusion-press-line.webp',
-    imageAlt: 'Aluminium extrusion press line in a Chinese factory, EU anti-dumping duties on Chinese building materials for Irish importers',
+    image: '/images/aluminium-extrusion-run-out-table.webp',
+    imageAlt: 'Aluminium extrusion run-out table in a Chinese factory',
     sections: [
       "What anti-dumping duty is, and how it's charged",
       'Ceramic and porcelain tiles: 13.9% to 69.7%',
@@ -3894,7 +3894,7 @@ export const blogPosts = [
 <p>A Declaration of Conformity that cites the wrong directive, or a test report from a laboratory nobody can verify, is one of the most common failure points with imported chargers. Read our guide to <a href="/blog/how-to-source-ev-chargers-from-china-europe-2026/">sourcing EV chargers from China safely</a> for factory checks and quality control.</p>
 
 <figure class="article-figure">
-  <img src="/images/ev-charger-ce-iec-compliance-test-report.webp" alt="EV charger CE and IEC test report reviewed before an order ships from China" loading="lazy" width="1280" height="720">
+  <img src="/images/ev-charging-connector-testing.webp" alt="Gloved workers plugging EV charging connectors into test sockets in a Chinese factory" loading="lazy" width="900" height="600">
   <figcaption>Check the test reports, the standards cited and the directive on the Declaration of Conformity before you pay for production</figcaption>
 </figure>
 
@@ -3949,8 +3949,8 @@ export const blogPosts = [
 
 <p class="article-note">This article is general guidance, not legal or customs advice. Duty rates were checked against the EU tariff in December 2026. Classification, AFIR dates and the SEAI grant terms can change, so confirm them with your customs broker, the SEAI and your notified body before you order.</p>`,
     excerpt: 'Which HS code an EV charger falls under, the EU duty (0% on 8504 40 lines, 2.1% under 8537 10), CE under RED, the cybersecurity rules in force since August 2025, AFIR for public charge points and the SEAI Smart Charger Register for Irish installers.',
-    image: '/images/zhengzhou-nev-ev-charger-industrial-park.webp',
-    imageAlt: 'DC chargers staged for export at a charging-pile manufacturing base in Zhengzhou, importing EV chargers from China',
+    image: '/images/dc-ev-chargers-factory-line.webp',
+    imageAlt: 'Finished DC EV chargers lined up in a Chinese factory',
     sections: [
       'Which HS code is an EV charger?',
       'CE marking: RED, or LVD and EMC?',

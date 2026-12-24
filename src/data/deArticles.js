@@ -10,8 +10,8 @@ export const deArticles = [
     h1: 'Handy-Display-Qualitäten erklärt: In-Cell, Hard OLED, Soft OLED und Originalware',
     eyebrow: 'Ratgeber für Reparaturbetriebe',
     publishDate: '2026-10-11',
-    image: '/images/shenzhen-phone-screen-qc-testing-replacement-oled.webp',
-    imageAlt: 'Ersatz-Displays für Smartphones werden in Shenzhen vor dem Versand getestet',
+    image: '/images/phone-screen-assembly-line.webp',
+    imageAlt: 'Mitarbeiter in blauer Schutzkleidung montieren und prüfen Smartphone-Displays in einer Fabrik in China',
     excerpt: 'Was In-Cell, Hard OLED, Soft OLED und Originalware unterscheidet, was iPhone-Kunden sehen und wie Sie Displays ohne Überraschungen einkaufen.',
     body: `<p class="article-summary"><strong>Kurz gesagt:</strong> In-Cell ist ein LCD mit integrierter Touch-Schicht, die günstigste Qualität, aber dicker und blasser als das originale OLED. Hard OLED ist ein echtes OLED-Panel auf starrem Glasträger, eine gute Mittelklasse. Soft OLED sitzt wie das Original auf einem flexiblen Träger und ist die beste Nachbauqualität. Originalware stammt aus Spendergeräten. Die Bezeichnungen sind zwischen Lieferanten nicht genormt, deshalb sollten Sie vor größeren Bestellungen testen.</p>
 
@@ -102,8 +102,8 @@ export const deArticles = [
     h1: 'Refurbished Smartphones im Großhandel einkaufen: Zustandsnoten, IMEI-Prüfung und Umsatzsteuer',
     eyebrow: 'Ratgeber für Handyläden',
     publishDate: '2026-10-11',
-    image: '/images/shenzhen-refurbished-phone-grading-testing-centre.webp',
-    imageAlt: 'Gebrauchte Smartphones werden in einem Refurbishment-Zentrum in Shenzhen sortiert und getestet',
+    image: '/images/phone-workshop-bench-handling.webp',
+    imageAlt: 'Mitarbeiter mit Handschuhen bearbeitet Smartphones an einer Werkbank in China',
     excerpt: 'Zustandsnoten beschreiben nur die Optik. Was Sie bei jedem Gebrauchtgerät prüfen sollten und warum die Differenzbesteuerung beim Import meist nicht greift.',
     body: `<p class="article-summary"><strong>Kurz gesagt:</strong> Eine Zustandsnote (A, B, C) beschreibt nur die Optik, und jeder Händler definiert sie anders. Vereinbaren Sie vor dem Einkauf schriftliche Definitionen und prüfen Sie jedes Gerät auf IMEI-Sperren, Aktivierungs- und Netzsperren, Akkuzustand und Funktion. Und kalkulieren Sie vorsichtig: Die Differenzbesteuerung nach § 25a UStG setzt eine Lieferung im Gemeinschaftsgebiet voraus und greift bei selbst importierten Geräten aus Drittländern in der Regel nicht.</p>
 
