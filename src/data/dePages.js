@@ -380,7 +380,7 @@ export const dePages = [
     h1: 'IP-Kameras und Rekorder direkt ab Werk, unter Ihrer Marke oder neutral.',
     sub: 'Dome-, Bullet- und PTZ-Kameras, NVRs und PoE-Switches aus dem Kamera-Cluster in Shenzhen. Wir vergleichen Muster, prüfen Firmware-Updates und Konformitätsunterlagen und kontrollieren die Ware vor dem Versand.',
     image: '/images/small-electronics-assembly-benches.webp',
-    imageAlt: 'Mitarbeiter montieren und prüfen Kleinelektronik in einer Fabrik in Shenzhen',
+    imageAlt: 'Mitarbeiter montieren und prüfen Kleinelektronik in einer Fabrik in China',
     cta: 'Projekt anfragen',
     trust: [
       { num: 'Muster', label: 'Bildqualität im Vergleich vor der Bestellung' },
