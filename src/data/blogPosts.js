@@ -493,7 +493,7 @@ export const blogPosts = [
 <p>That calculation is the same whether you buy FOB, CIF, or DAP, the Incoterm changes who pays for the freight and insurance line items, not the overall customs assessment.</p>
 
 <figure class="article-figure">
-  <img src="/images/the-irish-importers-landed-cost-calculation.webp" alt="Infographic titled 'Landed Cost Breakdown, FOB China to Dublin' with six proportional bars: Product Cost FOB €50,000, Ocean Freight €3,000, Marine Insurance €500, Customs Duty 5% €2,675, Irish VAT 23% €12,920, Total Landed Cost €69,095. Ériu Sourcing logo bottom right." loading="lazy" width="1280" height="720">
+  <img src="/images/landed-cost-example-50000-order-dublin.webp" alt="Worked example of landed cost in Dublin: product €50,000, sea freight €3,000, insurance €500, 5% customs duty €2,675, Irish VAT €12,920, total €69,095" loading="lazy" width="1280" height="720">
   <figcaption>The real number. A €50,000 FOB order lands in Dublin at €69,095 once you add freight, insurance, customs duty, and VAT. The Incoterm you choose determines who pays for the freight and insurance lines, but the total customs assessment is yours regardless.</figcaption>
 </figure>
 
@@ -622,7 +622,7 @@ export const blogPosts = [
 <p>This is not a compromise. It is how most successful product brands are built. You do not design the perfect product in isolation. You sell a good enough product, learn from the market response, and design a better product with that knowledge. ODM is the market-testing phase. OEM is the scaling phase. The brands that skip ODM and go straight to OEM with an unvalidated product concept are the ones that end up with 8,000 units of unsold inventory in a warehouse outside Naas.</p>
 
 <figure class="article-figure">
-  <img src="/images/the-oem-vs-odm-decision-split.webp" alt="Clean split-screen comparison infographic. Left half labelled OEM, Your Design: full specification required, timeline 4–8 months, upfront cost €15,000–€60,000, high IP protection. Right half labelled ODM, Their Design, Your Brand: logo and packaging only, timeline 6–12 weeks, upfront cost €2,000–€10,000, lower IP protection. Ériu Sourcing logo at bottom." loading="lazy" width="1280" height="720">
+  <img src="/images/oem-vs-odm-comparison.webp" alt="OEM and ODM compared. OEM: your own design, 4–8 months, €15,000–€60,000 upfront, high exclusivity. ODM: their design with your brand, 6–12 weeks, €2,000–€10,000 upfront, low exclusivity." loading="lazy" width="1280" height="720">
   <figcaption>The decision at a glance. OEM gives you ownership and exclusivity at higher cost and longer timelines. ODM gives you speed and capital efficiency with shared product risk. Most Irish brands should start right and graduate left.</figcaption>
 </figure>
 
@@ -700,14 +700,14 @@ export const blogPosts = [
 
 <p>The mark has no bearing on quality, durability, or performance beyond the minimum safety threshold. A product can be CE-marked and still be poorly made. It can be CE-marked under one directive while failing the requirements of another that also applies. And it can carry a mark that visually resembles the official EU CE mark while meaning nothing under EU law.</p>
 
-<p>That last point matters more than most Irish importers realise. The China Export mark, a different symbol produced by some Chinese manufacturers, uses the same two letters in a compressed form. The letters are positioned closer together than in the official EU mark. To the untrained eye, they look identical. To an Irish customs officer or market surveillance inspector, they are not.</p>
+<p>You may have read about a separate "China Export" mark, with the two letters set closer together. The European Commission told the European Parliament in 2008 that it was not aware of any such mark. What importers actually see is a CE mark that breaks the official proportions, and under EU rules that is simply an incorrect CE mark, whatever the factory says it stands for.</p>
 
 <figure class="article-figure">
-  <img src="/images/ce-mark-vs-china-export-mark-visual-comparison-irish-importers.webp" alt="Side-by-side comparison of the official EU CE mark and the similar-looking China Export mark" loading="lazy" width="1280" height="720">
-  <figcaption>The difference is millimetres, and it is worth thousands. The EU CE mark on the left means the product has been assessed against EU safety directives. The China Export mark on the right means absolutely nothing. If the letters on your product are touching, you do not have CE compliance. You have a label.</figcaption>
+  <img src="/images/ce-mark-correct-spacing-check.webp" alt="A correctly spaced CE mark beside one with the letters too close together. Completing the circle of the C shows the difference." loading="lazy" width="1280" height="720">
+  <figcaption>On the left, the official proportions. On the right, letters set too close together, which is not a valid CE mark. Bad spacing is a warning sign, but good spacing proves nothing. The Declaration of Conformity and test reports do.</figcaption>
 </figure>
 
-<p>The visual difference is a matter of spacing. In the official EU CE mark, the C and E are correctly proportioned with a specific gap between them, defined in the annex to EU directives. In the China Export mark, the letters are compressed together. If the letters on your product are touching, you do not have CE compliance. You have a label that looks like one.</p>
+<p>The proportions are fixed in Annex II of Regulation (EC) No 765/2008. Complete the circle of the C and it should stop at the inside edge of the E, which leaves a clear gap between the letters. If the letters on your product are squeezed together, the mark is wrong, so ask what else was not checked. If the spacing is right, you still need the documents behind it.</p>
 
 <h2>Self-declared CE versus verified CE</h2>
 
@@ -751,7 +751,7 @@ export const blogPosts = [
 
 <p>The third is the outdated certification. CE certification relates to a specific product specification at a specific point in time. Factories that make specification changes, materials substituted, components sourced from different suppliers, production processes modified, may not update their CE documentation to reflect those changes. The certificate remains valid for the original product. The product in your container may no longer match it.</p>
 
-<p>The fourth is the China Export mark described above. In some cases the factory is not making any claim of EU compliance, they are marking goods with a symbol that matches their own brand or export mark. Whether this represents deliberate deception or a genuine misunderstanding of EU requirements varies by supplier. The outcome for the Irish importer is the same either way.</p>
+<p>The fourth is the badly proportioned mark described above. It may be a careless artwork file or it may be deliberate, and it varies by supplier. The outcome for the Irish importer is the same either way: an incorrect mark, and a reason to check the documents before anything ships.</p>
 
 <h2>What happens when non-compliant goods reach Ireland</h2>
 
@@ -827,9 +827,9 @@ export const blogPosts = [
     imageAlt: 'Technician setting a temperature and humidity test chamber in a Chinese electronics factory',
     images: [
       {
-        src: '/images/ce-mark-vs-china-export-mark-visual-comparison-irish-importers.webp',
-        alt: 'Side-by-side visual comparison of the EU CE mark and China Export mark showing letter spacing difference',
-        caption: 'The difference is millimetres, and it is worth thousands. The EU CE mark on the left means the product has been assessed against EU safety directives. The China Export mark on the right means absolutely nothing. If the letters on your product are touching, you do not have CE compliance. You have a label.',
+        src: '/images/ce-mark-correct-spacing-check.webp',
+        alt: 'A correctly spaced CE mark beside one with the letters too close together. Completing the circle of the C shows the difference.',
+        caption: 'On the left, the official proportions. On the right, letters set too close together, which is not a valid CE mark. Bad spacing is a warning sign, but good spacing proves nothing. The Declaration of Conformity and test reports do.',
       },
       {
         src: '/images/temperature-humidity-test-chamber.webp',
@@ -1336,7 +1336,7 @@ export const blogPosts = [
 <p>Pricing itself is highly configuration-dependent: the same sofa changes price dramatically with the frame, the foam density, the fabric or leather grade, and the mechanism. So treat any headline number as indicative until a factory quotes against your exact specification. The honest framing is not "Chinese furniture is X% cheaper", it is that you are paying the factory's real price for a defined specification, instead of paying for everyone in the chain plus their assumptions about what you can afford. We quote against your actual brief and compare on landed cost, not the ex-works sticker.</p>
 
 <figure class="article-figure">
-  <img src="/images/the-irish-importers-landed-cost-calculation.webp" alt="Irish importer calculating the true landed cost of furniture from China including freight, duty and VAT" loading="lazy" width="1280" height="720">
+  <img src="/images/landed-cost-example-50000-order-dublin.webp" alt="Worked example of landed cost in Dublin: product €50,000, sea freight €3,000, insurance €500, 5% customs duty €2,675, Irish VAT €12,920, total €69,095" loading="lazy" width="1280" height="720">
   <figcaption>The ex-works price is not your cost. Freight, duty, VAT and inland delivery all land on top, so the only number that matters is total landed cost against a fixed specification.</figcaption>
 </figure>
 
@@ -1554,8 +1554,8 @@ export const blogPosts = [
 <p><strong>The Post-Brexit Route:</strong> The vast majority of China-to-Ireland sea freight is now routed on massive mother vessels from Shanghai, Ningbo, or Shenzhen to European hub ports (typically Rotterdam in the Netherlands). From Rotterdam, the containers are loaded onto smaller "feeder" vessels that sail directly across the Celtic Sea into Dublin or Cork ports. This bypasses UK customs completely, avoiding transit declarations and potential double-duty exposure.</p>
 
 <figure class="article-figure">
-  <img src="/images/shipping-route-china-to-ireland-uk-landbridge-vs-direct-dublin-2026.webp" alt="Map showing the new direct maritime shipping route from European hub ports to Dublin, bypassing the UK" loading="lazy" width="1280" height="720">
-  <figcaption>The modern post-Brexit freight artery to Ireland. Direct Ro-Ro and Lo-Lo services from continental Europe now dominate, bypassing the administrative friction of the UK landbridge entirely.</figcaption>
+  <img src="/images/rotterdam-dublin-feeder-vs-uk-landbridge-map.webp" alt="Map of two routes from Rotterdam to Dublin: a feeder ship around the south of England, and the UK landbridge by road through Felixstowe and Holyhead" loading="lazy" width="1280" height="720">
+  <figcaption>Two ways from Rotterdam to Dublin. The feeder ship stays out of UK customs. The landbridge crosses Britain by road and adds transit paperwork.</figcaption>
 </figure>
 
 <h2>Air Freight and Rail Freight</h2>
