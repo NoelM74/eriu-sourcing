@@ -63,7 +63,7 @@ export const sitewideFaqs = [
       },
       {
         q: 'Do you handle CE marking and EU compliance for Chinese imports?',
-        a: 'Yes. CE compliance is verified at source, at the factory in China, before any goods leave the country. We check certification documentation, test reports, and product specifications against EU and Irish standards. For construction materials, electronics, and apparel, full compliance documentation is provided with every order. The "CE" mark on Chinese product is not always the EU CE mark; we verify the documentation chain and reject China Export-marked goods being presented as EU CE-compliant.',
+        a: 'Yes. CE compliance is verified at source, at the factory in China, before any goods leave the country. We check certification documentation, test reports, and product specifications against EU and Irish standards. For construction materials, electronics, and apparel, full compliance documentation is provided with every order. A CE mark on a product proves nothing on its own, so we check the documents behind it and reject goods with incorrect or unsupported CE marks.',
       },
       {
         q: 'What is AQL and what level should I specify for my order?',
