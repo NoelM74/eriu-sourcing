@@ -2356,7 +2356,7 @@ export const blogPosts = [
 
 <p><strong>AC chargers.</strong> 3.7–7.4 kW residential wallboxes; 11 and 22 kW three-phase units for workplaces and parking garages; options with OCPP 1.6/2.0, RFID, Wi-Fi/Ethernet, and smart load management.</p>
 
-<p><strong>DC chargers.</strong> 20–40 kW compact DC chargers suited to smaller sites, European retailers show 20–40 kW DC stations priced in the €6,000–€13,000 band depending on features; 60–200 kW units for highway sites, fleets, and urban hubs, with European examples priced upwards of €20,000.</p>
+<p><strong>DC chargers.</strong> 20–40 kW compact DC chargers suit smaller sites. 60–200 kW units suit highway sites, fleets and urban hubs.</p>
 
 <p><strong>Components.</strong> Charging cables, connectors, plugs, and gun assemblies; power modules, contactors, and AC distribution boxes designed specifically for charging projects. Deciding your mix up front avoids over-ordering niche variants that are harder to deploy.</p>
 

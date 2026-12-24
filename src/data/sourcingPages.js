@@ -614,7 +614,7 @@ export const sourcingPages = [
       <p>Going direct to China without oversight is where the horror stories start: factories without genuine certification, missed spec points on connectors or metering, and weak after-sales support. Each market has its own approval route. Europe needs <strong>CE marking</strong> and <strong>RoHS</strong>, Great Britain uses <strong>UKCA</strong>, North America expects <strong>UL listing</strong> and Australia requires <strong>RCM</strong>. Underneath sit the <strong>IEC standards</strong>: the IEC 61851 series for the charging system and IEC 62196 for plugs and connectors. Connector types also differ by market, for example Type 2 and CCS2 in Europe, and J1772, CCS1 or NACS in North America. We check that the factory documentation is genuine, current and applies to the exact models you are buying, and we arrange third-party lab testing where a pilot warrants it.</p>
       <p>We supply and ship only. Installation, local wiring rules, grid connection and final sign-off are the responsibility of you and your qualified installer. Our job is to make the factory-side quality and documentation strong enough to support all of that, and to agree warranties (typically 2–5 years on hardware) and spare-parts plans so your network stays supportable. <a href="/zhengzhou/">Why we operate from Zhengzhou →</a></p>
       <p>Import duty and VAT or GST depend on the product code and your market. We quote landed cost for your country, including freight, duty and import tax. For the US, tariffs change often, so we quote the duty on the day you order.</p>
-      <blockquote><p>In Europe, a certified AC wallbox that a distributor sells to installers at €550–€800 can be sourced ex-factory in China at roughly €250–€400, depending on spec and volume. On a DC site, swapping a €25,000 unit for a quality €15,000–€18,000 equivalent frees several thousand euros per site. That saving funds software, customer experience and site acquisition, the things that set a network apart.</p></blockquote>
+      <blockquote><p>Send us the price you pay a distributor today and the spec. We come back with a landed cost per unit for a certified equivalent bought direct from the factory. What you save funds software, customer experience and site acquisition, the things that set a network apart.</p></blockquote>
     `,
     faq: [
       {
@@ -623,7 +623,7 @@ export const sourcingPages = [
       },
       {
         q: 'How much can installers and CPOs save sourcing EV chargers direct from China?',
-        a: 'Chinese charging hardware typically lands 30–50% below equivalent Western-branded units, thanks to manufacturing scale and vertical integration. In Europe, a certified AC wallbox that distributors sell at €550–€800 can be sourced ex-factory at roughly €250–€400. On DC, a €25,000 unit can often be matched on quality at €15,000–€18,000. We quote landed cost for your country before you order. The saving is largest on higher-power DC equipment, where Western brand margins are thickest.',
+        a: 'Chinese charging hardware typically lands 30–50% below equivalent Western-branded units, thanks to manufacturing scale and vertical integration. The real figure depends on the model, spec and volume, so send us your current price and we quote the landed cost for your country before you order. The saving is largest on higher-power DC equipment, where Western brand margins are thickest.',
       },
       {
         q: 'What types of EV chargers and components can you source?',
