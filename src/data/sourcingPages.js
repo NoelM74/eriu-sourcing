@@ -155,8 +155,8 @@ export const sourcingPages = [
     minOrder: "€10,000–€25,000 per category (container economics)",
     minOrderShort: "€10k–€25k",
     leadTime: "8–12 wks",
-    image: "/images/construction-materials-factory.webp",
-    imageAlt: "Chinese building materials factory with tiles and aluminium profiles, construction materials sourcing agent",
+    image: "/images/aluminium-profile-extrusion-hall.webp",
+    imageAlt: "Aluminium billets and extrusion lines in a Chinese aluminium profile factory",
     contentBody: `
       <p>Construction is a cost-sensitive business. Material price rises squeeze margins on fixed-price contracts. Chinese tiles, sanitaryware, aluminium systems and insulated panels offer a documented 35–55% saving versus builders' merchants, provided the compliance paperwork is right for the market they are going into.</p>
       <h3>Compliance for construction products: what contractors need to know</h3>

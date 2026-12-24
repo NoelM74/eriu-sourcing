@@ -1716,10 +1716,10 @@ export const products = [
       },
       { q: "Do you supply frameless glass balustrades outside Ireland?", a: "Yes. We supply and ship to the UK, the rest of the EU, the US, Canada, Australia and the Gulf. The Irish prices on this page are a worked example. Duty, anti-dumping measures and product standards differ by country, so we check the rules and the duty rate for your market and quote the landed cost before you order." },
     ],
-    image: '/images/inland-china-frameless-glass-balustrade-tempered-railing-production.webp',
-    imageAlt: 'Frameless glass balustrade and tempered-glass railing production, inland-China architectural-glass cluster',
-    imageWidth: 1920,
-    imageHeight: 1280,
+    image: '/images/glass-processing-line-rollers.webp',
+    imageAlt: 'Large glass sheet moving along a roller line in a Chinese glass processing factory',
+    imageWidth: 700,
+    imageHeight: 450,
   },
 
   {
@@ -2320,10 +2320,10 @@ export const products = [
         a: 'It depends on the HS code and your country; in the EU most IoT and smart-home devices are 0–3.7%. Import VAT or GST is added at your local rate. We confirm the exact rate per product and give you a full landed cost before you commit.',
       },
     ],
-    image: '/images/shenzhen-smart-home-device-clean-room-assembly.webp',
-    imageAlt: 'Smart-home device assembly in a Shenzhen clean room, Ériu sources white-label IoT devices factory-direct',
-    imageWidth: 1536,
-    imageHeight: 1024,
+    image: '/images/electronics-assembly-workshop.webp',
+    imageAlt: 'Small electronics assembly workshop in a Shenzhen factory',
+    imageWidth: 1706,
+    imageHeight: 1279,
   },
 
   {
@@ -2686,10 +2686,10 @@ export const products = [
         a: 'Only if they meet EU safety rules. Badly made chargers are a fire and shock risk, which is why we only buy from factories with real LVD and EMC test reports for the exact model, and why chargers are function-tested in the batch inspection.',
       },
     ],
-    image: '/images/phone-accessories-wholesale-chargers-tempered-glass-shenzhen.webp',
-    imageAlt: 'Phone accessories being counted and packed in a Shenzhen warehouse: chargers, cases, screen protectors and cables in cartons',
-    imageWidth: 1216,
-    imageHeight: 832,
+    image: '/images/watch-case-accessories-assembly.webp',
+    imageAlt: 'Protective watch cases being assembled on a bench in a Shenzhen accessories factory',
+    imageWidth: 1440,
+    imageHeight: 1080,
   },
 
   {
@@ -2744,10 +2744,10 @@ export const products = [
         a: 'Yes. Most Shenzhen wearable factories offer own-brand watch faces, packaging and manuals on a shared companion app, with fully own-brand apps on larger orders. We confirm the minimum order for each option.',
       },
     ],
-    image: '/images/shenzhen-smartwatch-assembly-test-line.webp',
-    imageAlt: 'Smartwatch assembly and test line in a Shenzhen factory, with rows of watches on test docks and workers at the bench',
-    imageWidth: 1216,
-    imageHeight: 832,
+    image: '/images/smartwatch-assembly-line.webp',
+    imageAlt: 'Workers in blue coats on a wearable electronics assembly line in Shenzhen',
+    imageWidth: 1440,
+    imageHeight: 1080,
   },
 
   {
