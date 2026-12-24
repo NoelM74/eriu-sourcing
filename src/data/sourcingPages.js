@@ -291,8 +291,8 @@ export const sourcingPages = [
     minOrder: "€4,000–€10,000 per category",
     minOrderShort: "€4k–€10k",
     leadTime: "6–10 wks",
-    image: "/images/pet-accessories-factory.webp",
-    imageAlt: "Pet accessories factory in Guangzhou, factory-direct sourcing agent for pet retailers",
+    image: "/images/pet-accessories-sewing-floor.webp",
+    imageAlt: "Sewing floor in a Chinese pet accessories factory",
     contentBody: `
       <p>Most pet accessory brands on shelves worldwide are made in Guangzhou and Zhongshan. The factories that supply the big pet chains also sell to buyers with direct relationships, at the factory-gate price, before the distribution chain adds its margins.</p>
       <p>For pet retailers, the barriers to buying direct have been minimum order quantities, quality assurance and logistics. MOQs for pet accessories from Guangzhou typically start at €4,000–€10,000 per product category, within reach of established independent pet retailers and online pet stores.</p>
@@ -546,8 +546,8 @@ export const sourcingPages = [
     minOrder: '€1,500 single-SKU stock orders to €25,000+ fleet / trade-merchant orders',
     minOrderShort: '€1.5k+',
     leadTime: '3–6 wks',
-    image: '/images/xuchang-zhecheng-henan-lab-grown-diamond-cutting-tool-saw-blade.webp',
-    imageAlt: 'Lab-grown diamond cutting tool inspection, Zhecheng-Xuchang Henan superhard-materials cluster',
+    image: '/images/diamond-tool-press-machines.webp',
+    imageAlt: 'Operator at a row of presses in a Chinese diamond tool factory',
     contentBody: `
       <p>Industrial cutting tools carry some of the highest margins in the trade-merchant channel. A 300 mm segmented diamond saw blade for stone or concrete typically ships factory-direct from the Henan diamond-tool cluster at €25 to €45 FOB factory. By the time it reaches a trade counter, the price has usually gone up several times over. Core drill bits, CBN grinding wheels and PCD inserts show the same pattern.</p>
       <p>The Zhecheng County and Xuchang City cluster has no equal anywhere. China holds about 80% of global lab-grown diamond production, and Henan holds about 80% of China's output. That makes this cluster the largest concentration of synthetic-diamond manufacturing in the world. The raw material and the finished tools are made in the same place, so there are fewer hand-offs and fewer margins stacked on top.</p>

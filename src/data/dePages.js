@@ -12,8 +12,8 @@ export const dePages = [
     eyebrow: 'Handy-Ersatzteile für Reparaturshops in Deutschland und Österreich',
     h1: 'Handy-Ersatzteile, in Shenzhen geprüft, bevor sie auf Ihre Werkbank kommen.',
     sub: 'Displays, Akkus und Kleinteile für iPhone und Samsung, eingekauft im Elektronikmarkt Huaqiangbei und vor dem Versand Stück für Stück getestet. Zubehör und Gadgets kommen auf dieselbe Bestellung. Fehlerhafte Chargen bleiben in China.',
-    image: '/images/shenzhen-phone-screen-qc-testing-replacement-oled.webp',
-    imageAlt: 'Prüfer in Shenzhen testet ein Ersatz-Display für Smartphones, daneben Displays in antistatischen Trays',
+    image: '/images/phone-screen-assembly-line.webp',
+    imageAlt: 'Mitarbeiter in blauer Schutzkleidung montieren und prüfen Smartphone-Displays in einer Fabrik in China',
     cta: 'Teileliste senden',
     trust: [
       { num: '~70 %', label: 'aller Handyreparaturen betreffen das Display (Branchendaten)' },
@@ -89,8 +89,8 @@ export const dePages = [
     eyebrow: 'Refurbished Smartphones für Handyläden in Deutschland und Österreich',
     h1: 'Refurbished Smartphones, Gerät für Gerät geprüft, bevor sie versendet werden.',
     sub: 'Nach den Ersatzteilen sind Gebrauchtgeräte der größte Einkaufsposten eines Handyladens und der riskanteste. Wir kaufen sortierte Ware über den Handel in Shenzhen und Hongkong und prüfen jedes Gerät, bevor es verpackt wird.',
-    image: '/images/shenzhen-refurbished-phone-grading-testing-centre.webp',
-    imageAlt: 'Techniker sortieren und testen gebrauchte Smartphones in einem Refurbishment-Zentrum in Shenzhen',
+    image: '/images/phone-workshop-bench-handling.webp',
+    imageAlt: 'Mitarbeiter mit Handschuhen bearbeitet Smartphones an einer Werkbank in China',
     cta: 'Bedarf senden',
     trust: [
       { num: 'IMEI', label: 'Jedes Gerät gegen Sperrlisten geprüft' },
@@ -110,8 +110,8 @@ export const dePages = [
         'Ein müder Akku macht aus einem „Grade A“-Gerät eine Reklamation.',
       ],
       after: 'Deshalb vereinbaren wir Ihre Zustandsdefinitionen schriftlich und prüfen jedes Gerät dagegen, nicht gegen das Etikett des Händlers.',
-      image: '/images/shenzhen-refurbished-phone-grading-testing-centre.webp',
-      imageAlt: 'Gebrauchte Smartphones in Prüftrays an einer Teststation in Shenzhen',
+      image: '/images/phone-workshop-bench-handling.webp',
+      imageAlt: 'Mitarbeiter mit Handschuhen bearbeitet Smartphones an einer Werkbank in China',
     },
     lines: [
       { href: '/de/handy-ersatzteile-grosshandel/', h: 'Handy-Ersatzteile', p: 'Displays, Akkus und Kleinteile, auf derselben Bestellung.' },
@@ -379,8 +379,8 @@ export const dePages = [
     eyebrow: 'Videoüberwachung für Errichter und Händler in Deutschland und Österreich',
     h1: 'IP-Kameras und Rekorder direkt ab Werk, unter Ihrer Marke oder neutral.',
     sub: 'Dome-, Bullet- und PTZ-Kameras, NVRs und PoE-Switches aus dem Kamera-Cluster in Shenzhen. Wir vergleichen Muster, prüfen Firmware-Updates und Konformitätsunterlagen und kontrollieren die Ware vor dem Versand.',
-    image: '/images/action-camera-body-camera-inspection-shenzhen.webp',
-    imageAlt: 'Prüfer kontrolliert Kameras auf einem Prüftisch in einer Elektronikfabrik in Shenzhen',
+    image: '/images/small-electronics-assembly-benches.webp',
+    imageAlt: 'Mitarbeiter montieren und prüfen Kleinelektronik in einer Fabrik in China',
     cta: 'Projekt anfragen',
     trust: [
       { num: 'Muster', label: 'Bildqualität im Vergleich vor der Bestellung' },
