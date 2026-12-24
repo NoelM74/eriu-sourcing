@@ -39,7 +39,7 @@ export const blogPosts = [
 <p>Control is the other advantage. When you buy through a trading company, your access to the production line ends at that company's door. Quality issues, production delays, and material substitutions happen invisible to you. Direct factory access means you can inspect the facility, approve materials, witness production, and sign off on goods before they move.</p>
 
 <figure class="article-figure">
-  <img src="/images/hero-china-factory-floor.webp" alt="Modern Chinese factory floor with workers in navy and emerald uniforms at production workstations" loading="lazy" width="1280" height="720">
+  <img src="/images/china-electronics-assembly-line.webp" alt="Workers on a long electronics assembly line in a Chinese factory" loading="lazy" width="1706" height="1279">
   <figcaption>Factory-direct access gives Irish importers visibility at the production line, not just the warehouse door</figcaption>
 </figure>
 
@@ -159,8 +159,8 @@ export const blogPosts = [
 
 <p>If you are looking to start or improve a direct China sourcing operation for an Irish business, <a href="/contact/">get in touch</a>. Ériu Sourcing operates from Zhengzhou and Shenzhen and has been working with Irish businesses on direct factory access, QC, CE compliance, and freight since 2007.</p>`,
     excerpt: 'Sourcing direct from Chinese factories is genuinely achievable for Irish businesses, but only if you approach it the right way. This guide covers every step: finding factories, vetting suppliers, ordering samples, QC before shipment, CE compliance, and landed cost reality.',
-    image: '/images/hero-china-factory-floor.webp',
-    imageAlt: 'Chinese factory floor, sourcing direct from China to Ireland',
+    image: '/images/china-electronics-assembly-line.webp',
+    imageAlt: 'Workers on a long electronics assembly line in a Chinese factory',
     sections: [
       'Why direct sourcing beats Alibaba and trading companies',
       'How to identify the right factory (not a reseller)',
@@ -261,8 +261,8 @@ export const blogPosts = [
 <p>Factory-direct means you negotiate with the people who run the production line, the factory owner, the production director, or the export manager employed directly by the manufacturer. There is no intermediary between your specification and the person responsible for executing it.</p>
 
 <figure class="article-figure">
-  <img src="/images/article-factory-direct-production.webp" alt="Western buyer meeting with factory management on production floor of Chinese furniture factory, reviewing specifications with workers and machinery in background" width="1200" height="630" loading="lazy" />
-  <figcaption>Factory-direct sourcing: a buyer reviews specifications directly with factory management on the production floor, with workers and machinery visible behind them.</figcaption>
+  <img src="/images/aluminium-factory-production-floor.webp" alt="Production floor of a Chinese aluminium factory with machinery on one side and racked profiles on the other" width="1200" height="674" loading="lazy" />
+  <figcaption>A working production floor: machinery, raw material and finished stock under one roof. This is what you should see when you visit a real manufacturer.</figcaption>
 </figure>
 
 <p>In practice, this means several things change.</p>
@@ -884,8 +884,8 @@ export const blogPosts = [
     dateModified: '2026-09-23',
     draft: false,
     excerpt: 'Most Irish businesses calculate China import savings on the factory price alone. They forget freight, customs duty, VAT, inspection, currency risk, and the cost of the time it takes. Here is how to build an accurate landed cost model before you commit.',
-    image: '/images/hero-china-factory-floor.webp',
-    imageAlt: 'China factory floor, calculating the real landed cost of imports to Ireland',
+    image: '/images/china-electronics-assembly-line.webp',
+    imageAlt: 'Workers on a long electronics assembly line in a Chinese factory',
     sections: [
       'The components of landed cost (what most people miss)',
       'Factory-gate price: how to read an FOB quote',
@@ -1205,8 +1205,8 @@ export const blogPosts = [
     dateModified: '2026-09-23',
     draft: false,
     excerpt: 'The Canton Fair happens twice a year and covers virtually every product category produced in China. For Irish buyers, it is both an extraordinary sourcing opportunity and an easy place to waste a week. Here is how to make it count.',
-    image: '/images/hero-china-factory-floor.webp',
-    imageAlt: 'Canton Fair Guangzhou, guide for Irish buyers sourcing from China',
+    image: '/images/china-electronics-assembly-line.webp',
+    imageAlt: 'Workers on a long electronics assembly line in a Chinese factory',
     body: `<p>The Canton Fair, formally the China Import and Export Fair, is the largest trade fair in the world. It runs twice a year in Guangzhou, fills a complex the size of a small town, and brings together tens of thousands of Chinese manufacturers across virtually every product category made in China.</p>
 
 <p>For an Irish buyer it is two things at once: an extraordinary sourcing opportunity, and a remarkably easy place to waste a week, wreck your feet, and come home with a stack of business cards and no verified suppliers. The difference is preparation. Here is how to make it count.</p>
@@ -2477,7 +2477,7 @@ export const blogPosts = [
 <p>Prefab container homes are residential or hospitality units built from new or repurposed shipping containers, factory-modified with insulation, internal framing, services, and finishes, then delivered to site for final assembly and connection to utilities. The core benefits are a modular steel structure, fast factory production, and the ability to scale from single units to multi-storey arrangements. Modern designs can look indistinguishable from conventional architecture, the "industrial box" aesthetic is optional, not a requirement.</p>
 
 <figure class="article-figure">
-  <img src="/images/glamping-factory-china.webp" alt="Glamping pods and container cabins being assembled and crated inside a Chinese modular-building factory" loading="lazy" width="1280" height="720">
+  <img src="/images/modular-cabin-steel-frames-factory.webp" alt="Steel frames for modular cabins being built inside a Chinese factory" loading="lazy" width="900" height="650">
   <figcaption>Prefabrication shifts most of the work into the factory, assembly, insulation, and quality checks done under cover, compressing an 8–14 month build into roughly 8–16 weeks.</figcaption>
 </figure>
 
@@ -2602,8 +2602,8 @@ export const blogPosts = [
 <p>Sandwich panels are composite building products: two steel (or similar) facings bonded to an insulating core of polyurethane (PU/PIR), EPS, or mineral wool. They earn their place on a project for three reasons, high thermal performance in a slim wall or roof, fast installation with interlocking profiles and long spans, and integrated fire and acoustic performance when a rockwool or comparable non-combustible core is used. Panel makers in Henan produce millions of square metres a year and export to Europe, North America, the Middle East, Africa, and Oceania.</p>
 
 <figure class="article-figure">
-  <img src="/images/henan-sandwich-panel-factory-export.webp" alt="Continuous sandwich panel production line in a Henan factory making PU and rockwool panels for export" loading="lazy" width="1280" height="720">
-  <figcaption>A Henan panel line running continuous PU and rockwool sandwich panel for export, the scale and integrated steel processing behind the price advantage.</figcaption>
+  <img src="/images/sandwich-panel-production-line-hall.webp" alt="Continuous sandwich panel production line in a Chinese panel factory" loading="lazy" width="900" height="600">
+  <figcaption>A continuous sandwich panel line in a Chinese factory. Running panels non-stop at this scale is what drives the price advantage.</figcaption>
 </figure>
 
 <h2>Chinese sandwich panel suppliers: capabilities and certifications</h2>
@@ -2659,8 +2659,8 @@ export const blogPosts = [
 
 <p>Outline your upcoming panel or precast project and we will prepare a brief sourcing-options note from Henan, potential suppliers, panel or machine choices, and indicative cost bands. Browse the <a href="/source/building-materials-production-systems-from-china/">full building materials &amp; production systems category</a>, see our <a href="/source/precast-wall-panel-floor-slab-lines-from-china/">precast wall-panel &amp; floor-slab line sourcing</a>, or <a href="/contact/">get in touch</a>.</p>`,
     excerpt: 'Sandwich panels and precast wall-panel machinery from China underpin a lot of European industrial building, cold stores, and modular construction. Here is how to source both safely, capabilities and certifications, cost, the standards that matter (U-values, fire class, structural, machine compatibility), supplier vetting, and QC.',
-    image: '/images/sandwich-panels-precast-pillar-hero.webp',
-    imageAlt: 'European construction site installing sandwich panels and precast wall elements with materials staged on site',
+    image: '/images/rockwool-sandwich-panels-stacked.webp',
+    imageAlt: 'Wrapped packs of rockwool sandwich panels stacked in a Chinese panel factory',
     sections: [
       'What are sandwich panels and why they matter',
       'Chinese sandwich panel suppliers: capabilities and certifications',
