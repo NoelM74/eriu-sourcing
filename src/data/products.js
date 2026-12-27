@@ -3630,7 +3630,7 @@ export const products = [
     intro: 'Your client is trusting you with something personal. If the parting looks fake or a clip works loose, they won\'t come back. We buy human hair toppers and wigs direct from the factory, and check the base, the parting, the clips and the hair before your order ships. Start with a paid sample pack and try one on.',
     region: 'Xuchang, Henan Province',
     regionShort: 'Xuchang, Henan',
-    regionContext: 'Xuchang is China\'s main wig and human-hair city. One district alone, Jian\'an, had 199 wig firms on Henan\'s 2024 list, so there is a specialist for each type of base. Xuchang East is 21 minutes from Zhengzhou East by high-speed train, so our team can turn a topper inside out and check it in person, not judge it from a product photo.',
+    regionContext: 'Xuchang is China\'s main wig and human-hair city. One district alone, Jian\'an, had 199 wig firms on Henan\'s 2024 list, so you are not stuck with whatever one maker happens to stock. Xuchang East is 21 minutes from Zhengzhou East by high-speed train, so our team can turn a topper inside out and check it in person, not judge it from a product photo.',
     keyBuyers: [
       'Hair-loss clinics and consultation studios',
       'Wig salons and wig fitters',
