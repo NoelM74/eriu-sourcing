@@ -3465,7 +3465,7 @@ export const products = [
     ],
     contentBody: `
       <h2>What to decide before you ask for a price</h2>
-      <ol style="margin:0 0 1.25rem">
+      <ol style="margin:0 0 1.25rem;padding-left:1.4rem;list-style:decimal">
         <li><strong>Attachment type.</strong> Pick the one or two your customers already ask for. <a href="/source/hair-and-beauty/genius-weft-hair-extensions-wholesale-china/">Genius wefts</a>, tape-ins and keratin bonds suit salons. Clip-ins suit online shoppers.</li>
         <li><strong>Hair and draw.</strong> Double drawn hair has more strands at full length, so it looks thicker at the ends and costs more.</li>
         <li><strong>Shades and lengths.</strong> Every extra shade in every extra length is stock you have to pay for. Start narrow.</li>
@@ -3567,7 +3567,7 @@ export const products = [
       </div>
       <p>Photos are of production from hair factories in our network, used with their permission.</p>
       <p>Soft, shiny hair in a photo tells you nothing about the seam. On your sample we check:</p>
-      <ul style="margin:0 0 1.25rem">
+      <ul style="margin:0 0 1.25rem;padding-left:1.4rem;list-style:disc">
         <li>the cut edge, combed and tugged on both sides</li>
         <li>how flat the seam lies, and whether it feels stiff or scratchy</li>
         <li>grams per weft against the written spec</li>
