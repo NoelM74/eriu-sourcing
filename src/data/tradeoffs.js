@@ -17,6 +17,7 @@ const SMALL_ORDER_HAIR_SLUGS = new Set([
   'human-hair-extensions-wholesale-china',
   'private-label-hair-extensions-china',
   'genius-weft-hair-extensions-wholesale-china',
+  'human-hair-toppers-wigs-wholesale-china',
 ]);
 
 const lowerFirst = (t) => (/^[A-Z][a-z]/.test(t) ? t[0].toLowerCase() + t.slice(1) : t);
