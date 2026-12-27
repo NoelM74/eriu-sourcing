@@ -3395,7 +3395,7 @@ export const products = [
         <figure style="margin:0"><img src="/images/human-hair-weft-bundle-close-up-factory.webp" alt="Close-up of a machine-weft human hair bundle tied for shipping" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Machine and hand-tied wefts</figcaption></figure>
       </div>
       <p>Photos are of production from hair factories in our network, used with their permission. Every order is sampled and checked against your specification before it ships.</p>
-      <p>Stocking wefts you can cut to fit? See <a href="/source/hair-and-beauty/genius-weft-hair-extensions-wholesale-china/">genius weft hair extensions</a>. Building your own label? See <a href="/source/hair-and-beauty/private-label-hair-extensions-china/">private-label hair extensions</a>.</p>
+      <p>Stocking wefts you can cut to fit? See <a href="/source/hair-and-beauty/genius-weft-hair-extensions-wholesale-china/">genius weft hair extensions</a>. Building your own label? See <a href="/source/hair-and-beauty/private-label-hair-extensions-china/">private-label hair extensions</a>. Clients with thinning hair? See <a href="/source/hair-and-beauty/human-hair-toppers-wigs-wholesale-china/">human hair toppers and wigs</a>.</p>
     `,
     image: '/images/human-hair-weft-extensions-colour-range-factory.webp',
     imageAlt: 'Human hair weft extensions in black, brown, ash and platinum shades at a Chinese hair factory, wholesale for salons in Ireland, the UK and Australia',
@@ -3614,6 +3614,120 @@ export const products = [
     `,
     image: '/images/genius-weft-hair-extensions-shade-range-factory.webp',
     imageAlt: 'Genius weft human hair extensions in black, brown, blonde and silver shades, folded and tied at a Chinese hair factory',
+  },
+  {
+    slug: 'human-hair-toppers-wigs-wholesale-china',
+    categorySlug: 'hair-and-beauty',
+    categoryFullSlug: 'hair-and-beauty-from-china',
+    categoryLabel: 'Hair & Beauty',
+    global: true,
+    marketLinks: [],
+    complianceStat: { figure: '6 checks', label: 'From the base and clips to the hair itself' },
+    title: 'Human Hair Toppers & Wigs Wholesale from China | Ériu',
+    description: 'Wholesale human hair toppers and wigs direct from the factory. Base, parting, clips and hair checked before they ship. Start with a paid sample pack.',
+    h1: 'Hair toppers with a parting that looks like scalp, checked before they ship',
+    shortName: 'Human hair toppers and wigs',
+    intro: 'Your client is trusting you with something personal. If the parting looks fake or a clip works loose, they won\'t come back. We buy human hair toppers and wigs direct from the factory, and check the base, the parting, the clips and the hair before your order ships. Start with a paid sample pack and try one on.',
+    region: 'Xuchang, Henan Province',
+    regionShort: 'Xuchang, Henan',
+    regionContext: 'Xuchang is China\'s main wig and human-hair city. One district alone, Jian\'an, had 199 wig firms on Henan\'s 2024 list, so there is a specialist for each type of base. Xuchang East is 21 minutes from Zhengzhou East by high-speed train, so our team can turn a topper inside out and check it in person, not judge it from a product photo.',
+    keyBuyers: [
+      'Hair-loss clinics and consultation studios',
+      'Wig salons and wig fitters',
+      'Hair salons adding toppers for clients with thinning hair',
+      'Hair brands and online shops adding toppers to an extension range',
+      'Hair and wig distributors',
+    ],
+    specifications: [
+      { label: 'Products', value: 'Clip-in toppers, lace front wigs and full wigs in human hair' },
+      { label: 'Base', value: 'Monofilament (mono), silk, lace, PU edge, machine wefted, or a mix of these' },
+      { label: 'Base size', value: 'Set to your chart, for example small for a parting or larger for crown coverage' },
+      { label: 'Hair', value: 'Remy (cuticle-aligned) human hair; virgin (unprocessed) hair on request' },
+      { label: 'Shades, length and density', value: 'Matched to your colour ring or a physical sample, and agreed in writing' },
+      { label: 'Fixing', value: 'Sewn-in clips on toppers; combs and adjustable straps on wigs' },
+      { label: 'Branding', value: 'Your own boxes, labels, swing tags and care cards' },
+      { label: 'Orders', value: 'Start with a paid sample pack or a small first order. Larger production runs are typically €3,000–€10,000' },
+      { label: 'Delivery', value: 'Typically 4–6 days to the UK and 7–10 working days to Ireland and Australia, from dispatch. Express at extra cost' },
+    ],
+    compliance: [
+      'Sold as hair products, not medical devices, so no CE or UKCA marking is applied and we make no medical claims',
+      'EU General Product Safety Regulation (EU) 2023/988 for Ireland and the EU',
+      'UK product safety rules for Great Britain and the Australian Consumer Law for Australia',
+      'Factory documents for dyes, base materials and any adhesive used',
+      'Base measured against your size chart, and clips and stitching pulled by hand',
+      'Parting, knots and edges checked in daylight, then shedding, burn and cuticle-direction tests on the hair',
+    ],
+    pricingContext: 'The base drives the price as much as the hair does. Hand-tied mono, silk and lace take far more labour than machine-sewn wefts, and a larger base, longer hair or higher density adds to it. Compare quotes on the same base, size, length and density, or you are comparing different products. Duty on human-hair toppers and wigs is low: 2.2% into the EU, including Ireland, 2% into the UK and none into Australia. We quote the landed cost for your market, including freight, duty and VAT or GST, before you commit.',
+    leadTime: 'UK parcels typically take 4–6 days from dispatch, Ireland and Australia 7–10 working days; express is faster at extra cost; production time is quoted per order',
+    leadTimeShort: '2–2.2%',
+    leadTimeLabel: 'UK and EU duty on human-hair toppers and wigs',
+    logistics: 'Toppers and wigs are light, so first orders usually travel by air. Each piece is packed to protect the base and the parting, and labelled with its product code, shade, base size and batch so you can match a reorder.',
+    faq: [
+      {
+        q: 'What comes in a sample pack, and what does it cost?',
+        a: 'Whatever you want to test. Tell us the extension type, shades, length and weight, and how many pieces you need. We make up the pack around that and give you the price, with delivery, before you pay.',
+      },
+      {
+        q: 'How long does delivery take to the UK, Ireland and Australia?',
+        a: 'From the day of dispatch, small parcels typically take 4–6 days to the UK and 7–10 working days to Ireland and Australia. Express is faster and costs more, and we show you the cost and the courier\'s estimated delivery time before you choose. You get a tracking number at dispatch. These are estimates, because delays with the courier or customs are outside our control. If your hair has to be made first, we give you the production time separately, so you know the full wait before you pay.',
+      },
+      {
+        q: 'What is the difference between a hair topper and a wig?',
+        a: 'A topper covers part of the head, usually the parting or crown, and clips onto the client\'s own hair. A wig covers the whole head. Toppers suit thinning hair where there is still enough hair to hold the clips. Wigs suit heavier or full hair loss.',
+      },
+      {
+        q: 'Which topper base looks most natural?',
+        a: 'Silk hides the knots, so the parting looks most like scalp, but it is thicker and warmer. Mono is lighter and lets the hair be parted in different directions. Lace is the lightest and most breathable, though knots can show on blonde shades. Ask for the same shade on two bases in your sample pack and compare them on a client.',
+      },
+      {
+        q: 'What is the minimum order for wholesale hair toppers?',
+        a: 'You can start with a paid sample pack or a small first order. Custom base sizes, custom shades and printed packaging have their own factory minimums, and we confirm those in writing before you commit. Larger production runs are typically €3,000 to €10,000.',
+      },
+      {
+        q: 'Can my UK clients buy a wig without paying VAT?',
+        a: 'Some can. HMRC zero-rates wigs supplied to a disabled person for their own use, and its guidance includes wigs supplied during illness to mask hair loss. The client has to qualify and you need to keep a record. You still pay import VAT when you buy the stock. Check with your accountant first, especially for toppers and other part-pieces.',
+      },
+      {
+        q: 'What duty do I pay on hair toppers and wigs from China?',
+        a: 'Human-hair wigs and toppers (HS 6704 20) carry 2.2% duty into the EU, including Ireland, 2% into the UK and no duty into Australia, with no anti-dumping duty in any of the three (checked 19 December 2026). Import VAT or GST is added: 23% in Ireland, 20% in the UK and 10% in Australia.',
+      },
+    ],
+    contentBody: `
+      <h2>Turn it inside out before you buy a boxful</h2>
+      <p>From the outside, a good topper and a bad one can look the same in a photo. The base tells you which one you have.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem;margin:1.5rem 0">
+        <figure style="margin:0"><img src="/images/human-hair-topper-parting-close-up-in-hand.webp" alt="Close-up of the parting on a dark blonde human hair topper held in two hands, with a scalp-like base showing" width="550" height="550" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>The parting: it should look like skin, not mesh</figcaption></figure>
+        <figure style="margin:0"><img src="/images/human-hair-topper-blonde-front-view.webp" alt="Dark blonde straight human hair topper seen from the front" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>The same topper from the front</figcaption></figure>
+      </div>
+      <h2>Which base should you stock?</h2>
+      <div style="overflow-x:auto;margin:1rem 0 1.5rem"><table style="width:100%;min-width:520px;border-collapse:collapse;text-align:left">
+        <thead><tr><th style="padding:.6rem">Base</th><th style="padding:.6rem">Why clients like it</th><th style="padding:.6rem">Watch for</th></tr></thead>
+        <tbody>
+          <tr style="border-top:1px solid var(--color-border)"><td style="padding:.6rem"><strong>Mono</strong></td><td style="padding:.6rem">Light, and the hair can be parted in different directions</td><td style="padding:.6rem">Less breathable than lace</td></tr>
+          <tr style="border-top:1px solid var(--color-border)"><td style="padding:.6rem"><strong>Silk</strong></td><td style="padding:.6rem">Hides the knots, so the parting looks like scalp</td><td style="padding:.6rem">Thicker and warmer to wear</td></tr>
+          <tr style="border-top:1px solid var(--color-border)"><td style="padding:.6rem"><strong>Lace</strong></td><td style="padding:.6rem">Lightest and most breathable</td><td style="padding:.6rem">Delicate; knots can show on blonde</td></tr>
+          <tr style="border-top:1px solid var(--color-border)"><td style="padding:.6rem"><strong>PU edge</strong></td><td style="padding:.6rem">Firm edge that holds its shape</td><td style="padding:.6rem">Less breathable</td></tr>
+          <tr style="border-top:1px solid var(--color-border)"><td style="padding:.6rem"><strong>Machine wefted</strong></td><td style="padding:.6rem">Lower price and hard-wearing</td><td style="padding:.6rem">Parting looks less natural</td></tr>
+        </tbody>
+      </table></div>
+      <p>Many toppers mix them: a natural-looking panel at the parting, with wefted hair behind it to keep the price down.</p>
+      <h2>Start with a sample pack, not a stockroom</h2>
+      <ol style="margin:0 0 1.25rem;padding-left:1.4rem;list-style:decimal">
+        <li><strong>Tell us what your clients ask for.</strong> Send the base types, sizes, shades and lengths you want to compare, and we price that pack for you. <a href="/contact/?product=human-hair-toppers-wigs-wholesale-china">Request your sample pack</a>.</li>
+        <li><strong>Wear it for a day.</strong> Clip it in, move the parting, wash it, heat it and see how the base feels by evening.</li>
+        <li><strong>Place a small first order.</strong> The sample you approved becomes the standard for every batch after it.</li>
+      </ol>
+      <p><strong>Delivery, without the fine print.</strong> From dispatch, parcels typically take 4–6 days to the UK and 7–10 working days to Ireland and Australia. Express is faster, and you see the extra cost and the courier's estimate before you pay. You get a tracking number either way. Once the courier has the parcel, delays are outside our control, so leave a few days' margin before a client's fitting. If a piece has to be made first, we give you that time separately.</p>
+      <h2>Full wigs from the same city</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem;margin:1.5rem 0">
+        <figure style="margin:0"><img src="/images/blonde-human-hair-lace-front-wig-factory-workshop.webp" alt="Blonde highlighted lace front wig on a mannequin in a wig workshop with sewing machines behind" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>A lace front wig in the workshop</figcaption></figure>
+        <figure style="margin:0"><img src="/images/curly-human-hair-wigs-drying-rack-factory.webp" alt="Two rows of dark curly wigs hanging on racks at a wig factory" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Curly wigs on the rack</figcaption></figure>
+      </div>
+      <p>Photos are of products and production from hair factories in our network, used with their permission.</p>
+      <p>Need extensions too? See <a href="/source/hair-and-beauty/human-hair-extensions-wholesale-china/">wholesale human hair extensions</a>, <a href="/source/hair-and-beauty/genius-weft-hair-extensions-wholesale-china/">genius wefts</a> and <a href="/source/hair-and-beauty/private-label-hair-extensions-china/">private-label hair</a>.</p>
+    `,
+    image: '/images/human-hair-topper-clip-base-parting-panel-factory.webp',
+    imageAlt: 'Inside of a dark blonde human hair topper showing the parting panel, wefted base and four sewn-in clips',
   },
   {
     slug: 'private-label-makeup-brushes-wholesale-china',
