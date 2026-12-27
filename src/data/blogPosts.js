@@ -4108,6 +4108,149 @@ export const blogPosts = [
       { text: 'Send us your parts list', href: '/contact/?product=parts-for-chinese-cars' },
     ],
   },
+  {
+    slug: 'how-to-tell-if-hair-is-remy-5-tests',
+    title: 'How to Tell if Hair Is Really Remy: 5 Tests Before You Buy in Bulk',
+    metaTitle: 'How to Tell if Hair Is Remy: 5 Tests to Try | Ériu',
+    metaDescription: 'A burn test can\'t prove hair is Remy. Use these five simple tests on a sample to spot mixed, coated or synthetic hair before you pay for a bulk order.',
+    h1: 'How to tell if hair is really Remy: 5 tests before you buy in bulk',
+    eyebrow: 'Buyer\'s Guide · Hair',
+    category: 'category-guides',
+    primaryKeyword: 'how to tell if hair is Remy',
+    secondaryKeywords: ['what is Remy hair', 'Remy hair vs virgin hair', 'burn test human hair', 'how to test hair extension quality', 'double drawn hair meaning'],
+    intent: 'informational',
+    targetReader: 'Hair brands, salons, distributors and training academies checking samples before a wholesale hair order',
+    estimatedWordCount: 1070,
+    publishDate: '2026-12-27',
+    draft: false,
+    body: `<p class="article-summary"><strong>The short answer:</strong> Remy hair is human hair with every strand running the same way, root to tip. A burn test can catch synthetic fibre, but it can't tell you the hair is Remy. To check that, rub single strands between your finger and thumb to see which way they creep, then wash a sample several times. If it mats after the shine washes off, don't place the bulk order.</p>
+
+<p>Almost every hair extension on sale says "100% Remy". It's an easy thing to print on a box, and new hair nearly always looks and feels lovely. The trouble starts a few weeks later, when it mats at the nape and your client is back in the chair.</p>
+
+<p>You can find that out before you spend the money. You need a sample, a comb, some shampoo and about an hour, plus a few days of washing.</p>
+
+<h2>What Remy hair means</h2>
+
+<p>Each hair is covered in tiny overlapping scales called the cuticle. They lie like tiles on a roof and point towards the tip. <a href="https://library.scconline.org/v050n01/34" target="_blank" rel="noopener noreferrer">Research on the hair cuticle</a> explains that hair drags more against the scales than along them, and that this difference is one of the main causes of tangling.</p>
+
+<p>Remy hair keeps all the roots at one end, so the strands slide past each other. In non-Remy hair some strands are upside down, and they rub against the rest.</p>
+
+<figure class="article-figure">
+  <img src="/images/remy-hair-cuticle-direction-diagram.webp" alt="Diagram comparing Remy hair, with all cuticle scales pointing the same way, and mixed-direction hair with some strands upside down" loading="lazy" width="1600" height="900">
+  <figcaption>Remy is about direction. It says nothing about thickness, length or colour.</figcaption>
+</figure>
+
+<h2>Remy, virgin and double drawn are three different things</h2>
+
+<p>Sellers often run these words together. They answer different questions, so ask about each one.</p>
+
+<table>
+  <thead>
+    <tr><th>Term</th><th>What it tells you</th><th>What it doesn't tell you</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Human hair</strong></td><td>It isn't synthetic</td><td>Whether the strands run the same way</td></tr>
+    <tr><td><strong>Remy</strong></td><td>The strands run the same way</td><td>Whether it has been dyed or bleached</td></tr>
+    <tr><td><strong>Virgin</strong></td><td>It hasn't been chemically processed</td><td>Whether it is thick at the ends</td></tr>
+    <tr><td><strong>Double drawn</strong></td><td>Short strands were taken out, so the ends look fuller</td><td>Whether it is Remy</td></tr>
+  </tbody>
+</table>
+
+<p>Be careful with grades such as "8A" or "10A". Sellers use them differently, so one seller's 10A can be another's 8A. Ask what the grade means in writing: hair type, draw, length and grams.</p>
+
+<h2>Five tests to run on your sample</h2>
+
+<h3>1. The finger test, for direction</h3>
+<p>This is the one that checks for Remy.</p>
+<ol>
+  <li>Snip about ten long strands from different parts of the sample, close to the weft or bond.</li>
+  <li>Keep the top ends together with a small piece of tape, so you know which end is which.</li>
+  <li>Take one strand at a time. Hold it loosely between your thumb and forefinger and rub back and forth along its length.</li>
+  <li>Watch which way it creeps. A hair moves root end first, because of the scales.</li>
+</ol>
+<p>In Remy hair every strand should creep the same way, top end first. If some go the other way, the hair is mixed. Ignore the very short hairs at the top of a machine weft: the hair is folded over the stitching, so those can point the other way. If the strands hardly move at all, the scales may have been stripped or coated, so rely on the wash test instead.</p>
+
+<h3>2. The wash test, for hidden coatings</h3>
+<p>Non-Remy hair can be treated to strip the scales, then coated with silicone so it feels silky in the packet. The coating washes out. Wash the sample five times or more with a clarifying shampoo and no conditioner, and let it dry naturally each time. Then comb it. Good hair will feel drier but still comb through. Bad hair turns rough and mats.</p>
+
+<h3>3. The burn test, for synthetic fibre</h3>
+<p>Cut a few strands, hold them with metal tweezers over a sink or a ceramic dish, and light the ends. Keep water beside you and work away from the rest of the hair.</p>
+<ul>
+  <li><strong>Hair</strong> burns slowly, smells like burnt hair and leaves dark ash that crumbles.</li>
+  <li><strong>Most synthetic fibre</strong> melts, smells of plastic and leaves a hard bead.</li>
+</ul>
+<p>Know its limits. The <a href="https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/identification-natural-fibres.html" target="_blank" rel="noopener noreferrer">Canadian Conservation Institute</a> says a burn test isn't conclusive on its own and that blends can confuse the result. Wool and other animal hair also burn like human hair. So passing means "not plastic". It doesn't mean "Remy". Burn strands from several places, because a blend can hide in the middle of a bundle.</p>
+
+<h3>4. The comb and tug test, for shedding</h3>
+<p>Comb the sample 20 times from the ends up, then run your fingers down it with a gentle pull. A few loose hairs are normal at first. If they keep coming, the weft or bond is weak. For wefts you plan to cut, cut one and test both sides. Our <a href="/source/hair-and-beauty/genius-weft-hair-extensions-wholesale-china/">genius weft page</a> explains why.</p>
+
+<h3>5. The daylight test, for colour and ends</h3>
+<p>Take the sample to a window and hold it against your colour ring. Look at the ends too. If they are thin and wispy, it isn't double drawn, whatever the label says.</p>
+
+<figure class="article-figure">
+  <img src="/images/human-hair-weft-bundle-close-up-factory.webp" alt="Close-up of a bundle of human hair weft extensions" loading="lazy" width="800" height="800">
+  <figcaption>New hair nearly always looks good. The wash test shows what is under the shine.</figcaption>
+</figure>
+
+<h2>What each test can and can't prove</h2>
+
+<table>
+  <thead>
+    <tr><th>Test</th><th>Good at catching</th><th>Will miss</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Finger test</td><td>Mixed-direction hair</td><td>Stripped or heavily coated hair</td></tr>
+    <tr><td>Wash test</td><td>Silicone hiding poor hair</td><td>Weak stitching</td></tr>
+    <tr><td>Burn test</td><td>Synthetic fibre</td><td>Non-Remy hair and animal hair</td></tr>
+    <tr><td>Comb and tug</td><td>Shedding</td><td>Coatings</td></tr>
+    <tr><td>Daylight</td><td>Wrong shade, thin ends</td><td>Everything else</td></tr>
+  </tbody>
+</table>
+
+<p>No single test settles it. If you need certainty for a large order, a textile laboratory can look at the fibres under a microscope.</p>
+
+<h2>A perfect sample proves one thing: the sample</h2>
+
+<p>The hair you tested isn't the hair you'll receive in bulk. That's where many buyers get caught, so protect yourself before you pay:</p>
+<ol>
+  <li><strong>Split the sample.</strong> Test half. Seal the other half in a bag, date it and keep it as your reference.</li>
+  <li><strong>Write it down.</strong> Put the hair type, draw, length, grams and shade on the order, and say the goods must match the approved sample.</li>
+  <li><strong>Test the batch, not the best pack.</strong> Have packs pulled at random from the finished order and put through the same tests before it ships.</li>
+  <li><strong>Agree what happens if it fails.</strong> Settle that before the order starts.</li>
+</ol>
+
+<h2>Test ours the same way</h2>
+
+<p>Don't take our word for it either. Order a paid sample pack, made up of the types, shades and lengths you want to try, and put it through all five tests. If you go ahead, the sample you approve becomes the standard we check your order against before it leaves China.</p>
+
+<p><a href="/contact/?product=human-hair-extensions-wholesale-china">Request your sample pack</a>, or see <a href="/source/hair-and-beauty/human-hair-extensions-wholesale-china/">human hair extensions</a>, <a href="/source/hair-and-beauty/private-label-hair-extensions-china/">private-label hair</a> and <a href="/source/hair-and-beauty/human-hair-toppers-wigs-wholesale-china/">toppers and wigs</a>.</p>`,
+    excerpt: 'The burn test only catches synthetic fibre. Here are five tests that show whether hair is Remy, coated or likely to shed, what each one misses, and how to make sure the bulk order matches the sample.',
+    image: '/images/i-tip-keratin-hair-extensions-in-hand-factory-qc.webp',
+    imageAlt: 'I-tip keratin human hair extensions in several shades held in a hand during a factory check',
+    sections: [
+      'What Remy hair means',
+      'Remy, virgin and double drawn are three different things',
+      'Five tests to run on your sample',
+      'What each test can and can\'t prove',
+      'A perfect sample proves one thing: the sample',
+      'Test ours the same way',
+    ],
+    faq: [
+      { q: 'How can you tell if hair is really Remy?', a: 'Rub single strands between your finger and thumb. In Remy hair every strand creeps the same way, root end first, because all the cuticle scales point in one direction. If some strands creep the other way, the hair is mixed. Then wash a sample at least five times without conditioner to see if it mats once any coating is gone.' },
+      { q: 'Does the burn test prove hair is Remy?', a: 'No. It only helps to rule out synthetic fibre, which usually melts and leaves a hard bead. Non-Remy human hair burns the same way as Remy hair, and so does animal hair. Use the finger test and the wash test to check for Remy.' },
+      { q: 'What is the difference between Remy and virgin hair?', a: 'Remy means the strands all run the same way, root to tip. Virgin means the hair has not been chemically processed, for example dyed, bleached or permed. Hair can be Remy without being virgin, so ask about each one separately.' },
+      { q: 'Is Remy hair real human hair?', a: 'It should be. Remy describes human hair that has been kept in its natural root-to-tip direction. The word on a label is not proof, though, so test a sample before you order in bulk.' },
+      { q: 'Is double drawn hair better than Remy hair?', a: 'They describe different things. Double drawn means shorter strands were removed so the ends look fuller. Remy means the strands run the same way. For thick ends that stay smooth, ask for hair that is both.' },
+    ],
+    relatedSlugs: ['pre-shipment-inspection-china-irish-importers-quality-control', 'vet-chinese-industrial-equipment-suppliers-factory-audit-playbook'],
+    internalLinks: [
+      { text: 'Wholesale human hair extensions', href: '/source/hair-and-beauty/human-hair-extensions-wholesale-china/' },
+      { text: 'Private-label hair extensions for your own brand', href: '/source/hair-and-beauty/private-label-hair-extensions-china/' },
+      { text: 'Genius weft hair extensions', href: '/source/hair-and-beauty/genius-weft-hair-extensions-wholesale-china/' },
+      { text: 'Human hair toppers and wigs', href: '/source/hair-and-beauty/human-hair-toppers-wigs-wholesale-china/' },
+      { text: 'Request a sample pack', href: '/contact/?product=human-hair-extensions-wholesale-china' },
+    ],
+  },
 ];
 // Helper: get published posts only
 export const publishedPosts = blogPosts.filter(p => !p.draft);

@@ -3395,7 +3395,7 @@ export const products = [
         <figure style="margin:0"><img src="/images/human-hair-weft-bundle-close-up-factory.webp" alt="Close-up of a machine-weft human hair bundle tied for shipping" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Machine and hand-tied wefts</figcaption></figure>
       </div>
       <p>Photos are of production from hair factories in our network, used with their permission. Every order is sampled and checked against your specification before it ships.</p>
-      <p>Stocking wefts you can cut to fit? See <a href="/source/hair-and-beauty/genius-weft-hair-extensions-wholesale-china/">genius weft hair extensions</a>. Building your own label? See <a href="/source/hair-and-beauty/private-label-hair-extensions-china/">private-label hair extensions</a>. Clients with thinning hair? See <a href="/source/hair-and-beauty/human-hair-toppers-wigs-wholesale-china/">human hair toppers and wigs</a>.</p>
+      <p>Stocking wefts you can cut to fit? See <a href="/source/hair-and-beauty/genius-weft-hair-extensions-wholesale-china/">genius weft hair extensions</a>. Building your own label? See <a href="/source/hair-and-beauty/private-label-hair-extensions-china/">private-label hair extensions</a>. Clients with thinning hair? See <a href="/source/hair-and-beauty/human-hair-toppers-wigs-wholesale-china/">human hair toppers and wigs</a>. Not sure what you have been sold? Use our <a href="/blog/how-to-tell-if-hair-is-remy-5-tests/">five tests for Remy hair</a>.</p>
     `,
     image: '/images/human-hair-weft-extensions-colour-range-factory.webp',
     imageAlt: 'Human hair weft extensions in black, brown, ash and platinum shades at a Chinese hair factory, wholesale for salons in Ireland, the UK and Australia',
@@ -3500,7 +3500,7 @@ export const products = [
       <p>Photos are of production from hair factories in our network, used with their permission.</p>
       <h2>Where own-label hair goes wrong</h2>
       <p>The first order is rarely the problem. Trouble starts when the factory changes its raw hair, the dye bath shifts, or a trader quietly moves your order to someone else. We deal with the factory directly, keep your approved sample as the reference and inspect before the goods ship. If a batch fails, it stays in China and you don't pay to ship it.</p>
-      <p>Not ready for your own packaging? See <a href="/source/hair-and-beauty/human-hair-extensions-wholesale-china/">wholesale human hair extensions</a>.</p>
+      <p>Not ready for your own packaging? See <a href="/source/hair-and-beauty/human-hair-extensions-wholesale-china/">wholesale human hair extensions</a>. Testing a sample? Use our <a href="/blog/how-to-tell-if-hair-is-remy-5-tests/">five tests for Remy hair</a>.</p>
     `,
     image: '/images/private-label-hair-extensions-weft-shades-factory.webp',
     imageAlt: 'Human hair wefts from platinum and blonde to brown and black laid out at a Chinese hair factory for private-label brands',
