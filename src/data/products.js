@@ -3353,7 +3353,6 @@ export const products = [
       'UK product safety rules for Great Britain',
       'Australian Consumer Law for Australia',
       'Factory documents for dyes, tape adhesives and keratin bonds',
-      'Raw-hair origin records requested from the factory, ahead of the EU Forced Labour Regulation (EU) 2024/3015, which applies from December 2027',
       'Burn test, cuticle-direction check, shedding test and colour match at inspection',
     ],
     pricingContext: 'Human hair is priced by type, grade, length and weight, so we quote per SKU after samples. As a guide to scale, the UK\'s 2025 imports of human-hair wigs and extensions from China had an average customs value of about USD 273 per kilo (UN Comtrade). Duty is low: 2.2% into the EU, including Ireland, 2% into the UK and none into Australia, with no anti-dumping duty in any of the three. We quote the landed cost for your market, including freight, duty and VAT or GST, before you commit.',
@@ -3381,10 +3380,6 @@ export const products = [
       {
         q: 'What duty do I pay on hair extensions from China?',
         a: 'Human-hair extensions and wigs (HS 6704 20) carry 2.2% duty into the EU, including Ireland, 2% into the UK and no duty into Australia, with no anti-dumping duty in any of the three (checked 19 December 2026). Import VAT or GST is added: 23% in Ireland, 20% in the UK and 10% in Australia.',
-      },
-      {
-        q: 'Where does the raw hair come from?',
-        a: 'Much of the raw hair processed in Xuchang is imported; Myanmar and India are among the city\'s largest trading partners. We ask each factory for records of where its raw hair came from. This matters more from December 2027, when the EU Forced Labour Regulation applies.',
       },
       {
         q: 'Do you supply synthetic hair extensions too?',
@@ -3442,7 +3437,6 @@ export const products = [
       'Selling under your own name in the EU makes you the manufacturer in law under Regulation (EU) 2023/988, so your business name and contact details go on the product or its packaging',
       'UK product safety rules for Great Britain and the Australian Consumer Law for Australia',
       'Factory documents for dyes, tape adhesives and keratin bonds',
-      'Raw-hair origin records requested from the factory, ahead of the EU Forced Labour Regulation (EU) 2024/3015, which applies from December 2027',
       'Burn test, cuticle-direction check, shedding test and colour match at inspection',
       'Label, barcode and packaging check against your approved artwork',
     ],
@@ -3547,7 +3541,6 @@ export const products = [
       'EU General Product Safety Regulation (EU) 2023/988 for Ireland and the EU',
       'UK product safety rules for Great Britain and the Australian Consumer Law for Australia',
       'Factory documents for dyes and any glue or coating used on the seam',
-      'Raw-hair origin records requested from the factory, ahead of the EU Forced Labour Regulation (EU) 2024/3015, which applies from December 2027',
       'Cut-seam test on the sample, then burn test, cuticle-direction check, shedding test and colour match at inspection',
     ],
     pricingContext: 'Genius wefts are priced by hair type, draw, length, shade and grams per weft, so compare quotes on the same weight and length, not per piece. Rooted, balayage and highlighted shades take more work than solid ones. Duty is low: 2.2% into the EU, including Ireland, 2% into the UK and none into Australia. We quote the landed cost for your market, including freight, duty and VAT or GST, before you commit.',
