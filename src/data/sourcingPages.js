@@ -995,7 +995,7 @@ export const sourcingPages = [
       { figure: '92%', label: 'of UK human-hair extension imports come from China' },
       { figure: '18 yrs', label: 'China factory experience' },
       { figure: '2–2.2%', label: 'UK and EU duty on human-hair extensions' },
-      { figure: '€3k–€10k', label: 'Typical trial order' },
+      { figure: '€3k–€10k', label: 'Typical production order, after samples' },
     ],
     ceNote: 'Human hair extensions carry no CE marking. They fall under general product safety law: the EU General Product Safety Regulation, the UK\'s product safety rules and the Australian Consumer Law. Before shipment we check that the hair is what the label says it is, request the factory\'s documents for the dyes, tape adhesives and keratin bonds used, and ask for records of where the raw hair came from.',
     image: '/images/keratin-tip-hair-extensions-colour-range-factory.webp',
@@ -1029,7 +1029,7 @@ export const sourcingPages = [
       },
       {
         q: 'What is the minimum order for hair extensions from China?',
-        a: 'Ériu Sourcing orders typically run from €3,000 to €10,000 per order, depending on the product. Hair is light and high in value, so a first order often travels by air freight or as part of a shared sea container.',
+        a: 'You can start with a paid sample pack, made up of the types, shades and lengths you want to test, or a small first order. Larger production runs are typically €3,000 to €10,000. Custom shades and printed packaging have their own factory minimums.',
       },
     ],
   },

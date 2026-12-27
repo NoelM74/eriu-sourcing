@@ -14,6 +14,7 @@ const PHONE_SLUGS = new Set([
 
 // Hair pages that take small first orders (owner, 2026-12-27).
 const SMALL_ORDER_HAIR_SLUGS = new Set([
+  'human-hair-extensions-wholesale-china',
   'private-label-hair-extensions-china',
   'genius-weft-hair-extensions-wholesale-china',
 ]);
@@ -38,7 +39,7 @@ export function tradeoffsFor(product) {
   } else if (SMALL_ORDER_HAIR_SLUGS.has(product.slug)) {
     items.push({
       title: 'You have a client in the chair tomorrow',
-      text: 'UK parcels typically take 4–6 days from dispatch, and hair made to order takes longer. For tomorrow, buy locally and order from us for your next clients.',
+      text: 'Parcels typically take 4–6 days to the UK and 7–10 working days to Ireland and Australia, and hair made to order takes longer. For tomorrow, buy locally and order from us for your next clients.',
     });
   } else {
     items.push({
