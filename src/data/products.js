@@ -3445,7 +3445,7 @@ export const products = [
     faq: [
       {
         q: 'How long does delivery to the UK take?',
-        a: 'Small parcels typically take 4–6 days from the day they are dispatched. Express is faster and costs more, and we show you that cost before you choose. If your hair has to be made first, we give you the production time separately, so you know the full wait before you pay.',
+        a: 'Small parcels typically take 4–6 days from the day they are dispatched. Express is faster and costs more, and we show you the cost and the courier\'s estimated delivery time before you choose. You get a tracking number at dispatch. These are estimates, because delays with the courier or customs are outside our control. If your hair has to be made first, we give you the production time separately, so you know the full wait before you pay.',
       },
       {
         q: 'How do I start my own hair extension brand?',
@@ -3476,7 +3476,7 @@ export const products = [
         <li><strong>Try to ruin it.</strong> Wash it, heat it, colour it, brush it and wear it.</li>
         <li><strong>Place a small first order.</strong> Once you're happy, the sample you approved becomes the standard for every batch after it.</li>
       </ol>
-      <p><strong>Delivery, without the fine print.</strong> UK parcels typically take 4–6 days from dispatch. In a hurry? Choose express and see the extra cost before you pay. If the hair has to be made first, we give you that time separately.</p>
+      <p><strong>Delivery, without the fine print.</strong> UK parcels typically take 4–6 days from dispatch. In a hurry? Choose express: you see the extra cost and the courier's estimated delivery time before you pay. Either way, you get a tracking number at dispatch. Once the courier has the parcel, delays are outside our control, so leave a few days' margin before a client's appointment. If the hair has to be made first, we give you that time separately.</p>
       <h2>What to decide before you ask for a price</h2>
       <ol style="margin:0 0 1.25rem;padding-left:1.4rem;list-style:decimal">
         <li><strong>Attachment type.</strong> Pick the one or two your customers already ask for. <a href="/source/hair-and-beauty/genius-weft-hair-extensions-wholesale-china/">Genius wefts</a>, tape-ins and keratin bonds suit salons. Clip-ins suit online shoppers.</li>
@@ -3545,7 +3545,7 @@ export const products = [
     faq: [
       {
         q: 'How long does delivery to the UK take?',
-        a: 'Small parcels typically take 4–6 days from the day they are dispatched. Express is faster and costs more, and we show you that cost before you choose. If your hair has to be made first, we give you the production time separately, so you know the full wait before you pay.',
+        a: 'Small parcels typically take 4–6 days from the day they are dispatched. Express is faster and costs more, and we show you the cost and the courier\'s estimated delivery time before you choose. You get a tracking number at dispatch. These are estimates, because delays with the courier or customs are outside our control. If your hair has to be made first, we give you the production time separately, so you know the full wait before you pay.',
       },
       {
         q: 'What is a genius weft?',
@@ -3576,7 +3576,7 @@ export const products = [
         <li><strong>Try to ruin it.</strong> Wash it, heat it, colour it, brush it and wear it.</li>
         <li><strong>Place a small first order.</strong> Once you're happy, the sample you approved becomes the standard for every batch after it.</li>
       </ol>
-      <p><strong>Delivery, without the fine print.</strong> UK parcels typically take 4–6 days from dispatch. In a hurry? Choose express and see the extra cost before you pay. If the hair has to be made first, we give you that time separately.</p>
+      <p><strong>Delivery, without the fine print.</strong> UK parcels typically take 4–6 days from dispatch. In a hurry? Choose express: you see the extra cost and the courier's estimated delivery time before you pay. Either way, you get a tracking number at dispatch. Once the courier has the parcel, delays are outside our control, so leave a few days' margin before a client's appointment. If the hair has to be made first, we give you that time separately.</p>
       <h2>Which weft should you stock?</h2>
       <div style="overflow-x:auto;margin:1rem 0 1.5rem"><table style="width:100%;min-width:520px;border-collapse:collapse;text-align:left">
         <thead><tr><th style="padding:.6rem">Weft</th><th style="padding:.6rem">Seam</th><th style="padding:.6rem">Can it be cut?</th><th style="padding:.6rem">Good for</th></tr></thead>
