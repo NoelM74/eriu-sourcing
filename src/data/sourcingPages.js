@@ -985,7 +985,7 @@ export const sourcingPages = [
     keyProducts: [
       'Tape-in human hair extensions',
       'Keratin pre-bonded extensions (I-tip, U-tip, flat tip) and micro and nano rings',
-      'Machine and hand-tied wefts',
+      'Genius, machine and hand-tied wefts',
       'Clip-in sets and ponytails',
       'Toppers and human-hair wigs',
       'Private-label packaging for hair brands',

@@ -3339,7 +3339,7 @@ export const products = [
       'Hair-loss clinics and wig specialists (toppers and wigs)',
     ],
     specifications: [
-      { label: 'Attachment types', value: 'Tape-in, keratin pre-bonded (I-tip, U-tip, flat tip), micro and nano ring, machine weft, hand-tied weft, clip-in, ponytail, toppers and wigs' },
+      { label: 'Attachment types', value: 'Tape-in, keratin pre-bonded (I-tip, U-tip, flat tip), micro and nano ring, genius weft, machine weft, hand-tied weft, clip-in, ponytail, toppers and wigs' },
       { label: 'Hair types', value: 'Remy (cuticle-aligned) human hair, double drawn or single drawn; virgin (unprocessed) hair on request' },
       { label: 'Colour', value: 'Matched to your colour ring or a physical sample, approved before production' },
       { label: 'Length and weight', value: 'To your specification, agreed in writing per SKU' },
@@ -3391,9 +3391,193 @@ export const products = [
         <figure style="margin:0"><img src="/images/human-hair-weft-bundle-close-up-factory.webp" alt="Close-up of a machine-weft human hair bundle tied for shipping" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Machine and hand-tied wefts</figcaption></figure>
       </div>
       <p>Photos are of production from hair factories in our network, used with their permission. Every order is sampled and checked against your specification before it ships.</p>
+      <p>Stocking wefts you can cut to fit? See <a href="/source/hair-and-beauty/genius-weft-hair-extensions-wholesale-china/">genius weft hair extensions</a>. Building your own label? See <a href="/source/hair-and-beauty/private-label-hair-extensions-china/">private-label hair extensions</a>.</p>
     `,
     image: '/images/human-hair-weft-extensions-colour-range-factory.webp',
     imageAlt: 'Human hair weft extensions in black, brown, ash and platinum shades at a Chinese hair factory, wholesale for salons in Ireland, the UK and Australia',
+  },
+  {
+    slug: 'private-label-hair-extensions-china',
+    categorySlug: 'hair-and-beauty',
+    categoryFullSlug: 'hair-and-beauty-from-china',
+    categoryLabel: 'Hair & Beauty',
+    global: true,
+    marketLinks: [],
+    complianceStat: { figure: '4 tests', label: 'Real human hair, checked before it ships' },
+    title: 'Private Label Hair Extensions for Your Own Brand | Ériu',
+    description: 'Launch or grow your own hair extension brand. Human hair made to your spec, in your packaging, with each reorder checked against your approved sample.',
+    h1: 'Your own hair extension brand, with reorders that match the first box',
+    shortName: 'Private-label hair extensions',
+    intro: 'A hair brand lives or dies on the second order. If the shade drifts or the hair sheds, your customers blame you, not the factory. We buy direct from the factory, put your spec in writing, and check every batch against the sample you approved before it ships in your packaging.',
+    region: 'Xuchang, Henan Province (with Juancheng, Shandong)',
+    regionShort: 'Xuchang, Henan',
+    regionContext: 'Xuchang is the centre of China\'s human-hair trade, with hair-product exports reported at RMB 17.2 billion in 2025. Factories there already make tape-ins, keratin bonds, wefts and clip-ins for other people\'s brands. Xuchang East is 21 minutes from Zhengzhou East by high-speed train, so our team can check your samples and your production run in person.',
+    keyBuyers: [
+      'New hair extension brands planning a first range',
+      'Established brands that want a second factory or steadier colour',
+      'Salon groups putting their own name on the hair they fit',
+      'Training academies supplying branded kits to students',
+      'Salon wholesalers and distributors adding an own-label line',
+    ],
+    specifications: [
+      { label: 'Extension types', value: 'Tape-in, keratin pre-bonded (I-tip, U-tip, flat tip), micro and nano ring, genius weft, machine weft, hand-tied weft, clip-in, ponytail and toppers' },
+      { label: 'Hair', value: 'Remy (cuticle-aligned) human hair, single or double drawn; virgin (unprocessed) hair on request' },
+      { label: 'Shades', value: 'Matched to your colour ring or a physical sample, approved before production' },
+      { label: 'Length and weight', value: 'Set per product and agreed in writing' },
+      { label: 'Branding', value: 'Boxes, pouches, swing tags, care cards and colour rings in your design' },
+      { label: 'Orders', value: 'Typical Ériu orders €3,000–€10,000; the factory minimum per shade and length confirmed in writing before you pay for samples' },
+    ],
+    compliance: [
+      'No CE marking applies to hair extensions; general product safety law covers them',
+      'Selling under your own name in the EU makes you the manufacturer in law under Regulation (EU) 2023/988, so your business name and contact details go on the product or its packaging',
+      'UK product safety rules for Great Britain and the Australian Consumer Law for Australia',
+      'Factory documents for dyes, tape adhesives and keratin bonds',
+      'Raw-hair origin records requested from the factory, ahead of the EU Forced Labour Regulation (EU) 2024/3015, which applies from December 2027',
+      'Burn test, cuticle-direction check, shedding test and colour match at inspection',
+      'Label, barcode and packaging check against your approved artwork',
+    ],
+    pricingContext: 'The price depends on the hair type, how it is drawn, the length, the weight and the packaging, so we quote each product after samples. Length and double drawing add the most, so a tight first range in a few lengths keeps your money out of slow stock. Duty is low: 2.2% into the EU, including Ireland, 2% into the UK and none into Australia. We quote the landed cost for your market, including freight, duty and VAT or GST, before you commit.',
+    leadTime: 'Samples first, then production time quoted per order; air freight or shared sea freight to Ireland, the UK or Australia',
+    leadTimeShort: '92%',
+    leadTimeLabel: 'of UK human-hair extension imports come from China',
+    logistics: 'Hair is light and high in value, so first orders usually travel by air freight. Every pack carries its product code, shade and batch number, so you can trace a complaint and match a reorder.',
+    faq: [
+      {
+        q: 'How do I start my own hair extension brand?',
+        a: 'Start with one or two attachment types, the shades your customers already buy and a few lengths. Order paid samples, wear-test them and approve one as your reference. Then agree the written spec and packaging, place a first production order and have it inspected before it ships. Add shades once you know what sells.',
+      },
+      {
+        q: 'What is the minimum order for private-label hair extensions?',
+        a: 'Each factory sets its own minimum, usually per shade and length, and custom packaging can have a separate one. We get both confirmed in writing before you pay for samples. Typical Ériu orders are €3,000 to €10,000. If you need a few packs at a time, a local trade supplier is a better fit.',
+      },
+      {
+        q: 'How do you keep the colour the same on every reorder?',
+        a: 'You approve a physical sample for each shade, and it becomes the reference. We compare each new batch with that sample in daylight before it ships, and every pack is labelled with its batch. Human hair varies naturally, so we agree with you what counts as a match before production starts.',
+      },
+      {
+        q: 'Am I legally responsible for the hair I sell under my own brand?',
+        a: 'Yes. In the EU, a business that sells a product under its own name or trademark is treated as the manufacturer under the General Product Safety Regulation. You need a risk assessment and technical documents for the product, and your contact details on it or its packaging. We collect the factory\'s documents to support your file. The UK and Australia have their own product safety rules.',
+      },
+      {
+        q: 'What duty do I pay on private-label hair extensions?',
+        a: 'Human-hair extensions (HS 6704 20) carry 2.2% duty into the EU, including Ireland, 2% into the UK and no duty into Australia, with no anti-dumping duty in any of the three (checked 19 December 2026). Import VAT or GST is added: 23% in Ireland, 20% in the UK and 10% in Australia.',
+      },
+    ],
+    contentBody: `
+      <h2>What to decide before you ask for a price</h2>
+      <ol style="margin:0 0 1.25rem">
+        <li><strong>Attachment type.</strong> Pick the one or two your customers already ask for. <a href="/source/hair-and-beauty/genius-weft-hair-extensions-wholesale-china/">Genius wefts</a>, tape-ins and keratin bonds suit salons. Clip-ins suit online shoppers.</li>
+        <li><strong>Hair and draw.</strong> Double drawn hair has more strands at full length, so it looks thicker at the ends and costs more.</li>
+        <li><strong>Shades and lengths.</strong> Every extra shade in every extra length is stock you have to pay for. Start narrow.</li>
+        <li><strong>Packaging.</strong> Decide what the customer sees first: box, pouch, tag and care card.</li>
+      </ol>
+      <h2>A first range your customers can choose from</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem;margin:1.5rem 0">
+        <figure style="margin:0"><img src="/images/rooted-balayage-flat-weft-bundles-factory.webp" alt="Five bundles of flat weft human hair extensions with dark roots and blonde to brown lengths" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Rooted and balayage shades</figcaption></figure>
+        <figure style="margin:0"><img src="/images/mixed-colour-human-hair-weft-bundles-factory.webp" alt="Row of human hair weft bundles in blonde, brown and mixed highlighted shades laid out at a hair factory" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Solid and highlighted shades</figcaption></figure>
+        <figure style="margin:0"><img src="/images/blonde-copper-hand-tied-weft-shades-factory.webp" alt="Hand-tied human hair wefts in blonde, ash and copper shades laid side by side" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Blondes, ash tones and copper</figcaption></figure>
+      </div>
+      <p>Photos are of production from hair factories in our network, used with their permission.</p>
+      <h2>Where own-label hair goes wrong</h2>
+      <p>The first order is rarely the problem. Trouble starts when the factory changes its raw hair, the dye bath shifts, or a trader quietly moves your order to someone else. We deal with the factory directly, keep your approved sample as the reference and inspect before the goods ship. If a batch fails, it stays in China and you don't pay to ship it.</p>
+      <p>Not ready for your own packaging? See <a href="/source/hair-and-beauty/human-hair-extensions-wholesale-china/">wholesale human hair extensions</a>.</p>
+    `,
+    image: '/images/private-label-hair-extensions-weft-shades-factory.webp',
+    imageAlt: 'Human hair wefts from platinum and blonde to brown and black laid out at a Chinese hair factory for private-label brands',
+  },
+  {
+    slug: 'genius-weft-hair-extensions-wholesale-china',
+    categorySlug: 'hair-and-beauty',
+    categoryFullSlug: 'hair-and-beauty-from-china',
+    categoryLabel: 'Hair & Beauty',
+    global: true,
+    marketLinks: [],
+    complianceStat: { figure: '5 checks', label: 'Including a cut-seam shedding test on the sample' },
+    title: 'Genius Weft Hair Extensions Wholesale, Factory Direct | Ériu',
+    description: 'Wholesale genius weft hair extensions direct from the factory. Thin seams your stylists can cut to fit, tested for shedding and colour before they ship.',
+    h1: 'Genius wefts at factory prices, tested so the seam holds when you cut it',
+    shortName: 'Genius weft hair extensions',
+    intro: 'Stylists choose genius wefts because the seam is thin and can be cut to fit the client. A badly made one sheds from the cut. We buy direct from the factory, cut and pull-test the seam on your samples, and check the finished batch before it ships to you.',
+    region: 'Juancheng, Shandong Province (with Xuchang, Henan)',
+    regionShort: 'Shandong and Henan',
+    regionContext: 'Juancheng in Shandong and Xuchang in Henan are two of China\'s main human-hair centres. Both are within about two hours of Zhengzhou East by rail and road, so our team can check samples and production in person instead of judging a seam from a photo.',
+    keyBuyers: [
+      'Salon groups fitting sewn-in and beaded weft rows',
+      'Hair extension brands adding genius wefts to their range',
+      'Salon wholesalers and hair distributors',
+      'Extension educators and training academies',
+    ],
+    specifications: [
+      { label: 'Weft', value: 'Genius weft: machine-made with a thin seam that can be cut to width; hand-tied, flat and machine wefts also available' },
+      { label: 'Hair', value: 'Remy (cuticle-aligned) human hair, single or double drawn; virgin (unprocessed) hair on request' },
+      { label: 'Shades', value: 'Solid, rooted, balayage and highlighted, matched to your colour ring or a physical sample' },
+      { label: 'Length, width and weight', value: 'To your specification, including grams per weft, agreed in writing' },
+      { label: 'Branding', value: 'Your own packaging, swing tags and colour rings' },
+      { label: 'Orders', value: 'Typical Ériu orders €3,000–€10,000; samples before the first production run' },
+    ],
+    compliance: [
+      'No CE marking applies to hair extensions; general product safety law covers them',
+      'EU General Product Safety Regulation (EU) 2023/988 for Ireland and the EU',
+      'UK product safety rules for Great Britain and the Australian Consumer Law for Australia',
+      'Factory documents for dyes and any glue or coating used on the seam',
+      'Raw-hair origin records requested from the factory, ahead of the EU Forced Labour Regulation (EU) 2024/3015, which applies from December 2027',
+      'Cut-seam test on the sample, then burn test, cuticle-direction check, shedding test and colour match at inspection',
+    ],
+    pricingContext: 'Genius wefts are priced by hair type, draw, length, shade and grams per weft, so compare quotes on the same weight and length, not per piece. Rooted, balayage and highlighted shades take more work than solid ones. Duty is low: 2.2% into the EU, including Ireland, 2% into the UK and none into Australia. We quote the landed cost for your market, including freight, duty and VAT or GST, before you commit.',
+    leadTime: 'Samples first, then production time quoted per order; air freight or shared sea freight to Ireland, the UK or Australia',
+    leadTimeShort: '2–2.2%',
+    leadTimeLabel: 'UK and EU duty on human-hair extensions',
+    logistics: 'Wefts are light and high in value, so first orders usually travel by air freight. Each bundle is labelled with its product code, shade and batch so reorders can be matched.',
+    faq: [
+      {
+        q: 'What is a genius weft?',
+        a: 'A genius weft is a machine-made strip of hair with a much thinner seam than a standard machine weft. It is made so that the stylist can cut it to the width they need. It is fitted in rows, usually sewn to a beaded base.',
+      },
+      {
+        q: 'What is the difference between a genius weft and a hand-tied weft?',
+        a: 'Both are thin and lie flat. A hand-tied weft is knotted by hand and can unravel if it is cut between the finished ends. It also has short return hairs along the top. A genius weft is made by machine, is sold as cuttable and is made without that return hair. Construction varies by factory, so approve a sample first.',
+      },
+      {
+        q: 'Do genius wefts shed when you cut them?',
+        a: 'A well-made one should not, but it depends on how the factory finishes the seam. That is why we cut the seam on your sample, then comb and tug the hair on both sides of the cut. If it sheds, we reject the sample or ask the factory to correct it before you order.',
+      },
+      {
+        q: 'What is the minimum order for wholesale genius wefts?',
+        a: 'The factory minimum depends on the shade and length, and we confirm it in writing. Typical Ériu orders are €3,000 to €10,000. If you need one or two packs for a client this week, a local trade supplier is quicker.',
+      },
+      {
+        q: 'What duty do I pay on genius wefts from China?',
+        a: 'Human-hair extensions (HS 6704 20) carry 2.2% duty into the EU, including Ireland, 2% into the UK and no duty into Australia, with no anti-dumping duty in any of the three (checked 19 December 2026). Import VAT or GST is added: 23% in Ireland, 20% in the UK and 10% in Australia.',
+      },
+    ],
+    contentBody: `
+      <h2>Which weft should you stock?</h2>
+      <div style="overflow-x:auto;margin:1rem 0 1.5rem"><table style="width:100%;min-width:520px;border-collapse:collapse;text-align:left">
+        <thead><tr><th style="padding:.6rem">Weft</th><th style="padding:.6rem">Seam</th><th style="padding:.6rem">Can it be cut?</th><th style="padding:.6rem">Good for</th></tr></thead>
+        <tbody>
+          <tr style="border-top:1px solid var(--color-border)"><td style="padding:.6rem"><strong>Genius</strong></td><td style="padding:.6rem">Thin, machine-made</td><td style="padding:.6rem">Yes, once the sample passes</td><td style="padding:.6rem">Made-to-fit rows that lie flat</td></tr>
+          <tr style="border-top:1px solid var(--color-border)"><td style="padding:.6rem"><strong>Hand-tied</strong></td><td style="padding:.6rem">Thin, knotted by hand</td><td style="padding:.6rem">No, it can unravel</td><td style="padding:.6rem">Fine hair, fitted at full width</td></tr>
+          <tr style="border-top:1px solid var(--color-border)"><td style="padding:.6rem"><strong>Machine</strong></td><td style="padding:.6rem">Thicker, stitched</td><td style="padding:.6rem">Yes</td><td style="padding:.6rem">Fuller rows on thicker hair</td></tr>
+        </tbody>
+      </table></div>
+      <h2>Look at the seam, not just the shine</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem;margin:1.5rem 0">
+        <figure style="margin:0"><img src="/images/genius-weft-folded-seams-close-up-factory.webp" alt="Close-up of genius wefts in brown, blonde and silver, folded and tied to show the seams" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>Seams folded and tied by shade</figcaption></figure>
+        <figure style="margin:0"><img src="/images/blonde-genius-weft-bundles-worktable-factory.webp" alt="Long row of blonde weft bundles laid out on a worktable at a hair factory" width="800" height="800" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:8px" /><figcaption>A blonde batch laid out at the factory</figcaption></figure>
+      </div>
+      <p>Photos are of production from hair factories in our network, used with their permission.</p>
+      <p>Soft, shiny hair in a photo tells you nothing about the seam. On your sample we check:</p>
+      <ul style="margin:0 0 1.25rem">
+        <li>the cut edge, combed and tugged on both sides</li>
+        <li>how flat the seam lies, and whether it feels stiff or scratchy</li>
+        <li>grams per weft against the written spec</li>
+        <li>cuticle direction and a burn test for real human hair</li>
+        <li>colour against your ring in daylight</li>
+      </ul>
+      <p>Selling under your own name? See <a href="/source/hair-and-beauty/private-label-hair-extensions-china/">private-label hair extensions</a>. For tape-ins, keratin bonds and clip-ins, see <a href="/source/hair-and-beauty/human-hair-extensions-wholesale-china/">wholesale human hair extensions</a>.</p>
+    `,
+    image: '/images/genius-weft-hair-extensions-shade-range-factory.webp',
+    imageAlt: 'Genius weft human hair extensions in black, brown, blonde and silver shades, folded and tied at a Chinese hair factory',
   },
   {
     slug: 'private-label-makeup-brushes-wholesale-china',
