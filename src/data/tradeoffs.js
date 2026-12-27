@@ -12,6 +12,12 @@ const PHONE_SLUGS = new Set([
   'refurbished-phones-wholesale-china-ireland',
 ]);
 
+// Hair pages that take small first orders (owner, 2026-12-27).
+const SMALL_ORDER_HAIR_SLUGS = new Set([
+  'private-label-hair-extensions-china',
+  'genius-weft-hair-extensions-wholesale-china',
+]);
+
 const lowerFirst = (t) => (/^[A-Z][a-z]/.test(t) ? t[0].toLowerCase() + t.slice(1) : t);
 
 export function tradeoffsFor(product) {
@@ -29,6 +35,11 @@ export function tradeoffsFor(product) {
           title: 'You need one part for one repair',
           text: 'We sell phones and parts wholesale, by the batch. For a single part today, a local supplier is quicker.',
         });
+  } else if (SMALL_ORDER_HAIR_SLUGS.has(product.slug)) {
+    items.push({
+      title: 'You have a client in the chair tomorrow',
+      text: 'UK parcels typically take 4–6 days from dispatch, and hair made to order takes longer. For tomorrow, buy locally and order from us for your next clients.',
+    });
   } else {
     items.push({
       title: 'You need it in days, not weeks',
@@ -40,6 +51,11 @@ export function tradeoffsFor(product) {
     items.push({
       title: 'Your order is small',
       text: 'Construction-material orders typically start at €15,000, because the factory sets a minimum and a container has to be worth shipping. For a few pallets, a local merchant is simpler.',
+    });
+  } else if (SMALL_ORDER_HAIR_SLUGS.has(product.slug)) {
+    items.push({
+      title: 'You want one printed box in one custom shade',
+      text: 'Sample packs and small first orders are fine. Printed packaging and custom shades have factory minimums, so they make sense once you know what sells.',
     });
   } else if (c !== 'machinery' && !isPhone) {
     items.push({

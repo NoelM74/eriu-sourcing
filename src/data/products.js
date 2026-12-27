@@ -3408,7 +3408,7 @@ export const products = [
     description: 'Launch or grow your own hair extension brand. Human hair made to your spec, in your packaging, with each reorder checked against your approved sample.',
     h1: 'Your own hair extension brand, with reorders that match the first box',
     shortName: 'Private-label hair extensions',
-    intro: 'A hair brand lives or dies on the second order. If the shade drifts or the hair sheds, your customers blame you, not the factory. We buy direct from the factory, put your spec in writing, and check every batch against the sample you approved before it ships in your packaging.',
+    intro: 'A hair brand lives or dies on the second order. If the shade drifts or the hair sheds, your customers blame you, not the factory. We buy direct from the factory, put your spec in writing, and check every batch against the sample you approved before it ships in your packaging. Start with a paid sample pack and grow from there.',
     region: 'Xuchang, Henan Province (with Juancheng, Shandong)',
     regionShort: 'Xuchang, Henan',
     regionContext: 'Xuchang is the centre of China\'s human-hair trade, with hair-product exports reported at RMB 17.2 billion in 2025. Factories there already make tape-ins, keratin bonds, wefts and clip-ins for other people\'s brands. Xuchang East is 21 minutes from Zhengzhou East by high-speed train, so our team can check your samples and your production run in person.',
@@ -3425,7 +3425,8 @@ export const products = [
       { label: 'Shades', value: 'Matched to your colour ring or a physical sample, approved before production' },
       { label: 'Length and weight', value: 'Set per product and agreed in writing' },
       { label: 'Branding', value: 'Boxes, pouches, swing tags, care cards and colour rings in your design' },
-      { label: 'Orders', value: 'Typical Ériu orders €3,000–€10,000; the factory minimum per shade and length confirmed in writing before you pay for samples' },
+      { label: 'Orders', value: 'Start with a paid sample pack or a small first order. Larger production runs are typically €3,000–€10,000' },
+      { label: 'Delivery', value: 'UK: typically 4–6 days from dispatch, or express at extra cost. Ireland and Australia: quoted with your order' },
     ],
     compliance: [
       'No CE marking applies to hair extensions; general product safety law covers them',
@@ -3437,18 +3438,22 @@ export const products = [
       'Label, barcode and packaging check against your approved artwork',
     ],
     pricingContext: 'The price depends on the hair type, how it is drawn, the length, the weight and the packaging, so we quote each product after samples. Length and double drawing add the most, so a tight first range in a few lengths keeps your money out of slow stock. Duty is low: 2.2% into the EU, including Ireland, 2% into the UK and none into Australia. We quote the landed cost for your market, including freight, duty and VAT or GST, before you commit.',
-    leadTime: 'Samples first, then production time quoted per order; air freight or shared sea freight to Ireland, the UK or Australia',
+    leadTime: 'UK parcels typically take 4–6 days from dispatch, or faster by express at extra cost; production time is quoted per order; delivery to Ireland and Australia is quoted with your order',
     leadTimeShort: '92%',
     leadTimeLabel: 'of UK human-hair extension imports come from China',
     logistics: 'Hair is light and high in value, so first orders usually travel by air freight. Every pack carries its product code, shade and batch number, so you can trace a complaint and match a reorder.',
     faq: [
+      {
+        q: 'How long does delivery to the UK take?',
+        a: 'Small parcels typically take 4–6 days from the day they are dispatched. Express is faster and costs more, and we show you that cost before you choose. If your hair has to be made first, we give you the production time separately, so you know the full wait before you pay.',
+      },
       {
         q: 'How do I start my own hair extension brand?',
         a: 'Start with one or two attachment types, the shades your customers already buy and a few lengths. Order paid samples, wear-test them and approve one as your reference. Then agree the written spec and packaging, place a first production order and have it inspected before it ships. Add shades once you know what sells.',
       },
       {
         q: 'What is the minimum order for private-label hair extensions?',
-        a: 'Each factory sets its own minimum, usually per shade and length, and custom packaging can have a separate one. We get both confirmed in writing before you pay for samples. Typical Ériu orders are €3,000 to €10,000. If you need a few packs at a time, a local trade supplier is a better fit.',
+        a: 'You can start with a paid sample pack or a small first order. Printed boxes and custom shades have their own factory minimums, and we get those confirmed in writing before you commit. Larger production runs are typically €3,000 to €10,000.',
       },
       {
         q: 'How do you keep the colour the same on every reorder?',
@@ -3464,6 +3469,14 @@ export const products = [
       },
     ],
     contentBody: `
+      <h2>Feel it before you bet your brand on it</h2>
+      <p>No photo can tell you how hair feels, sheds or takes a toner. So start small:</p>
+      <ol style="margin:0 0 1.25rem;padding-left:1.4rem;list-style:decimal">
+        <li><strong>Order a paid sample pack.</strong> Tell us the type, shades and length you want to test.</li>
+        <li><strong>Try to ruin it.</strong> Wash it, heat it, colour it, brush it and wear it.</li>
+        <li><strong>Place a small first order.</strong> Once you're happy, the sample you approved becomes the standard for every batch after it.</li>
+      </ol>
+      <p><strong>Delivery, without the fine print.</strong> UK parcels typically take 4–6 days from dispatch. In a hurry? Choose express and see the extra cost before you pay. If the hair has to be made first, we give you that time separately.</p>
       <h2>What to decide before you ask for a price</h2>
       <ol style="margin:0 0 1.25rem;padding-left:1.4rem;list-style:decimal">
         <li><strong>Attachment type.</strong> Pick the one or two your customers already ask for. <a href="/source/hair-and-beauty/genius-weft-hair-extensions-wholesale-china/">Genius wefts</a>, tape-ins and keratin bonds suit salons. Clip-ins suit online shoppers.</li>
@@ -3497,12 +3510,12 @@ export const products = [
     description: 'Wholesale genius weft hair extensions direct from the factory. Thin seams your stylists can cut to fit, tested for shedding and colour before they ship.',
     h1: 'Genius wefts at factory prices, tested so the seam holds when you cut it',
     shortName: 'Genius weft hair extensions',
-    intro: 'Stylists choose genius wefts because the seam is thin and can be cut to fit the client. A badly made one sheds from the cut. We buy direct from the factory, cut and pull-test the seam on your samples, and check the finished batch before it ships to you.',
+    intro: 'Stylists choose genius wefts because the seam is thin and can be cut to fit the client. A badly made one sheds from the cut. We buy direct from the factory, cut and pull-test the seam on your samples, and check the finished batch before it ships to you. Start with a paid sample pack and cut one yourself.',
     region: 'Juancheng, Shandong Province (with Xuchang, Henan)',
     regionShort: 'Shandong and Henan',
     regionContext: 'Juancheng in Shandong and Xuchang in Henan are two of China\'s main human-hair centres. Both are within about two hours of Zhengzhou East by rail and road, so our team can check samples and production in person instead of judging a seam from a photo.',
     keyBuyers: [
-      'Salon groups fitting sewn-in and beaded weft rows',
+      'Independent salons and salon groups fitting sewn-in and beaded weft rows',
       'Hair extension brands adding genius wefts to their range',
       'Salon wholesalers and hair distributors',
       'Extension educators and training academies',
@@ -3513,7 +3526,8 @@ export const products = [
       { label: 'Shades', value: 'Solid, rooted, balayage and highlighted, matched to your colour ring or a physical sample' },
       { label: 'Length, width and weight', value: 'To your specification, including grams per weft, agreed in writing' },
       { label: 'Branding', value: 'Your own packaging, swing tags and colour rings' },
-      { label: 'Orders', value: 'Typical Ériu orders €3,000–€10,000; samples before the first production run' },
+      { label: 'Orders', value: 'Start with a paid sample pack or a small first order. Larger production runs are typically €3,000–€10,000' },
+      { label: 'Delivery', value: 'UK: typically 4–6 days from dispatch, or express at extra cost. Ireland and Australia: quoted with your order' },
     ],
     compliance: [
       'No CE marking applies to hair extensions; general product safety law covers them',
@@ -3524,11 +3538,15 @@ export const products = [
       'Cut-seam test on the sample, then burn test, cuticle-direction check, shedding test and colour match at inspection',
     ],
     pricingContext: 'Genius wefts are priced by hair type, draw, length, shade and grams per weft, so compare quotes on the same weight and length, not per piece. Rooted, balayage and highlighted shades take more work than solid ones. Duty is low: 2.2% into the EU, including Ireland, 2% into the UK and none into Australia. We quote the landed cost for your market, including freight, duty and VAT or GST, before you commit.',
-    leadTime: 'Samples first, then production time quoted per order; air freight or shared sea freight to Ireland, the UK or Australia',
+    leadTime: 'UK parcels typically take 4–6 days from dispatch, or faster by express at extra cost; production time is quoted per order; delivery to Ireland and Australia is quoted with your order',
     leadTimeShort: '2–2.2%',
     leadTimeLabel: 'UK and EU duty on human-hair extensions',
     logistics: 'Wefts are light and high in value, so first orders usually travel by air freight. Each bundle is labelled with its product code, shade and batch so reorders can be matched.',
     faq: [
+      {
+        q: 'How long does delivery to the UK take?',
+        a: 'Small parcels typically take 4–6 days from the day they are dispatched. Express is faster and costs more, and we show you that cost before you choose. If your hair has to be made first, we give you the production time separately, so you know the full wait before you pay.',
+      },
       {
         q: 'What is a genius weft?',
         a: 'A genius weft is a machine-made strip of hair with a much thinner seam than a standard machine weft. It is made so that the stylist can cut it to the width they need. It is fitted in rows, usually sewn to a beaded base.',
@@ -3543,7 +3561,7 @@ export const products = [
       },
       {
         q: 'What is the minimum order for wholesale genius wefts?',
-        a: 'The factory minimum depends on the shade and length, and we confirm it in writing. Typical Ériu orders are €3,000 to €10,000. If you need one or two packs for a client this week, a local trade supplier is quicker.',
+        a: 'You can start with a paid sample pack or a small first order. Custom shades and printed packaging have their own factory minimums, and we confirm those in writing before you commit. Larger production runs are typically €3,000 to €10,000.',
       },
       {
         q: 'What duty do I pay on genius wefts from China?',
@@ -3551,6 +3569,14 @@ export const products = [
       },
     ],
     contentBody: `
+      <h2>Feel it before you bet your reputation on it</h2>
+      <p>No photo can tell you how hair feels, sheds or takes a toner. So start small:</p>
+      <ol style="margin:0 0 1.25rem;padding-left:1.4rem;list-style:decimal">
+        <li><strong>Order a paid sample pack.</strong> Tell us the type, shades and length you want to test.</li>
+        <li><strong>Try to ruin it.</strong> Wash it, heat it, colour it, brush it and wear it.</li>
+        <li><strong>Place a small first order.</strong> Once you're happy, the sample you approved becomes the standard for every batch after it.</li>
+      </ol>
+      <p><strong>Delivery, without the fine print.</strong> UK parcels typically take 4–6 days from dispatch. In a hurry? Choose express and see the extra cost before you pay. If the hair has to be made first, we give you that time separately.</p>
       <h2>Which weft should you stock?</h2>
       <div style="overflow-x:auto;margin:1rem 0 1.5rem"><table style="width:100%;min-width:520px;border-collapse:collapse;text-align:left">
         <thead><tr><th style="padding:.6rem">Weft</th><th style="padding:.6rem">Seam</th><th style="padding:.6rem">Can it be cut?</th><th style="padding:.6rem">Good for</th></tr></thead>
