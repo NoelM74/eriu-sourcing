@@ -997,7 +997,7 @@ export const sourcingPages = [
       { figure: '2–2.2%', label: 'UK and EU duty on human-hair extensions' },
       { figure: '€3k–€10k', label: 'Typical production order, after samples' },
     ],
-    ceNote: 'Human hair extensions carry no CE marking. They fall under general product safety law: the EU General Product Safety Regulation, the UK\'s product safety rules and the Australian Consumer Law. Before shipment we check that the hair is what the label says it is, request the factory\'s documents for the dyes, tape adhesives and keratin bonds used, and ask for records of where the raw hair came from.',
+    ceNote: 'Human hair extensions carry no CE marking. They fall under general product safety law: the EU General Product Safety Regulation, the UK\'s product safety rules and the Australian Consumer Law. Before shipment we check that the hair is what the label says it is, and request the factory\'s documents for the dyes, tape adhesives and keratin bonds used.',
     image: '/images/keratin-tip-hair-extensions-colour-range-factory.webp',
     imageAlt: 'Keratin I-tip human hair extensions in a range of shades at a Chinese hair factory, factory-direct for salons in Ireland, the UK and Australia',
     contentBody: `
